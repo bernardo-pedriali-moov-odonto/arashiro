@@ -1,77 +1,79 @@
 import { FadeIn } from "@/components/FadeIn";
-import { ArrowRight } from "lucide-react";
+import { Sparkles, Activity, Shield, Trash2, Heart } from "lucide-react";
 
 const treatments = [
   {
-    title: "Lentes de Contato Dental",
-    description: "Laminados cerâmicos ultrafinos que transformam o formato e a cor dos dentes com naturalidade ímpar.",
-    icon: "✨",
-  },
-  {
     title: "Implantes Dentários",
-    description: "Reabilitação segura e definitiva para substituir dentes perdidos, devolvendo função e estética.",
-    icon: "🦷",
+    description: "Recupere dentes perdidos com segurança, estabilidade e naturalidade.",
+    icon: <Activity className="w-8 h-8 text-[#B57A3F]" />,
   },
   {
-    title: "Harmonização Orofacial",
-    description: "Procedimentos estéticos como Botox e preenchedores para equilibrar e rejuvenescer os traços da face.",
-    icon: "💫",
+    title: "Ortodontia",
+    description: "Alinhie seu sorriso com aparelhos modernos e eficientes.",
+    icon: <Sparkles className="w-8 h-8 text-[#C6A35A]" />,
+    featured: true,
   },
   {
-    title: "Ortodontia Invisível",
-    description: "Alinhadores transparentes (Invisalign) que corrigem o sorriso de forma discreta e confortável.",
-    icon: "🌟",
+    title: "Clareamento Dental",
+    description: "Dentes mais brancos e radiantes em poucas sessões.",
+    icon: <Sparkles className="w-8 h-8 text-[#B57A3F]" />,
   },
   {
-    title: "Clareamento a Laser",
-    description: "Técnicas avançadas para devolver a brancura e luminosidade aos dentes com segurança e sem dor.",
-    icon: "💎",
+    title: "Clínico Geral",
+    description: "Prevenção, restaurações e cuidados essenciais para manter sua saúde bucal em dia.",
+    icon: <Shield className="w-8 h-8 text-[#B57A3F]" />,
   },
   {
-    title: "Reabilitação Oral",
-    description: "Tratamentos complexos que restauram a saúde bucal completa com durabilidade e perfeição.",
-    icon: "👑",
+    title: "Extrações",
+    description: "Procedimentos seguros e cuidadosos, priorizando seu conforto.",
+    icon: <Trash2 className="w-8 h-8 text-[#B57A3F]" />,
   },
 ];
 
 export function Treatments() {
   return (
-    <section id="treatments" className="py-24 md:py-32 bg-muted/30">
+    <section id="treatments" className="py-24 md:py-32 bg-[#F2EDE4]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>
-            <span className="uppercase tracking-[0.2em] text-primary font-medium text-sm mb-4 block">
-              Nossas Especialidades
+            <span className="uppercase tracking-[0.2em] text-[#C6A35A] font-medium text-xs mb-4 block">
+              NOSSOS TRATAMENTOS
             </span>
-            <h2 className="font-display text-4xl md:text-5xl text-foreground mb-6">
-              Tratamentos <span className="italic text-secondary">Exclusivos</span>
+            <h2 className="font-display text-4xl md:text-5xl text-[#2B2B2B] mb-6">
+              Soluções Completas para o Seu Sorriso
             </h2>
-            <p className="text-foreground/70 font-light text-lg text-balance">
-              Protocolos personalizados que unem ciência, arte e as melhores tecnologias do mundo para lapidar o seu melhor sorriso.
+            <p className="text-[#6F6B64] font-sans font-light text-lg">
+              Tecnologia e cuidado humanizado em cada procedimento.
             </p>
           </FadeIn>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-          {treatments.map((treatment, index) => (
-            <FadeIn key={treatment.title} delay={index * 0.1} direction="up">
-              <div className="group bg-card p-10 h-full border border-border/50 shadow-sm hover:shadow-xl hover:border-primary/30 transition-all duration-500 rounded-sm flex flex-col">
-                <div className="text-4xl mb-6 bg-muted/50 w-16 h-16 flex items-center justify-center rounded-full group-hover:scale-110 group-hover:bg-primary/10 transition-transform duration-500">
-                  {treatment.icon}
-                </div>
-                <h3 className="font-display text-xl font-medium text-foreground mb-4 group-hover:text-primary transition-colors">
-                  {treatment.title}
-                </h3>
-                <p className="text-muted-foreground font-light leading-relaxed flex-grow">
-                  {treatment.description}
-                </p>
-                <div className="mt-8 flex items-center text-sm font-medium uppercase tracking-wider text-primary opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
-                  <span className="mr-2">Agendar Avaliação</span>
-                  <ArrowRight className="w-4 h-4" />
-                </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+          {treatments.map((t, i) => (
+            <FadeIn key={t.title} delay={i * 0.1} direction="up" className="h-full">
+              <div className={`group bg-[#FAF8F4] p-10 h-full border-radius-[16px] border border-transparent hover:border-b-[#C6A35A] hover:border-b-2 shadow-[0_4px_24px_rgba(43,43,43,0.07)] hover:shadow-[0_8px_40px_rgba(198,163,90,0.15)] transition-all duration-500 rounded-[16px] flex flex-col ${t.featured ? 'lg:-translate-y-4 border-t-4 border-t-[#C6A35A]' : ''}`}>
+                <div className="mb-6">{t.icon}</div>
+                <h3 className="font-display text-2xl text-[#2B2B2B] mb-4">{t.title}</h3>
+                <p className="text-[#6F6B64] text-sm leading-relaxed flex-grow">{t.description}</p>
               </div>
             </FadeIn>
           ))}
+
+          {/* Special CTA Card */}
+          <FadeIn delay={0.6} direction="up" className="h-full">
+            <div className="bg-[#2B2B2B] p-10 h-full rounded-[16px] flex flex-col items-center justify-center text-center">
+              <h3 className="font-display text-2xl text-[#FAF8F4] mb-4">Não sabe por onde começar?</h3>
+              <p className="text-[#FAF8F4]/80 text-sm mb-8">Agende uma avaliação gratuita com nossa equipe.</p>
+              <a 
+                href="https://wa.me/5544999999999" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] px-8 py-3 rounded-full text-xs font-semibold uppercase tracking-widest transition-colors"
+              >
+                Falar com a Equipe →
+              </a>
+            </div>
+          </FadeIn>
         </div>
       </div>
     </section>

@@ -1,76 +1,77 @@
-import { Instagram, Facebook, MapPin } from "lucide-react";
+import { Instagram, Facebook, MapPin, Phone } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-[#2A2A2A] text-white pt-20 pb-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+    <footer className="bg-[#2B2B2B] text-[#FAF8F4] pt-24 pb-12 relative overflow-hidden">
+      {/* Watermark Logo Background */}
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
+        <span className="font-display text-[20vw] select-none">Unionn</span>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           
           <div className="lg:col-span-1">
-            <a href="#hero" className="inline-block mb-6">
-              <span className="font-display font-bold text-3xl tracking-wider text-primary">
-                NURÁLI
+            <a href="#hero" className="inline-block mb-8 group">
+              <span className="font-display font-medium text-3xl tracking-tight text-[#FAF8F4]">
+                Unionn
               </span>
-              <span className="block font-sans font-light text-xs tracking-[0.2em] uppercase text-white/50 mt-1">
+              <span className="block font-sans font-light text-[10px] tracking-[0.2em] uppercase text-[#C6A35A] mt-1">
                 Odontologia
               </span>
             </a>
-            <p className="text-white/60 font-light text-sm leading-relaxed mb-6">
-              Odontologia de excelência, focada em resultados estéticos e na saúde plena do seu sorriso.
+            <p className="text-[#CFCAC3] font-sans font-light text-sm leading-relaxed mb-8">
+              Cuidando do seu sorriso em cada etapa do caminho. Experiência premium em Sarandi – PR.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/80 hover:bg-primary hover:text-white hover:border-primary transition-all">
-                <Instagram className="w-4 h-4" />
+              <a href="#" className="w-10 h-10 rounded-full border border-[#FAF8F4]/10 flex items-center justify-center text-[#C6A35A] hover:bg-[#C6A35A] hover:text-[#FAF8F4] hover:border-[#C6A35A] transition-all">
+                <Instagram size={18} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/80 hover:bg-primary hover:text-white hover:border-primary transition-all">
-                <Facebook className="w-4 h-4" />
+              <a href="#" className="w-10 h-10 rounded-full border border-[#FAF8F4]/10 flex items-center justify-center text-[#C6A35A] hover:bg-[#C6A35A] hover:text-[#FAF8F4] hover:border-[#C6A35A] transition-all">
+                <Facebook size={18} />
               </a>
             </div>
           </div>
 
           <div>
-            <h4 className="font-display text-lg mb-6">Links Rápidos</h4>
-            <ul className="space-y-3">
-              <li><a href="#about" className="text-white/60 hover:text-primary transition-colors text-sm">A Clínica</a></li>
-              <li><a href="#treatments" className="text-white/60 hover:text-primary transition-colors text-sm">Tratamentos</a></li>
-              <li><a href="#specialist" className="text-white/60 hover:text-primary transition-colors text-sm">Especialista</a></li>
-              <li><a href="#faq" className="text-white/60 hover:text-primary transition-colors text-sm">Dúvidas Frequentes</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-display text-lg mb-6">Tratamentos</h4>
-            <ul className="space-y-3">
-              <li className="text-white/60 text-sm">Lentes de Contato</li>
-              <li className="text-white/60 text-sm">Implantes Dentários</li>
-              <li className="text-white/60 text-sm">Harmonização Facial</li>
-              <li className="text-white/60 text-sm">Invisalign</li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-display text-lg mb-6">Contato</h4>
+            <h4 className="font-display text-lg mb-8 text-[#FAF8F4]">Explorar</h4>
             <ul className="space-y-4">
-              <li className="text-white/60 text-sm flex items-start gap-3">
-                <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-primary" />
-                <span>Av. Paulista, 1000 - Bela Vista<br/>São Paulo - SP</span>
+              <li><a href="#hero" className="text-[#CFCAC3] hover:text-[#C6A35A] transition-colors text-sm">Início</a></li>
+              <li><a href="#treatments" className="text-[#CFCAC3] hover:text-[#C6A35A] transition-colors text-sm">Tratamentos</a></li>
+              <li><a href="#about" className="text-[#CFCAC3] hover:text-[#C6A35A] transition-colors text-sm">Sobre Nós</a></li>
+              <li><a href="#testimonials" className="text-[#CFCAC3] hover:text-[#C6A35A] transition-colors text-sm">Depoimentos</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-display text-lg mb-8 text-[#FAF8F4]">Tratamentos</h4>
+            <ul className="space-y-4">
+              <li className="text-[#CFCAC3] text-sm">Implantes Dentários</li>
+              <li className="text-[#CFCAC3] text-sm">Ortodontia Digital</li>
+              <li className="text-[#CFCAC3] text-sm">Lentes de Contato</li>
+              <li className="text-[#CFCAC3] text-sm">Harmonização Orofacial</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-display text-lg mb-8 text-[#FAF8F4]">Unidade Sarandi</h4>
+            <ul className="space-y-6">
+              <li className="flex gap-3 text-[#CFCAC3] text-sm leading-relaxed">
+                <MapPin size={18} className="text-[#C6A35A] shrink-0" />
+                <span>Rua Pioneiro Antônio Rufo, 100<br/>Sarandi – PR</span>
               </li>
-              <li className="text-white/60 text-sm">
-                <span className="block text-white/40 uppercase tracking-wider text-xs mb-1">WhatsApp</span>
-                +55 44 9999-9999
+              <li className="flex gap-3 text-[#CFCAC3] text-sm">
+                <Phone size={18} className="text-[#C6A35A] shrink-0" />
+                <span>+55 44 9999-9999</span>
               </li>
             </ul>
           </div>
 
         </div>
 
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-white/40 text-xs text-center md:text-left">
-            &copy; {new Date().getFullYear()} Nuráli Odontologia. Todos os direitos reservados.
-          </p>
-          <p className="text-white/40 text-xs">
-            Responsável Técnico: Dr. Nome - CRO/SP 00000
-          </p>
+        <div className="border-t border-[#FAF8F4]/10 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-[#CFCAC3] text-xs">
+          <p>© {new Date().getFullYear()} Unionn Odontologia – Sarandi/PR. Todos os direitos reservados.</p>
+          <p>Responsável Técnico: Dr. Nome Sobrenome - CRO/PR 00000</p>
         </div>
       </div>
     </footer>

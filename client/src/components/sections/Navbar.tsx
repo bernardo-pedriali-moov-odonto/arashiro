@@ -8,7 +8,7 @@ export function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+      setIsScrolled(window.scrollY > 40);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -16,92 +16,86 @@ export function Navbar() {
 
   const navLinks = [
     { name: "Início", href: "#hero" },
-    { name: "A Clínica", href: "#about" },
     { name: "Tratamentos", href: "#treatments" },
-    { name: "Especialista", href: "#specialist" },
+    { name: "Sobre", href: "#about" },
     { name: "Depoimentos", href: "#testimonials" },
-    { name: "FAQ", href: "#faq" },
+    { name: "Contato", href: "#contact" },
   ];
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
+      className={`fixed z-50 transition-all duration-[350ms] ease-[cubic-bezier(0.4,0,0.2,1)] ${
         isScrolled
-          ? "bg-background/95 backdrop-blur-md shadow-md py-4"
-          : "bg-transparent py-6"
-      }`}
+          ? "top-4 left-1/2 -translate-x-1/2 rounded-full py-3 px-6 shadow-2xl w-auto min-w-[320px] md:min-w-[680px] max-w-[900px] border border-primary/20"
+          : "top-0 left-0 right-0 rounded-none py-4 px-8 w-full border-b border-primary/20"
+      } bg-[#F2EDE4]`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center">
+      <div className="max-w-7xl mx-auto px-4">
+        <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
-          <a href="#hero" className="flex items-center gap-2 group">
-            <span className="font-display font-bold text-2xl tracking-wider text-secondary group-hover:text-primary transition-colors">
-              NURÁLI
+          <a href="#hero" className="flex flex-col items-start leading-none group shrink-0">
+            <span className={`font-display font-medium text-[#2B2B2B] transition-all duration-300 ${isScrolled ? 'text-lg md:text-xl' : 'text-xl md:text-2xl'}`}>
+              Unionn
             </span>
-            <span className="font-sans font-light text-xs tracking-[0.2em] uppercase text-muted-foreground mt-1 hidden sm:block">
+            <span className={`font-sans font-light tracking-[0.1em] uppercase text-[#6F6B64] transition-all duration-300 ${isScrolled ? 'text-[8px]' : 'text-[10px]'}`}>
               Odontologia
             </span>
           </a>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-8 flex-1 justify-center">
             <ul className="flex gap-6">
               {navLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-sm font-medium uppercase tracking-wider text-foreground/80 hover:text-primary relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-primary hover:after:w-full after:transition-all after:duration-300 transition-colors"
+                    className="text-[15px] font-sans text-[#6F6B64] hover:text-[#2B2B2B] transition-colors whitespace-nowrap"
                   >
                     {link.name}
                   </a>
                 </li>
               ))}
             </ul>
-            <Button
-              asChild
-              className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-none px-8 py-6 uppercase tracking-widest text-xs font-semibold shadow-lg shadow-primary/20 hover:shadow-xl hover:-translate-y-0.5 transition-all"
-            >
-              <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
-                Agendar Consulta
-              </a>
-            </Button>
           </div>
 
-          {/* Mobile Menu Toggle */}
-          <button
-            className="md:hidden text-foreground p-2"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          >
-            {isMobileMenuOpen ? <X /> : <Menu />}
-          </button>
+          <div className="flex items-center gap-4 shrink-0">
+            <Button
+              asChild
+              className={`bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full uppercase tracking-widest text-[11px] font-semibold transition-all border-1.5 border-[#C6A35A] hover:border-[#A8843F] ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
+            >
+              <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
+                Agendar Avaliação
+              </a>
+            </Button>
+
+            {/* Mobile Menu Toggle */}
+            <button
+              className="md:hidden text-[#2B2B2B] p-2"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            >
+              {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+            </button>
+          </div>
         </div>
       </div>
 
-      {/* Mobile Nav */}
+      {/* Mobile Nav Drawer */}
       <div
-        className={`md:hidden absolute top-full left-0 w-full bg-background border-b border-border/50 shadow-lg transition-all duration-300 origin-top ${
-          isMobileMenuOpen ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0"
+        className={`md:hidden absolute top-full left-0 w-full bg-[#F2EDE4] border-b border-primary/20 shadow-lg transition-all duration-300 origin-top ${
+          isMobileMenuOpen ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0 pointer-events-none"
         }`}
       >
-        <div className="flex flex-col p-6 gap-6">
+        <div className="flex flex-col p-6 gap-2">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-base font-medium uppercase tracking-wider text-foreground hover:text-primary"
+              className="text-lg py-4 font-sans text-[#6F6B64] hover:text-[#C6A35A] transition-colors border-b border-black/5 last:border-0"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               {link.name}
             </a>
           ))}
-          <Button
-            asChild
-            className="bg-primary text-primary-foreground rounded-none w-full py-6 uppercase tracking-widest"
-          >
-            <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
-              Agendar Consulta
-            </a>
-          </Button>
         </div>
       </div>
     </nav>
