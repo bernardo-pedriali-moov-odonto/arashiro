@@ -20,7 +20,6 @@ export function Navbar() {
     { name: "Início", href: "#hero" },
     { name: "Tratamentos", href: "#treatments" },
     { name: "Sobre", href: "#about" },
-    { name: "Depoimentos", href: "#testimonials" },
     { name: "Contato", href: "#contact" },
   ];
 
@@ -30,9 +29,9 @@ export function Navbar() {
         isScrolled
           ? "top-4 left-1/2 -translate-x-1/2 rounded-full py-3 px-6 shadow-2xl w-auto min-w-[320px] md:min-w-[680px] max-w-[900px] border border-primary/20"
           : "top-0 left-0 right-0 rounded-none py-4 px-8 w-full border-b border-primary/20"
-      } bg-[#F2EDE4]`}
+      } bg-[#F2EDE4] flex justify-center`}
     >
-      <div className="max-w-7xl mx-auto px-4">
+      <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
           <a href="#hero" className="flex items-center group shrink-0">
@@ -62,7 +61,7 @@ export function Navbar() {
           <div className="flex items-center gap-4 shrink-0">
             <Button
               asChild
-              className={`bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full uppercase tracking-widest text-[11px] font-semibold transition-all border-1.5 border-[#C6A35A] hover:border-[#A8843F] ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
+              className={`hidden md:flex bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full uppercase tracking-widest text-[11px] font-semibold transition-all border-1.5 border-[#C6A35A] hover:border-[#A8843F] ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
             >
               <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
