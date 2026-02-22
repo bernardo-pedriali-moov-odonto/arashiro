@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-import logo from "@assets/marca-dagua-03-scaled-e1771785265390_1771786574252.png";
+import logo from "@assets/marca-dagua-03-scaled-e1771785265390_1771790544739.png";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);

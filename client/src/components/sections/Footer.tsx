@@ -1,4 +1,5 @@
 import { Instagram, Facebook, MapPin, Phone } from "lucide-react";
+import logo from "@assets/marca-dagua-03-scaled-e1771785265390_1771790544739.png";
 
 export function Footer() {
   return (
@@ -13,12 +14,11 @@ export function Footer() {
           
           <div className="lg:col-span-1">
             <a href="#hero" className="inline-block mb-8 group">
-              <span className="font-display font-medium text-3xl tracking-tight text-[#FAF8F4]">
-                Nuráli
-              </span>
-              <span className="block font-sans font-light text-[10px] tracking-[0.2em] uppercase text-[#C6A35A] mt-1">
-                Odontologia
-              </span>
+              <img 
+                src={logo} 
+                alt="Nuráli Odontologia" 
+                className="h-16 w-auto object-contain"
+              />
             </a>
             <p className="text-[#CFCAC3] font-sans font-light text-sm leading-relaxed mb-8">
               Cuidando do seu sorriso em cada etapa do caminho. Experiência premium em Foz do Iguaçu – PR.
