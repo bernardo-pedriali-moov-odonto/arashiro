@@ -21,7 +21,7 @@ export function Footer() {
               </span>
             </a>
             <p className="text-[#CFCAC3] font-sans font-light text-sm leading-relaxed mb-8">
-              Cuidando do seu sorriso em cada etapa do caminho. Experiência premium em Sarandi – PR.
+              Cuidando do seu sorriso em cada etapa do caminho. Experiência premium em Foz do Iguaçu – PR.
             </p>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 rounded-full border border-[#FAF8F4]/10 flex items-center justify-center text-[#C6A35A] hover:bg-[#C6A35A] hover:text-[#FAF8F4] hover:border-[#C6A35A] transition-all">
@@ -54,15 +54,15 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-display text-lg mb-8 text-[#FAF8F4]">Unidade Sarandi</h4>
+            <h4 className="font-display text-lg mb-8 text-[#FAF8F4]">Unidade Foz do Iguaçu</h4>
             <ul className="space-y-6">
               <li className="flex gap-3 text-[#CFCAC3] text-sm leading-relaxed">
                 <MapPin size={18} className="text-[#C6A35A] shrink-0" />
-                <span>Rua Pioneiro Antônio Rufo, 100<br/>Sarandi – PR</span>
+                <span>Avenida jose maria de brito 1474<br/>Foz do Iguaçu – PR – 85864320</span>
               </li>
               <li className="flex gap-3 text-[#CFCAC3] text-sm">
                 <Phone size={18} className="text-[#C6A35A] shrink-0" />
-                <span>+55 44 9999-9999</span>
+                <span>(45) 99149-1003</span>
               </li>
             </ul>
           </div>
@@ -70,7 +70,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-[#FAF8F4]/10 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-[#CFCAC3] text-xs">
-          <p>© {new Date().getFullYear()} Nuráli Odontologia – Sarandi/PR. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Nuráli Odontologia – Foz do Iguaçu/PR. Todos os direitos reservados.</p>
           <p>Responsável Técnico: Dr. Nome Sobrenome - CRO/PR 00000</p>
         </div>
       </div>

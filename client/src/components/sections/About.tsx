@@ -32,7 +32,7 @@ export function About() {
                 Na Nuráli Odontologia, nossa missão é simples:
               </h2>
               <p className="text-[#6F6B64] text-lg leading-relaxed mb-8">
-                Devolver saúde, estética e confiança através de um atendimento humanizado e tecnologia de ponta. Em Sarandi – PR, estamos prontos para transformar o seu sorriso.
+                Devolver saúde, estética e confiança através de um atendimento humanizado e tecnologia de ponta. Em Foz do Iguaçu – PR, estamos prontos para transformar o seu sorriso.
               </p>
               <div className="grid grid-cols-2 gap-4">
                 {["Atendimento personalizado", "Estrutura moderna", "Profissionais experientes", "Tratamentos seguros e eficazes"].map((item) => (
@@ -144,7 +144,7 @@ export function About() {
                   asChild
                   className="bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full px-10 py-7 uppercase tracking-widest text-sm font-semibold transition-all duration-300 shadow-lg"
                 >
-                  <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                     Solicitar uma Avaliação →
                   </a>
                 </Button>

@@ -49,7 +49,7 @@ export function Hero() {
               asChild
               className="bg-transparent hover:bg-[#C6A35A] text-[#FAF8F4] border-2 border-[#D9BC7A] rounded-full px-10 py-7 uppercase tracking-widest text-sm font-semibold transition-all duration-300"
             >
-              <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Sua Avaliação →
               </a>
             </Button>

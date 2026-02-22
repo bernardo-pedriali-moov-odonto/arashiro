@@ -65,7 +65,7 @@ export function Treatments() {
               <h3 className="font-display text-2xl text-[#FAF8F4] mb-4">Não sabe por onde começar?</h3>
               <p className="text-[#FAF8F4]/80 text-sm mb-8">Agende uma avaliação gratuita com nossa equipe.</p>
               <a 
-                href="https://wa.me/5544999999999" 
+                href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] px-8 py-3 rounded-full text-xs font-semibold uppercase tracking-widest transition-colors"

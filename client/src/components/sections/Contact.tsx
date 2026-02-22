@@ -66,8 +66,8 @@ export function Contact() {
                     <MapPin size={24} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-[#2B2B2B] uppercase tracking-widest text-xs mb-2">Unidade Sarandi</h4>
-                    <p className="text-[#6F6B64] font-light">Rua Pioneiro Antônio Rufo, 100<br/>Sarandi – PR</p>
+                    <h4 className="font-semibold text-[#2B2B2B] uppercase tracking-widest text-xs mb-2">Unidade Foz do Iguaçu</h4>
+                    <p className="text-[#6F6B64] font-light">Avenida jose maria de brito 1474<br/>Foz do Iguaçu – PR – 85864320</p>
                   </div>
                 </div>
 
@@ -77,7 +77,7 @@ export function Contact() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-[#2B2B2B] uppercase tracking-widest text-xs mb-2">WhatsApp</h4>
-                    <p className="text-[#6F6B64] font-light">+55 44 9999-9999</p>
+                    <p className="text-[#6F6B64] font-light">(45) 99149-1003</p>
                   </div>
                 </div>
 
@@ -165,7 +165,7 @@ export function Contact() {
                     className="w-full bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full py-8 uppercase tracking-widest text-xs font-semibold shadow-lg transition-all"
                     disabled={mutation.isPending}
                   >
-                    <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                       {mutation.isPending ? "Processando..." : "Agendar Minha Avaliação →"}
                     </a>
                   </Button>

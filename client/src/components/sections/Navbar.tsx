@@ -63,7 +63,7 @@ export function Navbar() {
               asChild
               className={`hidden md:flex bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full uppercase tracking-widest text-[11px] font-semibold transition-all border-1.5 border-[#C6A35A] hover:border-[#A8843F] ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
             >
-              <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
               </a>
             </Button>
