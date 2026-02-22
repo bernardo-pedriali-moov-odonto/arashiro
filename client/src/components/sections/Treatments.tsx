@@ -1,5 +1,5 @@
 import { FadeIn } from "@/components/FadeIn";
-import { Sparkles, Activity, Shield, Trash2 } from "lucide-react";
+import { Sparkles, Activity, Shield, Trash2, Scissors, HeartPulse } from "lucide-react";
 
 const treatments = [
   {
@@ -8,15 +8,25 @@ const treatments = [
     icon: <Activity className="w-8 h-8 text-[#B57A3F]" />,
   },
   {
-    title: "Ortodontia",
-    description: "Alinhie seu sorriso com aparelhos modernos e eficientes.",
-    icon: <Sparkles className="w-8 h-8 text-[#C6A35A]" />,
+    title: "HOF",
+    description: "Harmonização Orofacial para realçar sua beleza natural com procedimentos modernos.",
+    icon: <HeartPulse className="w-8 h-8 text-[#C6A35A]" />,
     featured: true,
+  },
+  {
+    title: "Ortodontia",
+    description: "Alinhe seu sorriso com aparelhos modernos e eficientes.",
+    icon: <Sparkles className="w-8 h-8 text-[#B57A3F]" />,
   },
   {
     title: "Clareamento Dental",
     description: "Dentes mais brancos e radiantes em poucas sessões.",
     icon: <Sparkles className="w-8 h-8 text-[#B57A3F]" />,
+  },
+  {
+    title: "Tratamento de Canal",
+    description: "Tecnologia avançada para tratar e salvar seus dentes com o máximo de conforto.",
+    icon: <Scissors className="w-8 h-8 text-[#B57A3F]" />,
   },
   {
     title: "Clínico Geral",
