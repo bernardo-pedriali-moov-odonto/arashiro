@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+import logo from "@assets/marca-dagua-03-scaled-e1771785265390_1771786574252.png";
+
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -33,13 +35,12 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
-          <a href="#hero" className="flex flex-col items-start leading-none group shrink-0">
-            <span className={`font-display font-medium text-[#2B2B2B] transition-all duration-300 ${isScrolled ? 'text-lg md:text-xl' : 'text-xl md:text-2xl'}`}>
-              Unionn
-            </span>
-            <span className={`font-sans font-light tracking-[0.1em] uppercase text-[#6F6B64] transition-all duration-300 ${isScrolled ? 'text-[8px]' : 'text-[10px]'}`}>
-              Odontologia
-            </span>
+          <a href="#hero" className="flex items-center group shrink-0">
+            <img 
+              src={logo} 
+              alt="Nuráli Odontologia" 
+              className={`transition-all duration-300 object-contain ${isScrolled ? 'h-8 md:h-10' : 'h-10 md:h-14'}`}
+            />
           </a>
 
           {/* Desktop Nav */}

@@ -5,7 +5,7 @@ const testimonials = [
   {
     name: "Amanda Silveira",
     role: "Paciente de Lentes de Contato",
-    text: "Eu tinha vergonha de sorrir por causa dos meus dentes. Hoje, graças à Unionn, voltei a sorrir nas fotos e no trabalho.",
+    text: "Eu tinha vergonha de sorrir por causa dos meus dentes. Hoje, graças à Nuráli, voltei a sorrir nas fotos e no trabalho.",
     tag: "Um atendimento que transforma"
   },
   {

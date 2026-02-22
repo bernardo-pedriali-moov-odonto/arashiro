@@ -14,7 +14,7 @@ export function Specialist() {
               Especialistas Dedicados a Transformar Sorrisos
             </h2>
             <p className="text-[#6F6B64] font-sans font-light text-lg">
-              Técnica, ética e cuidado em cada atendimento. Unionn Odontologia — Sarandi, Paraná.
+              Técnica, ética e cuidado em cada atendimento. Nuráli Odontologia — Sarandi, Paraná.
             </p>
           </FadeIn>
         </div>

@@ -28,7 +28,7 @@ export function About() {
                 NOSSA MISSÃO
               </span>
               <h2 className="font-display text-3xl text-[#2B2B2B] mb-6">
-                Na Unionn Odontologia, nossa missão é simples:
+                Na Nuráli Odontologia, nossa missão é simples:
               </h2>
               <p className="text-[#6F6B64] text-lg leading-relaxed mb-8">
                 Devolver saúde, estética e confiança através de um atendimento humanizado e tecnologia de ponta. Em Sarandi – PR, estamos prontos para transformar o seu sorriso.
@@ -56,7 +56,7 @@ export function About() {
                   POR QUE NOS ESCOLHER
                 </span>
                 <h2 className="font-display text-4xl md:text-5xl text-[#2B2B2B] mb-12">
-                  Por Que Escolher a Unionn Odontologia?
+                  Por Que Escolher a Nuráli Odontologia?
                 </h2>
                 
                 <div className="space-y-0">
@@ -95,6 +95,58 @@ export function About() {
                     "Transforme sua autoestima. Seu novo sorriso começa hoje."
                   </p>
                 </div>
+              </FadeIn>
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* Journey Section */}
+      <section className="py-24 md:py-32 bg-[#FAF8F4]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div className="order-2 lg:order-1 relative">
+              <FadeIn direction="right">
+                <div className="relative aspect-[4/3] rounded-[12px] overflow-hidden shadow-2xl">
+                  <img
+                    src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1000&auto=format&fit=crop"
+                    alt="Dentist interacting with patient"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              </FadeIn>
+            </div>
+            <div className="order-1 lg:order-2">
+              <FadeIn>
+                <span className="uppercase tracking-[0.2em] text-[#C6A35A] font-medium text-xs mb-4 block">
+                  SUA JORNADA
+                </span>
+                <h2 className="font-display text-4xl md:text-5xl text-[#2B2B2B] mb-8 leading-tight">
+                  Sua Jornada para um Sorriso Saudável
+                </h2>
+                <p className="text-[#6F6B64] text-lg leading-relaxed mb-10">
+                  Na Nuráli Odontologia, acreditamos que um sorriso saudável muda vidas. Nosso compromisso é proporcionar uma experiência tranquila, desde a primeira consulta até a finalização do tratamento.
+                </p>
+                <div className="flex flex-wrap gap-3 mb-12">
+                  {[
+                    "🌟 Planejamento Individualizado",
+                    "🏥 Ambiente Seguro",
+                    "🔒 Atendimento Confidencial",
+                    "🕒 Horários Flexíveis",
+                    "🤝 Equipe Humanizada"
+                  ].map((tag) => (
+                    <span key={tag} className="border border-[#C6A35A]/40 text-[#6F6B64] rounded-full px-5 py-2 text-xs font-medium">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                <Button
+                  asChild
+                  className="bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full px-10 py-7 uppercase tracking-widest text-sm font-semibold transition-all duration-300 shadow-lg"
+                >
+                  <a href="https://wa.me/5544999999999" target="_blank" rel="noopener noreferrer">
+                    Solicitar uma Avaliação →
+                  </a>
+                </Button>
               </FadeIn>
             </div>
           </div>

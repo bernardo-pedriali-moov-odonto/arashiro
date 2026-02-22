@@ -5,7 +5,7 @@ export function Footer() {
     <footer className="bg-[#2B2B2B] text-[#FAF8F4] pt-24 pb-12 relative overflow-hidden">
       {/* Watermark Logo Background */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
-        <span className="font-display text-[20vw] select-none">Unionn</span>
+        <span className="font-display text-[20vw] select-none">Nuráli</span>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -14,7 +14,7 @@ export function Footer() {
           <div className="lg:col-span-1">
             <a href="#hero" className="inline-block mb-8 group">
               <span className="font-display font-medium text-3xl tracking-tight text-[#FAF8F4]">
-                Unionn
+                Nuráli
               </span>
               <span className="block font-sans font-light text-[10px] tracking-[0.2em] uppercase text-[#C6A35A] mt-1">
                 Odontologia
@@ -70,7 +70,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-[#FAF8F4]/10 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-[#CFCAC3] text-xs">
-          <p>© {new Date().getFullYear()} Unionn Odontologia – Sarandi/PR. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Nuráli Odontologia – Sarandi/PR. Todos os direitos reservados.</p>
           <p>Responsável Técnico: Dr. Nome Sobrenome - CRO/PR 00000</p>
         </div>
       </div>
