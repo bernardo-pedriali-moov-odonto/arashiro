@@ -1,7 +1,7 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
-import drMohamed from "@assets/WhatsApp_Image_2026-02-23_at_11.51.58_1771864149694.jpeg";
-import draHanin from "@assets/WhatsApp_Image_2026-02-23_at_11.52.01_1771864149202.jpeg";
+import drMohamed from "@assets/Untitled_design_(28)_1771864194480.png";
+import draHanin from "@assets/Untitled_design_(29)_1771864194478.png";
 
 export function Specialist() {
   const specialists = [
