@@ -1,6 +1,6 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
-import heroBg from "@assets/WhatsApp_Image_2026-02-23_at_11.45.23_1771863703033.jpeg";
+import heroBg from "@assets/PHOTO-2026-02-23-11-45-25_1771864497732.jpg";
 
 export function Hero() {
   return (
@@ -13,9 +13,9 @@ export function Hero() {
         <img
           src={heroBg}
           alt="Clínica Nuráli Odontologia"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover object-[center_35%]"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-[#2B2B2B]/70 to-[#2B2B2B]/40"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-[#2B2B2B]/75 to-[#2B2B2B]/40"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
