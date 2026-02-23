@@ -45,14 +45,19 @@ export function Hero() {
           </FadeIn>
 
           <FadeIn delay={0.8}>
-            <Button
-              asChild
-              className="bg-transparent hover:bg-[#C6A35A] text-[#FAF8F4] border-2 border-[#D9BC7A] rounded-full px-10 py-7 uppercase tracking-widest text-sm font-semibold transition-all duration-300"
-            >
-              <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
-                Agendar Sua Avaliação →
-              </a>
-            </Button>
+            <div className="relative inline-block group">
+              {/* Animated Border Light */}
+              <div className="absolute -inset-[2px] rounded-full bg-gradient-to-r from-transparent via-[#C6A35A] to-transparent opacity-70 group-hover:opacity-100 blur-[2px] animate-border-spin pointer-events-none"></div>
+              
+              <Button
+                asChild
+                className="relative bg-[#2B2B2B]/40 hover:bg-[#C6A35A] text-[#FAF8F4] border border-[#C6A35A]/50 rounded-full px-10 py-7 uppercase tracking-widest text-sm font-semibold transition-all duration-500 backdrop-blur-md overflow-hidden"
+              >
+                <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
+                  Agendar Sua Avaliação →
+                </a>
+              </Button>
+            </div>
           </FadeIn>
         </div>
       </div>
