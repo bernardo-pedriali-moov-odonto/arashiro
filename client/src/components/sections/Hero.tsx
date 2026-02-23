@@ -45,19 +45,33 @@ export function Hero() {
           </FadeIn>
 
           <FadeIn delay={0.8}>
-            <div className="relative inline-block group p-[2px] rounded-full overflow-hidden">
-              {/* Rotating Light Border */}
-              <div className="absolute inset-0 bg-[conic-gradient(from_0deg,transparent_0deg,transparent_300deg,#C6A35A_360deg)] animate-border-spin opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              
-              <Button
-                asChild
-                className="relative bg-[#2B2B2B] hover:bg-[#C6A35A] text-[#FAF8F4] rounded-full px-10 py-7 uppercase tracking-widest text-sm font-semibold transition-all duration-500 backdrop-blur-md"
-              >
-                <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
-                  Agendar Sua Avaliação →
-                </a>
-              </Button>
-            </div>
+            <a
+              href="https://wa.me/5545991491003?text=Olá!%20Gostaria%20de%20agendar%20minha%20avaliação."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                inline-flex items-center gap-1
+                bg-[#111111] text-white
+                px-6 py-3
+                rounded-full
+                text-sm font-medium
+                cursor-pointer
+                transition-all duration-[250ms] ease-in-out
+                hover:scale-[1.02] hover:bg-[#1a1a1a]
+                active:scale-[0.97]
+                group
+                mt-8
+              "
+            >
+              Agendar Sua Avaliação
+              <span className="
+                inline-block
+                transition-transform duration-[250ms] ease-in-out
+                group-hover:translate-x-1
+              ">
+                →
+              </span>
+            </a>
           </FadeIn>
         </div>
       </div>
