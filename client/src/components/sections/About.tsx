@@ -1,6 +1,8 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
 
+import Captura_de_Tela_2026_02_23_a_s_14_24_10 from "@assets/Captura de Tela 2026-02-23 às 14.24.10.png";
+
 export function About() {
   return (
     <>
@@ -46,7 +48,6 @@ export function About() {
           </div>
         </div>
       </section>
-
       {/* Why Choose Us */}
       <section id="about" className="py-24 md:py-32 bg-[#FAF8F4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -85,7 +86,7 @@ export function About() {
               <FadeIn direction="left">
                 <div className="relative aspect-[3/4] rounded-[12px] overflow-hidden shadow-2xl">
                   <img
-                    src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1000&auto=format&fit=crop"
+                    src={Captura_de_Tela_2026_02_23_a_s_14_24_10}
                     alt="Clinic Professional"
                     className="w-full h-full object-cover"
                   />
