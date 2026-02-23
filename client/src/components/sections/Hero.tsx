@@ -1,5 +1,6 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
+import heroBg from "@assets/WhatsApp_Image_2026-02-23_at_11.45.23_1771863703033.jpeg";
 
 export function Hero() {
   return (
@@ -10,11 +11,11 @@ export function Hero() {
       {/* Background Image with Dark Wash */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1629909608135-ca29ed9c4bb0?q=80&w=2000&auto=format&fit=crop"
-          alt="Premium Clinic Interior"
+          src={heroBg}
+          alt="Clínica Nuráli Odontologia"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-[#2B2B2B]/60 to-[#2B2B2B]/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-[#2B2B2B]/70 to-[#2B2B2B]/40"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
