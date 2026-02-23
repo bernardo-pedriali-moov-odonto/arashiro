@@ -27,9 +27,9 @@ export function Navbar() {
     <nav
       className={`fixed z-50 transition-all duration-[350ms] ease-[cubic-bezier(0.4,0,0.2,1)] ${
         isScrolled
-          ? "top-4 left-1/2 -translate-x-1/2 rounded-full py-3 px-6 shadow-2xl w-auto min-w-[320px] md:min-w-[680px] max-w-[900px] border border-primary/20"
-          : "top-0 left-0 right-0 rounded-none py-4 px-8 w-full border-b border-primary/20"
-      } bg-[#F2EDE4] flex justify-center`}
+          ? "top-4 left-1/2 -translate-x-1/2 rounded-full py-3 px-6 shadow-2xl w-auto min-w-[320px] md:min-w-[680px] max-w-[900px] border border-primary/20 bg-[#F2EDE4]"
+          : "top-0 left-0 right-0 rounded-none py-4 px-8 w-full border-b border-white/10 bg-transparent"
+      } flex justify-center`}
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
@@ -49,7 +49,9 @@ export function Navbar() {
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-[15px] font-sans text-[#6F6B64] hover:text-[#2B2B2B] transition-colors whitespace-nowrap"
+                    className={`text-[15px] font-sans transition-colors whitespace-nowrap ${
+                      isScrolled ? "text-[#6F6B64] hover:text-[#2B2B2B]" : "text-white/90 hover:text-white"
+                    }`}
                   >
                     {link.name}
                   </a>
@@ -70,7 +72,7 @@ export function Navbar() {
 
             {/* Mobile Menu Toggle */}
             <button
-              className="md:hidden text-[#2B2B2B] p-2"
+              className={`md:hidden p-2 transition-colors ${isScrolled ? "text-[#2B2B2B]" : "text-white"}`}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
               {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
