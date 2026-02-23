@@ -15,7 +15,7 @@ export function Hero() {
           alt="Clínica Nuráli Odontologia"
           className="w-full h-full object-cover object-[center_35%]"
         />
-        <div className="absolute inset-0 from-[#2B2B2B]/75 to-[#2B2B2B]/40 bg-[#00000082]"></div>
+        <div className="absolute inset-0 from-[#2B2B2B]/75 to-[#2B2B2B]/40 bg-[#000000ad]"></div>
       </div>
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="max-w-3xl">
