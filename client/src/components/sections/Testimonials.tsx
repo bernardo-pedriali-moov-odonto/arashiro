@@ -17,7 +17,7 @@ const testimonials = [
   {
     name: "Carolina Mendes",
     role: "Paciente de Harmonização",
-    text: "Atenção aos detalhes em outro nível. O Dr. teve a paciência de planejar meu sorriso harmonicamente com meu rosto. Serviço verdadeiramente premium.",
+    text: "Atenção aos detalhes em outro nível. A Dra. teve a paciência de planejar meu sorriso harmonicamente com meu rosto. Serviço verdadeiramente premium.",
     tag: "Resultados que encantam"
   },
 ];
