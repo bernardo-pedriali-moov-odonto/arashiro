@@ -67,7 +67,7 @@ export function Contact() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-[#6B5B55] uppercase tracking-[0.16em] text-[10px] mb-2">Instituto Blanche</h4>
-                   <p className="text-[#706E69]">Atendimento em Foz do Iguaçu – PR<br/>Agende seu horário pelo WhatsApp</p>
+                    <p className="text-[#706E69]">Rua Padre Anchieta, 771 – Curitiba – PR<br/>Agende seu horário pelo WhatsApp</p>
                   </div>
                 </div>
 
@@ -77,7 +77,7 @@ export function Contact() {
                   </div>
                   <div>
                    <h4 className="font-semibold text-[#6B5B55] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
-                   <p className="text-[#706E69]">(45) 99149-1003</p>
+                    <p className="text-[#706E69]">(41) 99243-8487</p>
                   </div>
                 </div>
 

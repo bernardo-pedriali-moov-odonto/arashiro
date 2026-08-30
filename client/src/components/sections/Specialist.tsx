@@ -1,18 +1,20 @@
 import { FadeIn } from "@/components/FadeIn";
-import draSamya from "@assets/1_1788121118828.png";
-import drFernando from "@assets/2_1788121118834.png";
+import draAna from "@assets/Gemini_Generated_Image_79y9zb79y9zb79y9_1788125243389.jpeg";
+import drLuiz from "@assets/Gemini_Generated_Image_qygndrqygndrqygn_1788125210282.jpeg";
 
 export function Specialist() {
   const specialists = [
     {
-      name: "Dra. Samya Frascino",
-      role: "Ortodontia digital · Sócia fundadora",
-      image: draSamya
+      name: "Dra. Ana Paula Chornobay Pereira",
+      role: "Otorrino · Cirurgia Facial · Medicina Estética",
+      details: "Sócia fundadora · CRM-PR 35514 | RQE 29975",
+      image: draAna
     },
     {
-      name: "Dr. Fernando Viana Frascino",
-      role: "Cirurgião-dentista",
-      image: drFernando
+      name: "Prof. Dr. Luiz Felipe Pereira",
+      role: "Especialista, Mestre e Doutor",
+      details: "Professor de Prótese Dentária · PUCPR",
+      image: drLuiz
     }
   ];
 
@@ -49,6 +51,7 @@ export function Specialist() {
                    <div className="inline-block bg-[#FAFAF8] text-[#837773] px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.16em] font-semibold">
                     {specialist.role}
                   </div>
+                   <p className="mt-3 text-xs leading-relaxed text-[#706E69]">{specialist.details}</p>
                 </div>
               </div>
             </FadeIn>

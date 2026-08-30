@@ -24,7 +24,7 @@ export function Footer() {
                Uma experiência de bem-estar conduzida por tecnologia, precisão e atenção genuína.
             </p>
             <div className="flex gap-4">
-                <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full border border-white/35 flex items-center justify-center text-white/90 hover:bg-white hover:text-[#837773] hover:border-white transition-all">
+                <a href="https://instagram.com/institutoblanche" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Instituto Blanche" className="w-10 h-10 rounded-full border border-white/35 flex items-center justify-center text-white/90 hover:bg-white hover:text-[#837773] hover:border-white transition-all">
                 <Instagram size={18} />
               </a>
                 <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full border border-white/35 flex items-center justify-center text-white/90 hover:bg-white hover:text-[#837773] hover:border-white transition-all">
@@ -71,7 +71,7 @@ export function Footer() {
 
           <div className="border-t border-white/30 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-white/70 text-xs">
            <p>© {new Date().getFullYear()} Instituto Blanche – Medicina e Odontologia. Todos os direitos reservados.</p>
-          <p>Responsável Técnico: Dr. Nome Sobrenome - CRO/PR 00000</p>
+           <p>Responsável Técnica: Dra. Ana Paula Chornobay Pereira – CRM-PR 35514 | RQE 29975</p>
         </div>
       </div>
     </footer>

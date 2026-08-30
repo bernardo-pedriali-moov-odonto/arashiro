@@ -51,7 +51,7 @@ export function Navbar() {
               asChild
               className="hidden h-9 rounded-full bg-white/15 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white ring-1 ring-white/35 backdrop-blur-sm transition-all hover:bg-white/25 md:flex"
             >
-              <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5541992438487?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
               </a>
             </Button>

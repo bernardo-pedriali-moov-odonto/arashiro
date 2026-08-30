@@ -177,7 +177,7 @@ export function Treatments() {
               <p className="text-sm text-white/75">Agende uma avaliação e converse com nossa equipe.</p>
             </div>
             <a
-              href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+              href="https://wa.me/5541992438487?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
               target="_blank"
               rel="noopener noreferrer"
               className="shrink-0 rounded-full bg-white px-7 py-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#1D1D1F] transition-colors hover:bg-[#1D1D1F] hover:text-white"
