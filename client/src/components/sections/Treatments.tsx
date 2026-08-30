@@ -103,7 +103,7 @@ export function Treatments() {
   }, [trackDistance]);
 
   return (
-    <section id="treatments" data-nav-theme="light" className="bg-[#F1EFEA]">
+    <section id="treatments" data-nav-theme="light" className="relative z-10 bg-[#F1EFEA]">
       <div ref={stageRef} style={{ height: `calc(100vh + ${trackDistance}px)` }} className="relative">
         <div ref={viewportRef} className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden bg-[#F1EFEA] py-8 md:py-10">
           <div className="mx-auto mb-5 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-6 lg:px-8">

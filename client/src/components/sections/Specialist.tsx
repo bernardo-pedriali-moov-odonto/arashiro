@@ -17,7 +17,7 @@ export function Specialist() {
   ];
 
   return (
-    <section id="specialist" data-nav-theme="light" className="bg-white py-28 md:py-36">
+    <section id="specialist" data-nav-theme="light" className="relative z-10 bg-white py-28 md:py-36">
       <div className="mx-auto max-w-7xl bg-white px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>
