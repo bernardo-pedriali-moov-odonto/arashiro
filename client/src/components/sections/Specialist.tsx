@@ -42,7 +42,7 @@ export function Specialist() {
           </FadeIn>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
           {specialists.map((specialist, i) => (
             <FadeIn key={specialist.name} delay={i * 0.1} direction="up">
                <div className="group overflow-hidden rounded-[24px] border border-[#07285A]/10 bg-white shadow-[0_4px_24px_rgba(7,40,90,0.08)] hover:shadow-[0_16px_40px_rgba(7,40,90,0.14)] hover:-translate-y-1 transition-all duration-500">
