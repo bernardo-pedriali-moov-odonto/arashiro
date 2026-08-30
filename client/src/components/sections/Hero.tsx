@@ -1,6 +1,6 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
-import heroBg from "@assets/PHOTO-2026-02-23-11-45-25_1771864497732.jpg";
+import heroBg from "@assets/Um-novo-conceito-em-consultorio-clean-Rianne-de-Sa-arquite-em_1788119860738.webp";
 
 export function Hero() {
   return (
