@@ -15,7 +15,7 @@ export function Navbar() {
 
   return (
     <nav
-      className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-white/[0.10] px-5 py-3 shadow-none backdrop-blur-2xl backdrop-saturate-150 md:px-8"
+      className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-transparent px-5 py-3 shadow-none backdrop-blur-2xl backdrop-saturate-150 md:px-8"
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
