@@ -1,4 +1,5 @@
 import { Instagram, Facebook, MapPin, Phone } from "lucide-react";
+import logoWhite from "@assets/LOGO_VF_BRANCO_1788116476384.png";
 
 export function Footer() {
   return (
@@ -12,12 +13,12 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           
           <div className="lg:col-span-1">
-            <a href="#hero" className="inline-flex items-center gap-3 mb-8 group" aria-label="Studio Viana Frascino, início">
-              <span className="flex items-center justify-center h-10 w-10 rounded-full border border-[#AEA3A0] text-[#D7C4BE] text-xs font-medium tracking-[-0.08em]">VF</span>
-              <span className="leading-[0.9]">
-                <span className="block text-sm font-medium tracking-[0.12em] uppercase">Studio Viana</span>
-                <span className="block text-[9px] text-white/50 tracking-[0.18em] uppercase mt-1">Frascino · Odontologia Digital</span>
-              </span>
+            <a href="#hero" className="inline-block mb-8 group" aria-label="Studio Viana Frascino, início">
+              <img
+                src={logoWhite}
+                alt="Studio Viana Frascino — Odontologia Digital"
+                className="h-12 w-auto object-contain"
+              />
             </a>
              <p className="text-white/55 font-sans text-sm leading-relaxed mb-8">
                Uma experiência de bem-estar conduzida por tecnologia, precisão e atenção genuína.

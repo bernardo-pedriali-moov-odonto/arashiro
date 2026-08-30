@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoPrimary from "@assets/LOGO_VF2_1788116476383.png";
+import logoWhite from "@assets/LOGO_VF_BRANCO_1788116476384.png";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -32,14 +34,12 @@ export function Navbar() {
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
-            <a href="#hero" className="flex items-center gap-3 group shrink-0" aria-label="Studio Viana Frascino, início">
-              <span className={`flex items-center justify-center rounded-full border font-medium tracking-[-0.08em] transition-all duration-500 ${isScrolled ? "h-8 w-8 border-[#AEA3A0] text-[#6F6663] text-[11px]" : "h-9 w-9 border-white/50 text-white text-xs"}`}>
-                VF
-              </span>
-              <span className={`leading-[0.9] transition-colors duration-500 ${isScrolled ? "text-[#1D1D1F]" : "text-white"}`}>
-                <span className="block text-[12px] md:text-[13px] font-medium tracking-[0.12em] uppercase">Studio Viana</span>
-                <span className={`block text-[8px] md:text-[9px] tracking-[0.18em] uppercase mt-1 ${isScrolled ? "text-[#706E69]" : "text-white/65"}`}>Frascino · Odontologia Digital</span>
-              </span>
+            <a href="#hero" className="flex items-center group shrink-0" aria-label="Studio Viana Frascino, início">
+              <img
+                src={isScrolled ? logoPrimary : logoWhite}
+                alt="Studio Viana Frascino — Odontologia Digital"
+                className="h-8 md:h-10 w-auto object-contain transition-all duration-500"
+              />
           </a>
 
           {/* Desktop Nav */}
