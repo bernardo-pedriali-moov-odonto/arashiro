@@ -2,6 +2,7 @@ import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
 
 import Captura_de_Tela_2026_02_23_a_s_14_24_10 from "@assets/Captura de Tela 2026-02-23 às 14.24.10.png";
+import blancheIcon from "@assets/instituto-blanche-icon.png";
 
 export function AboutMission() {
   return (
@@ -15,7 +16,11 @@ export function AboutMission() {
               <span className="text-[10px] uppercase tracking-[0.18em] text-[#FAFAF8]/70 mt-2">Desde<br/>o início</span>
             </div>
             <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#AEA3A0] flex flex-col items-center justify-center text-center shadow-xl">
-              <span className="text-4xl md:text-5xl font-medium tracking-[-0.06em] text-white">VF</span>
+              <img
+                src={blancheIcon}
+                alt="Símbolo do Instituto Blanche"
+                className="h-16 w-16 object-contain md:h-20 md:w-20"
+              />
               <span className="text-[10px] uppercase tracking-[0.18em] text-white/75 mt-2">Cuidado<br/>personalizado</span>
             </div>
           </div>
@@ -130,7 +135,7 @@ export function About() {
                   Sua Jornada para um Sorriso Saudável
                 </h2>
                  <p className="text-[#706E69] text-lg leading-relaxed mb-10">
-                  No Studio Viana Frascino, acreditamos que cuidar do sorriso pode ser uma experiência de bem-estar. Nosso compromisso é acompanhar você com tecnologia, precisão e atenção genuína.
+                   No Instituto Blanche, acreditamos que cuidar do sorriso pode ser uma experiência de bem-estar. Nosso compromisso é acompanhar você com tecnologia, precisão e atenção genuína.
                 </p>
                 <div className="flex flex-wrap gap-3 mb-12">
                   {[

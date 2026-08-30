@@ -1,23 +1,23 @@
 import { Instagram, Facebook, MapPin, Phone } from "lucide-react";
-import logoWhite from "@assets/LOGO_VF_BRANCO_1788116476384.png";
+import blancheLogo from "@assets/instituto-blanche-logo-trimmed.png";
 
 export function Footer() {
   return (
     <footer data-nav-theme="dark" className="relative overflow-hidden bg-[#AEA3A0] pb-12 pt-24 text-white">
       {/* Watermark Logo Background */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
-         <span className="display-serif italic text-[20vw] select-none">Viana</span>
+         <span className="display-serif italic text-[20vw] select-none">Blanche</span>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           
           <div className="lg:col-span-1">
-            <a href="#hero" className="inline-block mb-8 group" aria-label="Studio Viana Frascino, início">
+            <a href="#hero" className="inline-block mb-8 group" aria-label="Instituto Blanche, início">
               <img
-                src={logoWhite}
-                alt="Studio Viana Frascino — Odontologia Digital"
-                className="h-12 w-auto object-contain"
+                src={blancheLogo}
+                alt="Instituto Blanche — Medicina e Odontologia"
+                className="h-20 w-auto object-contain"
               />
             </a>
              <p className="text-white/85 font-sans text-sm leading-relaxed mb-8">
@@ -54,7 +54,7 @@ export function Footer() {
           </div>
 
           <div>
-             <h4 className="font-medium text-base mb-8 text-white">Studio Viana Frascino</h4>
+             <h4 className="font-medium text-base mb-8 text-white">Instituto Blanche</h4>
             <ul className="space-y-6">
                 <li className="flex gap-3 text-white/75 text-sm leading-relaxed">
                   <MapPin size={18} className="text-white/90 shrink-0" />
@@ -70,7 +70,7 @@ export function Footer() {
         </div>
 
           <div className="border-t border-white/30 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-white/70 text-xs">
-          <p>© {new Date().getFullYear()} Studio Viana Frascino – Odontologia Digital. Todos os direitos reservados.</p>
+           <p>© {new Date().getFullYear()} Instituto Blanche – Medicina e Odontologia. Todos os direitos reservados.</p>
           <p>Responsável Técnico: Dr. Nome Sobrenome - CRO/PR 00000</p>
         </div>
       </div>

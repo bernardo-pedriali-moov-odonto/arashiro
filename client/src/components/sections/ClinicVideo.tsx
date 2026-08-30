@@ -26,7 +26,7 @@ export function ClinicVideo() {
             <figure className="group relative h-full min-h-[480px] overflow-hidden bg-[#E8E3DF] md:min-h-[680px]">
               <img
                 src={spaceImage}
-                alt="Recepção e ambiente do Studio Viana Frascino"
+                alt="Recepção e ambiente do Instituto Blanche"
                 className="h-full w-full object-cover object-[center_45%] transition duration-700 ease-out group-hover:scale-[1.03]"
               />
               <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/55 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white/85 md:px-8 md:pb-8">

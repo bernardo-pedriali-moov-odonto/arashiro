@@ -66,7 +66,7 @@ export function Contact() {
                     <MapPin size={24} />
                   </div>
                   <div>
-                   <h4 className="font-semibold text-[#6B5B55] uppercase tracking-[0.16em] text-[10px] mb-2">Studio Viana Frascino</h4>
+                    <h4 className="font-semibold text-[#6B5B55] uppercase tracking-[0.16em] text-[10px] mb-2">Instituto Blanche</h4>
                    <p className="text-[#706E69]">Atendimento em Foz do Iguaçu – PR<br/>Agende seu horário pelo WhatsApp</p>
                   </div>
                 </div>

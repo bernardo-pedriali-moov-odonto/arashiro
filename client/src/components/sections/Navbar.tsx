@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPrimary from "@assets/LOGO_VF2_1788116476383.png";
+import logoPrimary from "@assets/instituto-blanche-logo-trimmed.png";
 import navTexture from "@assets/Gemini_Generated_Image_1qaxt31qaxt31qax_1788124819565.jpeg";
 
 export function Navbar() {
@@ -22,11 +22,11 @@ export function Navbar() {
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
-            <a href="#hero" className="flex items-center group shrink-0" aria-label="Studio Viana Frascino, início">
+            <a href="#hero" className="flex items-center group shrink-0" aria-label="Instituto Blanche, início">
               <img
                 src={logoPrimary}
-                alt="Studio Viana Frascino — Odontologia Digital"
-                className="h-9 w-auto object-contain md:h-11"
+                alt="Instituto Blanche — Medicina e Odontologia"
+                className="h-10 w-auto object-contain md:h-12"
               />
           </a>
 

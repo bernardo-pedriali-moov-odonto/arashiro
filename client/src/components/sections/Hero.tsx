@@ -13,7 +13,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           src={heroBg}
-          alt="Ambiente do Studio Viana Frascino Odontologia Digital"
+          alt="Ambiente do Instituto Blanche Medicina e Odontologia"
           className="w-full h-full object-cover object-[center_35%] saturate-[0.72]"
         />
         <div className="absolute inset-0 bg-[linear-gradient(0deg,rgba(12,12,13,0.82)_0%,rgba(12,12,13,0.2)_42%,rgba(12,12,13,0.04)_76%)]"></div>
@@ -23,7 +23,7 @@ export function Hero() {
           <div className="max-w-4xl">
             <FadeIn delay={0.05}>
               <span className="mb-4 block text-[10px] font-semibold uppercase tracking-[0.24em] text-white/75">
-                Studio Viana Frascino · Desde 2011
+                Instituto Blanche · Desde 2011
               </span>
             </FadeIn>
             <FadeIn delay={0.1}>
