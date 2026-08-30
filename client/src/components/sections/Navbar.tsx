@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPrimary from "@assets/Untitled_design__5_-removebg-preview_-_Edited_1788127728417.png";
+import logoIcon from "@assets/instituto-blanche-icon-new.png";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -20,12 +20,20 @@ export function Navbar() {
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
-            <a href="#hero" className="flex items-center group shrink-0" aria-label="Instituto Blanche, início">
+            <a href="#hero" className="group flex shrink-0 items-center gap-2.5 md:gap-4" aria-label="Instituto Blanche, início">
               <img
-                src={logoPrimary}
-                alt="Instituto Blanche — Medicina e Odontologia"
-                className="h-20 w-auto object-contain md:h-24"
+                src={logoIcon}
+                alt=""
+                className="h-14 w-14 shrink-0 object-contain md:h-20 md:w-20"
               />
+              <span className="text-white">
+                <span className="block whitespace-nowrap text-[17px] font-bold leading-none tracking-[-0.025em] md:text-[26px]">
+                  Instituto Blanche
+                </span>
+                <span className="mt-1.5 block whitespace-nowrap text-[8px] font-normal leading-none tracking-[0.17em] text-white/90 md:text-[12px]">
+                  Medicina e Odontologia
+                </span>
+              </span>
           </a>
 
           {/* Desktop Nav */}
