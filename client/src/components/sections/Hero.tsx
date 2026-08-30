@@ -1,6 +1,6 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
-import heroBg from "@assets/clnica_portuguesa_4_1788121914851.jpg";
+import heroBg from "@assets/Gemini_Generated_Image_9ckjf19ckjf19ckj_1788126812189.jpeg";
 
 export function Hero() {
   return (
