@@ -116,11 +116,14 @@ export function Treatments() {
             </FadeIn>
           </div>
 
-          <div ref={railViewportRef} className="mx-auto w-full max-w-[1180px] overflow-hidden" aria-label="Galeria de especialidades">
+          <div ref={railViewportRef} className="relative left-1/2 w-screen -translate-x-1/2 overflow-hidden" aria-label="Galeria de especialidades">
             <div
               ref={trackRef}
-              style={{ transform: `translate3d(${trackOffset}px, 0, 0)` }}
-              className="flex w-max gap-5 pl-4 will-change-transform sm:gap-6 sm:pl-6 lg:pl-8"
+              style={{
+                transform: `translate3d(${trackOffset}px, 0, 0)`,
+                paddingLeft: "max(1rem, calc((100vw - 1180px) / 2 + 1rem))",
+              }}
+              className="flex w-max gap-5 will-change-transform sm:gap-6"
             >
           {treatments.map((t, i) => (
             <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full shrink-0">
@@ -140,6 +143,7 @@ export function Treatments() {
                     <span>0{i + 1}</span>
                     <span>Especialidade</span>
                   </div>
+            <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-24 bg-gradient-to-l from-[#F1EFEA] via-[#F1EFEA]/80 to-transparent md:w-40" />
                 </div>
                 <div className="flex min-h-[185px] flex-col p-6 md:p-7">
                   <h3 className="mb-3 text-2xl font-medium tracking-[-0.04em] text-[#1D1D1F]">{t.title}</h3>
