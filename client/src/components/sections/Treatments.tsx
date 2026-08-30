@@ -105,8 +105,8 @@ export function Treatments() {
   return (
     <section id="treatments" data-nav-theme="light" className="bg-[#F1EFEA]">
       <div ref={stageRef} style={{ height: `calc(100vh + ${trackDistance}px)` }} className="relative">
-        <div ref={viewportRef} className="sticky top-0 flex h-screen min-h-[680px] flex-col justify-center overflow-hidden bg-[#F1EFEA] py-16 md:py-20">
-          <div className="mx-auto mb-8 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-10 lg:px-8">
+        <div ref={viewportRef} className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden bg-[#F1EFEA] py-8 md:py-10">
+          <div className="mx-auto mb-5 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-6 lg:px-8">
             <FadeIn>
               <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
               <h2 className="section-title mb-5 text-[#1D1D1F]">Especialidades para uma jornada completa.</h2>
@@ -126,30 +126,30 @@ export function Treatments() {
               className="flex w-max gap-5 will-change-transform sm:gap-6"
             >
           {treatments.map((t, i) => (
-            <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full shrink-0">
+            <FadeIn key={t.title} delay={i * 0.08} direction="up" className="shrink-0">
               <article
                 tabIndex={0}
-                    className={`group relative h-full min-h-[520px] w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-3" : ""}`}
+                    className={`group relative w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-2" : ""}`}
               >
-                <div className="relative h-[275px] overflow-hidden bg-[#F1EFEA] sm:h-[320px] lg:h-[350px]">
+                <div style={{ height: "clamp(180px, 32vh, 260px)" }} className="relative overflow-hidden bg-[#F1EFEA]">
                   <img
                     src={t.image}
                     alt={`Imagem representando ${t.title}`}
                     loading={i === 0 ? "eager" : "lazy"}
                     className="h-full w-full object-cover transition duration-700 ease-out md:group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
                   <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.35)]">
                     <span>0{i + 1}</span>
                     <span>Especialidade</span>
                   </div>
-            <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-24 bg-gradient-to-l from-[#F1EFEA] via-[#F1EFEA]/80 to-transparent md:w-40" />
                 </div>
-                <div className="flex min-h-[185px] flex-col p-6 md:p-7">
-                  <h3 className="mb-3 text-2xl font-medium tracking-[-0.04em] text-[#1D1D1F]">{t.title}</h3>
-                  <p className="max-w-sm text-sm leading-relaxed text-[#706E69]">{t.description}</p>
-                  <div className="mt-4 max-h-40 overflow-hidden transition-all duration-500 md:max-h-0 md:opacity-0 md:group-hover:max-h-40 md:group-hover:opacity-100 md:group-focus:max-h-40 md:group-focus:opacity-100">
-                    <ul className="space-y-1.5 border-t border-[#1D1D1F]/10 pt-4 text-xs leading-relaxed text-[#706E69]">
+                <div className="grid gap-4 p-5 md:min-h-[178px] md:grid-cols-[0.9fr_1.1fr] md:gap-6 md:p-6">
+                  <div>
+                    <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#1D1D1F] md:text-2xl">{t.title}</h3>
+                    <p className="max-w-sm text-xs leading-relaxed text-[#706E69] md:text-sm">{t.description}</p>
+                  </div>
+                  <div className="border-t border-[#1D1D1F]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+                    <ul className="space-y-1 text-[11px] leading-relaxed text-[#706E69] md:text-xs">
                       {t.items.map((item) => (
                         <li key={item} className="flex gap-2">
                           <span className="text-[#AEA3A0]">+</span>
@@ -158,13 +158,13 @@ export function Treatments() {
                       ))}
                     </ul>
                   </div>
-                  <span className="mt-auto pt-5 text-xl text-[#837773] transition-transform duration-300 md:group-hover:translate-x-1">↗</span>
                 </div>
               </article>
             </FadeIn>
           ))}
               <div aria-hidden="true" style={{ width: trailingSpace }} className="shrink-0" />
           </div>
+            <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-24 bg-gradient-to-l from-[#F1EFEA] via-[#F1EFEA]/80 to-transparent md:w-40" />
         </div>
       </div>
       </div>
