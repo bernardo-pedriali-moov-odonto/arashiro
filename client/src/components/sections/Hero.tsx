@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-[720px] h-screen flex items-center overflow-hidden pt-20 bg-[#1D1D1F]"
+      className="sticky top-0 z-0 relative min-h-[720px] h-screen flex items-center overflow-hidden pt-20 bg-[#1D1D1F]"
     >
       {/* Background Image with Dark Wash */}
       <div className="absolute inset-0 z-0">
