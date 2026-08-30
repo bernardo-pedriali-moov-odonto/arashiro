@@ -105,19 +105,19 @@ export function Treatments() {
             </FadeIn>
           </div>
 
-          <div ref={railViewportRef} className="mx-auto w-[calc(100vw-2rem)] max-w-3xl overflow-hidden" aria-label="Galeria de especialidades">
+          <div ref={railViewportRef} className="mx-auto w-full max-w-[1180px] overflow-hidden" aria-label="Galeria de especialidades">
             <div
               ref={trackRef}
               style={{ transform: `translate3d(${trackOffset}px, 0, 0)` }}
-              className="flex w-max gap-5 will-change-transform sm:gap-6"
+              className="flex w-max gap-5 pl-4 will-change-transform sm:gap-6 sm:pl-6 lg:pl-8"
             >
           {treatments.map((t, i) => (
             <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full shrink-0">
               <article
                 tabIndex={0}
-                    className={`group relative h-full min-h-[520px] w-[calc(100vw-2rem)] max-w-3xl shrink-0 overflow-hidden rounded-[30px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] ${t.featured ? "lg:-translate-y-3" : ""}`}
+                    className={`group relative h-full min-h-[520px] w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-3" : ""}`}
               >
-                <div className="relative h-[285px] overflow-hidden bg-[#F1EFEA]">
+                <div className="relative h-[275px] overflow-hidden bg-[#F1EFEA] sm:h-[320px] lg:h-[350px]">
                   <img
                     src={t.image}
                     alt={`Imagem representando ${t.title}`}
@@ -130,7 +130,7 @@ export function Treatments() {
                     <span>Especialidade</span>
                   </div>
                 </div>
-                <div className="flex min-h-[255px] flex-col p-6 md:p-7">
+                <div className="flex min-h-[185px] flex-col p-6 md:p-7">
                   <h3 className="mb-3 text-2xl font-medium tracking-[-0.04em] text-[#1D1D1F]">{t.title}</h3>
                   <p className="max-w-sm text-sm leading-relaxed text-[#706E69]">{t.description}</p>
                   <div className="mt-4 max-h-40 overflow-hidden transition-all duration-500 md:max-h-0 md:opacity-0 md:group-hover:max-h-40 md:group-hover:opacity-100 md:group-focus:max-h-40 md:group-focus:opacity-100">
