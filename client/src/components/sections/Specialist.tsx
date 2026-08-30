@@ -1,6 +1,7 @@
 import { FadeIn } from "@/components/FadeIn";
 import draAna from "@assets/Untitled_design_(3)_1788125808335.png";
 import drLuiz from "@assets/Gemini_Generated_Image_qygndrqygndrqygn_1788125210282.jpeg";
+import draGiovanna from "@assets/671816356_18178773283384628_3974816224339363587_n_1788126212711.jpg";
 
 export function Specialist() {
   const specialists = [
@@ -15,6 +16,12 @@ export function Specialist() {
       role: "Especialista, Mestre e Doutor",
       details: "Professor de Prótese Dentária · PUCPR",
       image: drLuiz
+    },
+    {
+      name: "Dra. Giovanna Rodacki",
+      role: "Cirurgiã-Dentista",
+      details: "CROPR 40929 · Formada com honras pela UFPR · Atendimento a pacientes especiais",
+      image: draGiovanna
     }
   ];
 
