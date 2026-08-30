@@ -54,11 +54,22 @@ export function Treatments() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [trackDistance, setTrackDistance] = useState(0);
   const [trackOffset, setTrackOffset] = useState(0);
+  const [trailingSpace, setTrailingSpace] = useState(0);
 
   useEffect(() => {
     const measureTrack = () => {
       if (!railViewportRef.current || !trackRef.current) return;
-      setTrackDistance(Math.max(0, trackRef.current.scrollWidth - railViewportRef.current.clientWidth));
+      const firstCard = trackRef.current.firstElementChild as HTMLElement | null;
+      if (!firstCard) return;
+
+      const trackStyles = window.getComputedStyle(trackRef.current);
+      const gap = parseFloat(trackStyles.columnGap || trackStyles.gap) || 0;
+      const leftPadding = parseFloat(trackStyles.paddingLeft) || 0;
+      const cardWidth = firstCard.getBoundingClientRect().width;
+      const viewportWidth = railViewportRef.current.clientWidth;
+
+      setTrailingSpace(Math.max(0, viewportWidth - leftPadding - cardWidth));
+      setTrackDistance(Math.max(0, (treatments.length - 1) * (cardWidth + gap)));
     };
 
     measureTrack();
@@ -148,6 +159,7 @@ export function Treatments() {
               </article>
             </FadeIn>
           ))}
+              <div aria-hidden="true" style={{ width: trailingSpace }} className="shrink-0" />
           </div>
         </div>
       </div>
