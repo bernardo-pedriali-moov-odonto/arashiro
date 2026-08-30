@@ -2,8 +2,6 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-import logo from "@assets/marca-dagua-03-scaled-e1771785265390_1771790544739.png";
-
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -34,12 +32,14 @@ export function Navbar() {
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
-          <a href="#hero" className="flex items-center group shrink-0">
-            <img
-              src={logo} 
-              alt="Nuráli Odontologia" 
-              className={`transition-all duration-500 object-contain ${isScrolled ? 'h-7 md:h-8' : 'h-9 md:h-11'}`}
-            />
+            <a href="#hero" className="flex items-center gap-3 group shrink-0" aria-label="Studio Viana Frascino, início">
+              <span className={`flex items-center justify-center rounded-full border font-medium tracking-[-0.08em] transition-all duration-500 ${isScrolled ? "h-8 w-8 border-[#AEA3A0] text-[#6F6663] text-[11px]" : "h-9 w-9 border-white/50 text-white text-xs"}`}>
+                VF
+              </span>
+              <span className={`leading-[0.9] transition-colors duration-500 ${isScrolled ? "text-[#1D1D1F]" : "text-white"}`}>
+                <span className="block text-[12px] md:text-[13px] font-medium tracking-[0.12em] uppercase">Studio Viana</span>
+                <span className={`block text-[8px] md:text-[9px] tracking-[0.18em] uppercase mt-1 ${isScrolled ? "text-[#706E69]" : "text-white/65"}`}>Frascino · Odontologia Digital</span>
+              </span>
           </a>
 
           {/* Desktop Nav */}
@@ -63,7 +63,7 @@ export function Navbar() {
           <div className="flex items-center gap-4 shrink-0">
             <Button
               asChild
-              className={`hidden md:flex bg-[#B8753F] hover:bg-[#92582D] text-white rounded-full uppercase tracking-[0.16em] text-[10px] font-semibold transition-all ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
+              className={`hidden md:flex bg-[#1D1D1F] hover:bg-[#837773] text-white rounded-full uppercase tracking-[0.16em] text-[10px] font-semibold transition-all ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
             >
               <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
@@ -96,7 +96,7 @@ export function Navbar() {
             <a
               key={link.name}
               href={link.href}
-              className="text-base py-4 font-medium text-[#706E69] hover:text-[#B8753F] transition-colors border-b border-black/5 last:border-0"
+              className="text-base py-4 font-medium text-[#706E69] hover:text-[#837773] transition-colors border-b border-black/5 last:border-0"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               {link.name}

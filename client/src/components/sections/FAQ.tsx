@@ -8,24 +8,24 @@ import {
 
 const faqs = [
   {
-    question: "Vocês fazem implantes dentários?",
-    answer: "Sim, somos especialistas em reabilitação oral com implantes de alta tecnologia, garantindo segurança e naturalidade.",
+    question: "Como funciona a primeira consulta?",
+    answer: "Começamos com uma conversa cuidadosa sobre suas expectativas e necessidades. Em seguida, usamos recursos digitais para construir um diagnóstico claro e um plano personalizado.",
   },
   {
-    question: "A clínica atende ortodontia?",
-    answer: "Sim, oferecemos desde aparelhos convencionais até os modernos alinhadores invisíveis para um tratamento discreto.",
+    question: "Quais especialidades o Studio oferece?",
+    answer: "Atuamos em Dentística Estética, Reabilitação Oral, Implantodontia, Endodontia, Periodontia e Ortodontia, com planejamento integrado sempre que necessário.",
   },
   {
-    question: "Como funciona o clareamento dental?",
-    answer: "Realizamos clareamento de consultório e supervisionado, utilizando géis de alta performance para resultados rápidos e duradouros.",
+    question: "O atendimento é personalizado?",
+    answer: "Sim. Cada caso é conduzido de acordo com seu momento, seus objetivos e sua rotina, com acompanhamento próximo e comunicação transparente.",
   },
   {
-    question: "Qual o valor da consulta de avaliação?",
-    answer: "Os valores são passados após uma breve triagem inicial. Entre em contato pelo WhatsApp para agendar sua conversa.",
+    question: "A odontologia digital substitui o cuidado humano?",
+    answer: "Não. A tecnologia amplia a precisão do diagnóstico e do planejamento, enquanto o cuidado humano orienta cada decisão e torna a jornada mais confortável.",
   },
   {
-    question: "Vocês atendem convênio?",
-    answer: "Atendemos de forma particular para garantir o tempo e a qualidade premium que seu sorriso merece, mas emitimos documentação para reembolso.",
+    question: "Como posso agendar uma avaliação?",
+    answer: "Você pode falar conosco pelo WhatsApp ou preencher o formulário de contato. Nossa equipe retornará para encontrar o melhor horário para você.",
   },
 ];
 
@@ -51,7 +51,7 @@ export function FAQ() {
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
                <AccordionItem key={index} value={`item-${index}`} className="border-[#1D1D1F]/15">
-                 <AccordionTrigger className="font-medium text-lg md:text-xl text-left text-[#1D1D1F] hover:text-[#B8753F] transition-colors py-7">
+                 <AccordionTrigger className="font-medium text-lg md:text-xl text-left text-[#1D1D1F] hover:text-[#837773] transition-colors py-7">
                   {faq.question}
                 </AccordionTrigger>
                  <AccordionContent className="text-[#706E69] font-sans leading-relaxed pb-7 text-base max-w-2xl">

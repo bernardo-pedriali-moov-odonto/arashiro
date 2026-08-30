@@ -6,13 +6,13 @@ import draHanin from "@assets/Untitled_design_(29)_1771864194478.png";
 export function Specialist() {
   const specialists = [
     {
-      name: "Mohamed Moussa",
-      role: "Implantodontista",
+      name: "Dr. Mohamed Moussa",
+      role: "Implantodontista · Sócio fundador",
       image: drMohamed
     },
     {
-      name: "Hanin Omais",
-      role: "Especialista em HOF",
+      name: "Dra. Hanin Omais",
+      role: "Especialista em estética",
       image: draHanin
     }
   ];
@@ -29,7 +29,7 @@ export function Specialist() {
               Especialistas Dedicados a Transformar Sorrisos
             </h2>
              <p className="text-[#706E69] font-sans text-lg">
-              Técnica, ética e cuidado em cada atendimento. Nuráli Odontologia — Foz do Iguaçu, Paraná.
+              Experiência clínica, escuta genuína e precisão para cuidar do seu sorriso com mais tranquilidade.
             </p>
           </FadeIn>
         </div>
@@ -47,7 +47,7 @@ export function Specialist() {
                 </div>
                 <div className="p-6">
                    <h4 className="text-xl font-medium text-[#1D1D1F] mb-2">{specialist.name}</h4>
-                   <div className="inline-block bg-[#FAFAF8] text-[#B8753F] px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.16em] font-semibold">
+                   <div className="inline-block bg-[#FAFAF8] text-[#837773] px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.16em] font-semibold">
                     {specialist.role}
                   </div>
                 </div>

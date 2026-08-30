@@ -54,25 +54,25 @@ export function Contact() {
                 CONTATO
               </span>
                <h2 className="section-title text-[#1D1D1F] mb-8">
-                 Reserve seu <span className="display-serif italic text-[#B8753F]">horário.</span>
+                 Reserve seu <span className="display-serif italic text-[#837773]">horário.</span>
               </h2>
                <p className="text-[#706E69] mb-12 text-lg leading-relaxed max-w-lg">
-                Entre em contato conosco pelo WhatsApp para um atendimento imediato ou preencha o formulário e nossa concierge retornará o contato.
+                 Fale com nossa equipe pelo WhatsApp ou envie seus dados. Vamos entender o que você procura e indicar o próximo passo com calma.
               </p>
 
               <div className="space-y-10">
                 <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#B8753F] shrink-0">
+                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#837773] shrink-0">
                     <MapPin size={24} />
                   </div>
                   <div>
-                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">Unidade Foz do Iguaçu</h4>
-                   <p className="text-[#706E69]">Avenida José Maria de Brito, 1474<br/>Foz do Iguaçu – PR – 85864-320</p>
+                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">Studio Viana Frascino</h4>
+                   <p className="text-[#706E69]">Atendimento em Foz do Iguaçu – PR<br/>Agende seu horário pelo WhatsApp</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#B8753F] shrink-0">
+                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#837773] shrink-0">
                     <Phone size={24} />
                   </div>
                   <div>
@@ -82,7 +82,7 @@ export function Contact() {
                 </div>
 
                 <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#B8753F] shrink-0">
+                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#837773] shrink-0">
                     <Clock size={24} />
                   </div>
                   <div>
@@ -112,7 +112,7 @@ export function Contact() {
                       <FormItem>
                            <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#1D1D1F]">Nome completo</FormLabel>
                         <FormControl>
-                           <Input placeholder="Seu nome" {...field} className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#B8753F] focus-visible:ring-0 transition-colors" />
+                           <Input placeholder="Seu nome" {...field} className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#837773] focus-visible:ring-0 transition-colors" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -127,7 +127,7 @@ export function Contact() {
                         <FormItem>
                            <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#1D1D1F]">WhatsApp</FormLabel>
                           <FormControl>
-                           <Input placeholder="(00) 00000-0000" {...field} className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#B8753F] focus-visible:ring-0 transition-colors" />
+                           <Input placeholder="(00) 00000-0000" {...field} className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#837773] focus-visible:ring-0 transition-colors" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -142,16 +142,17 @@ export function Contact() {
                            <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#1D1D1F]">Interesse</FormLabel>
                           <Select onValueChange={field.onChange} defaultValue={field.value || ""}>
                             <FormControl>
-                             <SelectTrigger className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus:ring-0 focus:border-[#B8753F] transition-colors">
+                             <SelectTrigger className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus:ring-0 focus:border-[#837773] transition-colors">
                                 <SelectValue placeholder="Selecione..." />
                               </SelectTrigger>
                             </FormControl>
                             <SelectContent>
-                              <SelectItem value="implantes">Implantes Dentários</SelectItem>
-                              <SelectItem value="ortodontia">Ortodontia Digital</SelectItem>
-                              <SelectItem value="clareamento">Clareamento Dental</SelectItem>
-                              <SelectItem value="estetica">Estética Orofacial</SelectItem>
-                              <SelectItem value="geral">Clínico Geral</SelectItem>
+                           <SelectItem value="dentistica">Dentística Estética</SelectItem>
+                           <SelectItem value="reabilitacao">Reabilitação Oral</SelectItem>
+                           <SelectItem value="implantodontia">Implantodontia</SelectItem>
+                           <SelectItem value="endodontia">Endodontia</SelectItem>
+                           <SelectItem value="periodontia">Periodontia</SelectItem>
+                           <SelectItem value="ortodontia">Ortodontia</SelectItem>
                             </SelectContent>
                           </Select>
                           <FormMessage />
@@ -162,7 +163,7 @@ export function Contact() {
 
                    <Button
                      type="submit"
-                     className="w-full bg-[#1D1D1F] hover:bg-[#B8753F] text-white rounded-full py-7 uppercase tracking-[0.16em] text-[10px] font-semibold shadow-lg transition-all"
+                     className="w-full bg-[#1D1D1F] hover:bg-[#837773] text-white rounded-full py-7 uppercase tracking-[0.16em] text-[10px] font-semibold shadow-lg transition-all"
                     disabled={mutation.isPending}
                   >
                      {mutation.isPending ? "Enviando..." : "Enviar solicitação →"}
