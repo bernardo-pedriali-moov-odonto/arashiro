@@ -3,51 +3,55 @@ import { Button } from "@/components/ui/button";
 
 import Captura_de_Tela_2026_02_23_a_s_14_24_10 from "@assets/Captura de Tela 2026-02-23 às 14.24.10.png";
 
-export function About() {
+export function AboutMission() {
   return (
-    <>
-      {/* Stats + Mission Strip */}
-      <section className="relative z-10 py-20 md:py-24 frosted-glass">
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-0">
-            {/* Stats */}
-            <div className="w-full lg:w-[40%] flex justify-center gap-3 md:gap-5">
-              <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#1D1D1F] flex flex-col items-center justify-center text-center shadow-xl">
-                <span className="text-4xl md:text-5xl font-medium tracking-[-0.06em] text-[#D7C4BE]">2011</span>
-                <span className="text-[10px] uppercase tracking-[0.18em] text-[#FAFAF8]/70 mt-2">Desde<br/>o início</span>
-              </div>
-              <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#AEA3A0] flex flex-col items-center justify-center text-center shadow-xl">
-                <span className="text-4xl md:text-5xl font-medium tracking-[-0.06em] text-white">VF</span>
-                <span className="text-[10px] uppercase tracking-[0.18em] text-white/75 mt-2">Cuidado<br/>personalizado</span>
-              </div>
+    <section className="relative z-10 py-20 md:py-24 frosted-glass">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-0">
+          {/* Stats */}
+          <div className="w-full lg:w-[40%] flex justify-center gap-3 md:gap-5">
+            <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#1D1D1F] flex flex-col items-center justify-center text-center shadow-xl">
+              <span className="text-4xl md:text-5xl font-medium tracking-[-0.06em] text-[#D7C4BE]">2011</span>
+              <span className="text-[10px] uppercase tracking-[0.18em] text-[#FAFAF8]/70 mt-2">Desde<br/>o início</span>
             </div>
+            <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#AEA3A0] flex flex-col items-center justify-center text-center shadow-xl">
+              <span className="text-4xl md:text-5xl font-medium tracking-[-0.06em] text-white">VF</span>
+              <span className="text-[10px] uppercase tracking-[0.18em] text-white/75 mt-2">Cuidado<br/>personalizado</span>
+            </div>
+          </div>
 
-            {/* Divider */}
-            <div className="hidden lg:block w-px h-24 bg-[#1D1D1F]/15 mx-12"></div>
+          {/* Divider */}
+          <div className="hidden lg:block w-px h-24 bg-[#1D1D1F]/15 mx-12"></div>
 
-            {/* Mission */}
-            <div className="w-full lg:w-[60%] text-center lg:text-left">
-              <span className="editorial-label mb-4 block">
-                NOSSA MISSÃO
-              </span>
-              <h2 className="text-3xl md:text-4xl font-medium text-[#1D1D1F] mb-6 tracking-[-0.05em]">
-                 Unimos bem-estar e precisão:
-              </h2>
-               <p className="text-[#706E69] text-base md:text-lg leading-relaxed mb-8 max-w-2xl">
-                 Um atendimento acolhedor, conduzido por tecnologia digital e por uma equipe que entende que cada pessoa merece uma jornada única.
-              </p>
-              <div className="grid grid-cols-2 gap-4">
-                 {["Experiência desde 2011", "Tecnologia digital", "Cuidado personalizado", "Bem-estar em cada etapa"].map((item) => (
-                    <div key={item} className="flex items-center gap-2 text-[#1D1D1F] font-medium text-sm">
-                     <span className="text-[#837773]">+</span>
-                    <span>{item}</span>
-                  </div>
-                ))}
-              </div>
+          {/* Mission */}
+          <div className="w-full lg:w-[60%] text-center lg:text-left">
+            <span className="editorial-label mb-4 block">
+              NOSSA MISSÃO
+            </span>
+            <h2 className="text-3xl md:text-4xl font-medium text-[#1D1D1F] mb-6 tracking-[-0.05em]">
+              Unimos bem-estar e precisão:
+            </h2>
+            <p className="text-[#706E69] text-base md:text-lg leading-relaxed mb-8 max-w-2xl">
+              Um atendimento acolhedor, conduzido por tecnologia digital e por uma equipe que entende que cada pessoa merece uma jornada única.
+            </p>
+            <div className="grid grid-cols-2 gap-4">
+              {["Experiência desde 2011", "Tecnologia digital", "Cuidado personalizado", "Bem-estar em cada etapa"].map((item) => (
+                <div key={item} className="flex items-center gap-2 text-[#1D1D1F] font-medium text-sm">
+                  <span className="text-[#837773]">+</span>
+                  <span>{item}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
+  );
+}
+
+export function About() {
+  return (
+    <>
       {/* Why Choose Us */}
        <section id="about" className="relative z-10 py-28 md:py-36 bg-[#FAFAF8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
