@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPrimary from "@assets/Untitled_design__4_-removebg-preview_1788127482064.png";
+import logoPrimary from "@assets/Untitled_design__5_-removebg-preview_1788127623027.png";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -24,7 +24,7 @@ export function Navbar() {
               <img
                 src={logoPrimary}
                 alt="Instituto Blanche — Medicina e Odontologia"
-                className="h-10 w-auto object-contain md:h-12"
+                className="h-20 w-auto object-contain md:h-24"
               />
           </a>
 
