@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logoPrimary from "@assets/LOGO_VF2_1788116476383.png";
+import navTexture from "@assets/Gemini_Generated_Image_1qaxt31qaxt31qax_1788124819565.jpeg";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -15,7 +16,8 @@ export function Navbar() {
 
   return (
     <nav
-      className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-white px-5 py-3 shadow-[0_1px_18px_rgba(29,29,31,0.08)] md:px-8"
+      className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-[#06285a] bg-cover bg-center px-5 py-3 shadow-[0_1px_18px_rgba(0,10,35,0.3)] md:px-8"
+      style={{ backgroundImage: `url(${navTexture})` }}
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
@@ -35,7 +37,7 @@ export function Navbar() {
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="shine-link whitespace-nowrap text-[13px] font-medium text-[#837773] transition-colors hover:text-[#5f514d]"
+                    className="shine-link whitespace-nowrap text-[13px] font-medium text-white/85 transition-colors hover:text-white"
                   >
                     {link.name}
                   </a>
@@ -47,7 +49,7 @@ export function Navbar() {
           <div className="flex items-center gap-4 shrink-0">
             <Button
               asChild
-              className="hidden h-9 rounded-full bg-[#AEA3A0] px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white transition-all hover:bg-[#837773] md:flex"
+              className="hidden h-9 rounded-full bg-white/15 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white ring-1 ring-white/35 backdrop-blur-sm transition-all hover:bg-white/25 md:flex"
             >
               <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
@@ -56,7 +58,7 @@ export function Navbar() {
 
             {/* Mobile Menu Toggle */}
             <button
-              className="p-2 text-[#837773] transition-colors md:hidden"
+              className="p-2 text-white transition-colors md:hidden"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? "Fechar menu principal" : "Abrir menu principal"}
               aria-expanded={isMobileMenuOpen}
@@ -71,16 +73,17 @@ export function Navbar() {
       {/* Mobile Nav Drawer */}
       <div
         id="mobile-navigation"
-          className={`md:hidden absolute top-full left-0 w-full bg-[#FAFAF8] border-b border-[#1D1D1F]/10 shadow-xl transition-all duration-300 origin-top ${
+          className={`md:hidden absolute top-full left-0 w-full bg-[#06285a] bg-cover bg-center border-b border-white/15 shadow-xl transition-all duration-300 origin-top ${
           isMobileMenuOpen ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0 pointer-events-none"
         }`}
+        style={{ backgroundImage: `url(${navTexture})` }}
       >
         <div className="flex flex-col p-6 gap-2">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-base py-4 font-medium text-[#706E69] hover:text-[#837773] transition-colors border-b border-black/5 last:border-0"
+              className="text-base py-4 font-medium text-white/85 hover:text-white transition-colors border-b border-white/15 last:border-0"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               {link.name}
