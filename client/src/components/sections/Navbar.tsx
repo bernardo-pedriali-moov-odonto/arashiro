@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPrimary from "@assets/Untitled_design__5_-removebg-preview_1788127623027.png";
+import logoPrimary from "@assets/Untitled_design__5_-removebg-preview_-_Edited_1788127728417.png";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
