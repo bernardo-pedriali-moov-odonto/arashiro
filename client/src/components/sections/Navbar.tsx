@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logoPrimary from "@assets/instituto-blanche-logo-trimmed.png";
-import navTexture from "@assets/Gemini_Generated_Image_1qaxt31qaxt31qax_1788124819565.jpeg";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -17,7 +16,6 @@ export function Navbar() {
   return (
     <nav
       className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-[#06285a] bg-cover bg-center px-5 py-3 shadow-[0_1px_18px_rgba(0,10,35,0.3)] md:px-8"
-      style={{ backgroundImage: `url(${navTexture})` }}
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
@@ -76,7 +74,6 @@ export function Navbar() {
           className={`md:hidden absolute top-full left-0 w-full bg-[#06285a] bg-cover bg-center border-b border-white/15 shadow-xl transition-all duration-300 origin-top ${
           isMobileMenuOpen ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0 pointer-events-none"
         }`}
-        style={{ backgroundImage: `url(${navTexture})` }}
       >
         <div className="flex flex-col p-6 gap-2">
           {navLinks.map((link) => (
