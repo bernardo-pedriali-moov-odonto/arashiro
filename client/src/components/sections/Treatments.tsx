@@ -109,7 +109,7 @@ export function Treatments() {
           <div className="mx-auto mb-5 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-6 lg:px-8">
             <FadeIn>
               <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
-              <h2 className="section-title mb-5 text-[#1D1D1F]">Especialidades para uma jornada completa.</h2>
+              <h2 className="section-title mb-5 text-[#6B5B55]">Especialidades para uma jornada completa.</h2>
               <p className="font-sans text-base text-[#706E69] md:text-lg">
                 Role a página para conhecer cada especialidade.
               </p>
@@ -145,7 +145,7 @@ export function Treatments() {
                 </div>
                 <div className="grid gap-4 p-5 md:min-h-[178px] md:grid-cols-[0.9fr_1.1fr] md:gap-6 md:p-6">
                   <div>
-                    <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#1D1D1F] md:text-2xl">{t.title}</h3>
+                    <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#6B5B55] md:text-2xl">{t.title}</h3>
                     <p className="max-w-sm text-xs leading-relaxed text-[#706E69] md:text-sm">{t.description}</p>
                   </div>
                   <div className="border-t border-[#1D1D1F]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">

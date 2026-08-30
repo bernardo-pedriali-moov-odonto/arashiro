@@ -24,7 +24,7 @@ export function Specialist() {
              <span className="editorial-label mb-4 block">
               NOSSA EQUIPE
             </span>
-             <h2 className="section-title text-[#1D1D1F] mb-6">
+             <h2 className="section-title text-[#6B5B55] mb-6">
               Especialistas Dedicados a Transformar Sorrisos
             </h2>
              <p className="text-[#706E69] font-sans text-lg">
@@ -45,7 +45,7 @@ export function Specialist() {
                   />
                 </div>
                 <div className="p-6">
-                   <h4 className="text-xl font-medium text-[#1D1D1F] mb-2">{specialist.name}</h4>
+                   <h4 className="text-xl font-medium text-[#6B5B55] mb-2">{specialist.name}</h4>
                    <div className="inline-block bg-[#FAFAF8] text-[#837773] px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.16em] font-semibold">
                     {specialist.role}
                   </div>

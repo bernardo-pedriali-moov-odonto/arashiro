@@ -10,7 +10,7 @@ export function ClinicVideo() {
         <div className="mb-14 grid grid-cols-1 items-end gap-8 lg:mb-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
           <FadeIn>
             <span className="editorial-label mb-4 block">ESTRUTURA</span>
-            <h2 className="section-title max-w-2xl text-[#1D1D1F]">
+            <h2 className="section-title max-w-2xl text-[#6B5B55]">
               Um ambiente pensado <span className="display-serif font-light italic">para você.</span>
             </h2>
           </FadeIn>

@@ -28,7 +28,7 @@ export function AboutMission() {
             <span className="editorial-label mb-4 block">
               NOSSA MISSÃO
             </span>
-            <h2 className="text-3xl md:text-4xl font-medium text-[#1D1D1F] mb-6 tracking-[-0.05em]">
+            <h2 className="text-3xl md:text-4xl font-medium text-[#6B5B55] mb-6 tracking-[-0.05em]">
               Unimos bem-estar e precisão:
             </h2>
             <p className="text-[#706E69] text-base md:text-lg leading-relaxed mb-8 max-w-2xl">
@@ -61,7 +61,7 @@ export function About() {
                 <span className="editorial-label mb-4 block">
                   POR QUE NOS ESCOLHER
                 </span>
-                <h2 className="section-title text-[#1D1D1F] mb-12 max-w-xl">
+                <h2 className="section-title text-[#6B5B55] mb-12 max-w-xl">
                   Uma nova forma de viver a odontologia.
                 </h2>
                 
@@ -76,7 +76,7 @@ export function About() {
                       <div className="flex items-start gap-4">
                         <span className="text-[#837773] mt-1">+</span>
                         <div>
-                          <h4 className="font-medium text-[#1D1D1F] text-base mb-1">{item.title}</h4>
+                          <h4 className="font-medium text-[#6B5B55] text-base mb-1">{item.title}</h4>
                           <p className="text-[#706E69] text-sm leading-relaxed">{item.desc}</p>
                         </div>
                       </div>
@@ -126,7 +126,7 @@ export function About() {
                  <span className="editorial-label mb-4 block">
                   SUA JORNADA
                 </span>
-                 <h2 className="section-title text-[#1D1D1F] mb-8 max-w-xl">
+                 <h2 className="section-title text-[#6B5B55] mb-8 max-w-xl">
                   Sua Jornada para um Sorriso Saudável
                 </h2>
                  <p className="text-[#706E69] text-lg leading-relaxed mb-10">

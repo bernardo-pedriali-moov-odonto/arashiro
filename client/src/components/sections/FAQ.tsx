@@ -38,7 +38,7 @@ export function FAQ() {
              <span className="editorial-label mb-4 block">
               PERGUNTAS FREQUENTES
             </span>
-             <h2 className="section-title text-[#1D1D1F] mb-6">
+             <h2 className="section-title text-[#6B5B55] mb-6">
               Tire Suas Dúvidas
             </h2>
              <p className="text-[#706E69]">
@@ -51,7 +51,7 @@ export function FAQ() {
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
                <AccordionItem key={index} value={`item-${index}`} className="border-[#1D1D1F]/15">
-                 <AccordionTrigger className="font-medium text-lg md:text-xl text-left text-[#1D1D1F] hover:text-[#837773] transition-colors py-7">
+                 <AccordionTrigger className="font-medium text-lg md:text-xl text-left text-[#6B5B55] hover:text-[#837773] transition-colors py-7"> 
                   {faq.question}
                 </AccordionTrigger>
                  <AccordionContent className="text-[#706E69] font-sans leading-relaxed pb-7 text-base max-w-2xl">

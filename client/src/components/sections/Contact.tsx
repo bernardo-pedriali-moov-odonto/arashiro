@@ -53,7 +53,7 @@ export function Contact() {
                <span className="editorial-label mb-4 block">
                 CONTATO
               </span>
-               <h2 className="section-title text-[#1D1D1F] mb-8">
+               <h2 className="section-title text-[#6B5B55] mb-8">
                  Reserve seu <span className="display-serif italic text-[#837773]">horário.</span>
               </h2>
                <p className="text-[#706E69] mb-12 text-lg leading-relaxed max-w-lg">
@@ -66,7 +66,7 @@ export function Contact() {
                     <MapPin size={24} />
                   </div>
                   <div>
-                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">Studio Viana Frascino</h4>
+                   <h4 className="font-semibold text-[#6B5B55] uppercase tracking-[0.16em] text-[10px] mb-2">Studio Viana Frascino</h4>
                    <p className="text-[#706E69]">Atendimento em Foz do Iguaçu – PR<br/>Agende seu horário pelo WhatsApp</p>
                   </div>
                 </div>
@@ -76,7 +76,7 @@ export function Contact() {
                     <Phone size={24} />
                   </div>
                   <div>
-                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
+                   <h4 className="font-semibold text-[#6B5B55] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
                    <p className="text-[#706E69]">(45) 99149-1003</p>
                   </div>
                 </div>
@@ -86,7 +86,7 @@ export function Contact() {
                     <Clock size={24} />
                   </div>
                   <div>
-                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">Atendimento</h4>
+                   <h4 className="font-semibold text-[#6B5B55] uppercase tracking-[0.16em] text-[10px] mb-2">Atendimento</h4>
                    <p className="text-[#706E69]">Segunda a sexta: 08:00 às 19:00<br/>Sábado: 08:00 às 13:00</p>
                   </div>
                 </div>
@@ -98,7 +98,7 @@ export function Contact() {
            <div className="bg-white p-8 md:p-12 shadow-[0_20px_60px_rgba(29,29,31,0.09)] border border-[#1D1D1F]/10 rounded-[28px]">
             <FadeIn delay={0.2}>
               <div className="mb-10 text-center">
-                 <h3 className="text-3xl font-medium text-[#1D1D1F] mb-2">Agendar avaliação</h3>
+                 <h3 className="text-3xl font-medium text-[#6B5B55] mb-2">Agendar avaliação</h3>
                  <p className="text-[#706E69] text-sm">Pronto para dar o primeiro passo?</p>
               </div>
               
