@@ -6,7 +6,7 @@ export function Footer() {
     <footer data-nav-theme="dark" className="relative overflow-hidden bg-[#07285A] pb-12 pt-24 text-white">
       {/* Watermark Logo Background */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
-         <span className="brand-script text-[20vw] select-none">Blanche</span>
+         <span className="display-serif italic text-[20vw] select-none">Blanche</span>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
