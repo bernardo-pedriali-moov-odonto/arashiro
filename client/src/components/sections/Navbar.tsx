@@ -15,7 +15,7 @@ export function Navbar() {
 
   return (
     <nav
-      className="fixed top-0 left-0 right-0 z-50 flex justify-center border-b border-[#1D1D1F]/10 bg-white/95 px-5 py-3 shadow-[0_8px_30px_rgba(29,29,31,0.08)] backdrop-blur-xl md:px-8"
+      className="fixed top-0 left-0 right-0 z-50 flex justify-center border-b border-white/70 bg-white/65 px-5 py-3 shadow-[0_8px_30px_rgba(29,29,31,0.08)] backdrop-blur-2xl backdrop-saturate-150 md:px-8"
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
@@ -24,7 +24,7 @@ export function Navbar() {
               <img
                 src={logoPrimary}
                 alt="Studio Viana Frascino — Odontologia Digital"
-                className="h-9 md:h-11 w-auto object-contain"
+                className="h-9 w-auto object-contain drop-shadow-[0_1px_1px_rgba(29,29,31,0.18)] md:h-11"
               />
           </a>
 
