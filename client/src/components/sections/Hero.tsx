@@ -28,7 +28,7 @@ export function Hero() {
             </FadeIn>
             <FadeIn delay={0.1}>
               <h1 className="mb-3 max-w-4xl text-[clamp(2.7rem,4.8vw,4.8rem)] font-medium leading-[0.94] tracking-[-0.065em] text-white">
-                Cuidar do seu sorriso pode ser uma experiência de <span className="display-serif italic font-light text-[#F9D27A]">bem-estar.</span>
+                Cuidar do seu sorriso pode ser uma experiência de <span className="brand-script text-[#F9D27A]">bem-estar.</span>
               </h1>
             </FadeIn>
           </div>
