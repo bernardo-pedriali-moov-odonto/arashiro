@@ -26,7 +26,7 @@ const highlights = [
 
 export function Experience() {
   return (
-    <section id="experience" data-nav-theme="light" className="bg-white py-28 md:py-36">
+    <section id="experience" data-nav-theme="light" className="relative z-10 bg-white py-28 md:py-36">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-16 lg:grid-cols-[0.82fr_1.18fr] lg:gap-24">
           <FadeIn>

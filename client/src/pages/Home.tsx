@@ -16,10 +16,10 @@ export default function Home() {
       <Navbar />
       <div className="relative">
         <Hero />
+        <Experience />
         <Specialist />
         <Treatments />
       </div>
-      <Experience />
       <ClinicVideo />
       <Testimonials />
       <FAQ />

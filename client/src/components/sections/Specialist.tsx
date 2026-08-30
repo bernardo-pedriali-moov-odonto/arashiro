@@ -24,13 +24,13 @@ export function Specialist() {
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>
              <span className="editorial-label mb-4 block">
-              NOSSA EQUIPE
+               CORPO CLÍNICO
             </span>
              <h2 className="section-title text-[#07285A] mb-6">
-              Especialistas Dedicados a Transformar Sorrisos
+               Profissionais que cuidam de cada detalhe
             </h2>
              <p className="text-[#07285A]/75 font-sans text-lg">
-              Experiência clínica, escuta genuína e precisão para cuidar do seu sorriso com mais tranquilidade.
+               Conheça os profissionais que fazem parte do Instituto Blanche.
             </p>
           </FadeIn>
         </div>
