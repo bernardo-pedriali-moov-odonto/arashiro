@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
+import { Experience } from "@/components/sections/Experience";
 import { ClinicVideo } from "@/components/sections/ClinicVideo";
 import { Treatments } from "@/components/sections/Treatments";
 import { Specialist } from "@/components/sections/Specialist";
@@ -18,6 +19,7 @@ export default function Home() {
         <Specialist />
         <Treatments />
       </div>
+      <Experience />
       <ClinicVideo />
       <Testimonials />
       <FAQ />
