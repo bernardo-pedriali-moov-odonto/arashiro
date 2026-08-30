@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { ReactNode } from "react";
 
 interface FadeInProps {
@@ -9,6 +9,7 @@ interface FadeInProps {
 }
 
 export function FadeIn({ children, delay = 0, direction = "up", className = "" }: FadeInProps) {
+  const shouldReduceMotion = useReducedMotion();
   const directions = {
     up: { y: 40, x: 0 },
     down: { y: -40, x: 0 },
@@ -20,8 +21,8 @@ export function FadeIn({ children, delay = 0, direction = "up", className = "" }
   return (
     <motion.div
       initial={{
-        opacity: 0,
-        ...directions[direction],
+        opacity: shouldReduceMotion ? 1 : 0,
+        ...(shouldReduceMotion ? { x: 0, y: 0 } : directions[direction]),
       }}
       whileInView={{
         opacity: 1,
@@ -30,9 +31,9 @@ export function FadeIn({ children, delay = 0, direction = "up", className = "" }
       }}
       viewport={{ once: true, margin: "-100px" }}
       transition={{
-        duration: 0.7,
+        duration: shouldReduceMotion ? 0 : 0.55,
         ease: "easeOut",
-        delay,
+        delay: shouldReduceMotion ? 0 : delay,
       }}
       className={className}
     >

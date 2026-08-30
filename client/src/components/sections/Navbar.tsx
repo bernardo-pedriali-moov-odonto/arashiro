@@ -25,32 +25,32 @@ export function Navbar() {
 
   return (
     <nav
-      className={`fixed z-50 transition-all duration-[350ms] ease-[cubic-bezier(0.4,0,0.2,1)] ${
+      className={`fixed z-50 transition-all duration-500 ease-out ${
         isScrolled
-          ? "top-4 left-1/2 -translate-x-1/2 rounded-full py-3 px-6 shadow-2xl w-auto min-w-[320px] md:min-w-[680px] max-w-[900px] border border-primary/20 bg-[#F2EDE4]"
-          : "top-0 left-0 right-0 rounded-none py-4 px-8 w-full border-b border-white/10 bg-transparent"
+          ? "top-3 left-1/2 -translate-x-1/2 rounded-full py-2.5 px-4 md:px-6 shadow-[0_12px_40px_rgba(29,29,31,0.12)] w-[calc(100%-2rem)] md:w-auto md:min-w-[700px] max-w-[920px] border border-[#1D1D1F]/10 bg-[#FAFAF8]/95 backdrop-blur-xl"
+          : "top-0 left-0 right-0 py-5 px-5 md:px-8 w-full border-b border-white/15 bg-transparent"
       } flex justify-center`}
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
           <a href="#hero" className="flex items-center group shrink-0">
-            <img 
+            <img
               src={logo} 
               alt="Nuráli Odontologia" 
-              className={`transition-all duration-300 object-contain ${isScrolled ? 'h-8 md:h-10' : 'h-10 md:h-14'}`}
+              className={`transition-all duration-500 object-contain ${isScrolled ? 'h-7 md:h-8' : 'h-9 md:h-11'}`}
             />
           </a>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8 flex-1 justify-center">
-            <ul className="flex gap-6">
+            <ul className="flex gap-7">
               {navLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className={`text-[15px] font-sans transition-colors whitespace-nowrap ${
-                      isScrolled ? "text-[#6F6B64] hover:text-[#2B2B2B]" : "text-white/90 hover:text-white"
+                    className={`shine-link text-[13px] font-medium transition-colors whitespace-nowrap ${
+                      isScrolled ? "text-[#706E69] hover:text-[#1D1D1F]" : "text-white/85 hover:text-white"
                     }`}
                   >
                     {link.name}
@@ -63,7 +63,7 @@ export function Navbar() {
           <div className="flex items-center gap-4 shrink-0">
             <Button
               asChild
-              className={`hidden md:flex bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full uppercase tracking-widest text-[11px] font-semibold transition-all border-1.5 border-[#C6A35A] hover:border-[#A8843F] ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
+              className={`hidden md:flex bg-[#B8753F] hover:bg-[#92582D] text-white rounded-full uppercase tracking-[0.16em] text-[10px] font-semibold transition-all ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
             >
               <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
@@ -72,8 +72,11 @@ export function Navbar() {
 
             {/* Mobile Menu Toggle */}
             <button
-              className={`md:hidden p-2 transition-colors ${isScrolled ? "text-[#2B2B2B]" : "text-white"}`}
+              className={`md:hidden p-2 transition-colors ${isScrolled ? "text-[#1D1D1F]" : "text-white"}`}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label={isMobileMenuOpen ? "Fechar menu principal" : "Abrir menu principal"}
+              aria-expanded={isMobileMenuOpen}
+              aria-controls="mobile-navigation"
             >
               {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
             </button>
@@ -83,7 +86,8 @@ export function Navbar() {
 
       {/* Mobile Nav Drawer */}
       <div
-        className={`md:hidden absolute top-full left-0 w-full bg-[#F2EDE4] border-b border-primary/20 shadow-lg transition-all duration-300 origin-top ${
+        id="mobile-navigation"
+          className={`md:hidden absolute top-full left-0 w-full bg-[#FAFAF8] border-b border-[#1D1D1F]/10 shadow-xl transition-all duration-300 origin-top ${
           isMobileMenuOpen ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0 pointer-events-none"
         }`}
       >
@@ -92,7 +96,7 @@ export function Navbar() {
             <a
               key={link.name}
               href={link.href}
-              className="text-lg py-4 font-sans text-[#6F6B64] hover:text-[#C6A35A] transition-colors border-b border-black/5 last:border-0"
+              className="text-base py-4 font-medium text-[#706E69] hover:text-[#B8753F] transition-colors border-b border-black/5 last:border-0"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               {link.name}

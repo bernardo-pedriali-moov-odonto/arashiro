@@ -43,51 +43,51 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="py-24 md:py-32 bg-[#FAF8F4] relative border-t border-[#C6A35A]/10">
+    <section id="contact" className="py-28 md:py-36 bg-[#FAFAF8] relative border-t border-[#1D1D1F]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
           
           {/* Contact Info */}
           <div className="flex flex-col justify-center">
             <FadeIn>
-              <span className="uppercase tracking-[0.2em] text-[#C6A35A] font-medium text-xs mb-4 block">
+               <span className="editorial-label mb-4 block">
                 CONTATO
               </span>
-              <h2 className="font-display text-4xl md:text-5xl text-[#2B2B2B] mb-8">
-                Reserve seu <span className="italic text-[#C6A35A]">horário</span>
+               <h2 className="section-title text-[#1D1D1F] mb-8">
+                 Reserve seu <span className="display-serif italic text-[#B8753F]">horário.</span>
               </h2>
-              <p className="text-[#6F6B64] font-light mb-12 text-lg leading-relaxed">
+               <p className="text-[#706E69] mb-12 text-lg leading-relaxed max-w-lg">
                 Entre em contato conosco pelo WhatsApp para um atendimento imediato ou preencha o formulário e nossa concierge retornará o contato.
               </p>
 
               <div className="space-y-10">
                 <div className="flex items-start gap-5">
-                  <div className="w-14 h-14 rounded-full bg-[#F2EDE4] flex items-center justify-center text-[#C6A35A] shrink-0 shadow-sm">
+                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#B8753F] shrink-0">
                     <MapPin size={24} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-[#2B2B2B] uppercase tracking-widest text-xs mb-2">Unidade Foz do Iguaçu</h4>
-                    <p className="text-[#6F6B64] font-light">Avenida jose maria de brito 1474<br/>Foz do Iguaçu – PR – 85864320</p>
+                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">Unidade Foz do Iguaçu</h4>
+                   <p className="text-[#706E69]">Avenida José Maria de Brito, 1474<br/>Foz do Iguaçu – PR – 85864-320</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-5">
-                  <div className="w-14 h-14 rounded-full bg-[#F2EDE4] flex items-center justify-center text-[#C6A35A] shrink-0 shadow-sm">
+                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#B8753F] shrink-0">
                     <Phone size={24} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-[#2B2B2B] uppercase tracking-widest text-xs mb-2">WhatsApp</h4>
-                    <p className="text-[#6F6B64] font-light">(45) 99149-1003</p>
+                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
+                   <p className="text-[#706E69]">(45) 99149-1003</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-5">
-                  <div className="w-14 h-14 rounded-full bg-[#F2EDE4] flex items-center justify-center text-[#C6A35A] shrink-0 shadow-sm">
+                   <div className="w-12 h-12 rounded-full bg-[#F1EFEA] flex items-center justify-center text-[#B8753F] shrink-0">
                     <Clock size={24} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-[#2B2B2B] uppercase tracking-widest text-xs mb-2">Atendimento</h4>
-                    <p className="text-[#6F6B64] font-light">Segunda a Sexta: 08:00 às 19:00<br/>Sábado: 08:00 às 13:00</p>
+                   <h4 className="font-semibold text-[#1D1D1F] uppercase tracking-[0.16em] text-[10px] mb-2">Atendimento</h4>
+                   <p className="text-[#706E69]">Segunda a sexta: 08:00 às 19:00<br/>Sábado: 08:00 às 13:00</p>
                   </div>
                 </div>
               </div>
@@ -95,11 +95,11 @@ export function Contact() {
           </div>
 
           {/* Contact Card */}
-          <div className="bg-[#FAF8F4] p-8 md:p-12 shadow-[0_8px_40px_rgba(43,43,43,0.08)] border border-[#C6A35A]/10 rounded-[16px]">
+           <div className="bg-white p-8 md:p-12 shadow-[0_20px_60px_rgba(29,29,31,0.09)] border border-[#1D1D1F]/10 rounded-[28px]">
             <FadeIn delay={0.2}>
               <div className="mb-10 text-center">
-                <h3 className="font-display text-3xl text-[#2B2B2B] mb-2">Agendar Avaliação</h3>
-                <p className="text-[#6F6B64] text-sm">✓ Pronto para dar o primeiro passo?</p>
+                 <h3 className="text-3xl font-medium text-[#1D1D1F] mb-2">Agendar avaliação</h3>
+                 <p className="text-[#706E69] text-sm">Pronto para dar o primeiro passo?</p>
               </div>
               
               <Form {...form}>
@@ -110,9 +110,9 @@ export function Contact() {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="text-[11px] uppercase tracking-widest text-[#2B2B2B]">Nome Completo</FormLabel>
+                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#1D1D1F]">Nome completo</FormLabel>
                         <FormControl>
-                          <Input placeholder="Seu nome" {...field} className="bg-transparent border-b border-[#CFCAC3] border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#C6A35A] focus-visible:ring-0 transition-colors" />
+                           <Input placeholder="Seu nome" {...field} className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#B8753F] focus-visible:ring-0 transition-colors" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -125,9 +125,9 @@ export function Contact() {
                       name="phone"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-[11px] uppercase tracking-widest text-[#2B2B2B]">WhatsApp</FormLabel>
+                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#1D1D1F]">WhatsApp</FormLabel>
                           <FormControl>
-                            <Input placeholder="(00) 00000-0000" {...field} className="bg-transparent border-b border-[#CFCAC3] border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#C6A35A] focus-visible:ring-0 transition-colors" />
+                           <Input placeholder="(00) 00000-0000" {...field} className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#B8753F] focus-visible:ring-0 transition-colors" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -139,10 +139,10 @@ export function Contact() {
                       name="service"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-[11px] uppercase tracking-widest text-[#2B2B2B]">Interesse</FormLabel>
+                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#1D1D1F]">Interesse</FormLabel>
                           <Select onValueChange={field.onChange} defaultValue={field.value || ""}>
                             <FormControl>
-                              <SelectTrigger className="bg-transparent border-b border-[#CFCAC3] border-t-0 border-x-0 rounded-none px-0 focus:ring-0 focus:border-[#C6A35A] transition-colors">
+                             <SelectTrigger className="bg-transparent border-b border-[#1D1D1F]/15 border-t-0 border-x-0 rounded-none px-0 focus:ring-0 focus:border-[#B8753F] transition-colors">
                                 <SelectValue placeholder="Selecione..." />
                               </SelectTrigger>
                             </FormControl>
@@ -160,14 +160,12 @@ export function Contact() {
                     />
                   </div>
 
-                  <Button 
-                    asChild
-                    className="w-full bg-[#C6A35A] hover:bg-[#A8843F] text-[#FAF8F4] rounded-full py-8 uppercase tracking-widest text-xs font-semibold shadow-lg transition-all"
+                   <Button
+                     type="submit"
+                     className="w-full bg-[#1D1D1F] hover:bg-[#B8753F] text-white rounded-full py-7 uppercase tracking-[0.16em] text-[10px] font-semibold shadow-lg transition-all"
                     disabled={mutation.isPending}
                   >
-                    <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
-                      {mutation.isPending ? "Processando..." : "Agendar Minha Avaliação →"}
-                    </a>
+                     {mutation.isPending ? "Enviando..." : "Enviar solicitação →"}
                   </Button>
                 </form>
               </Form>

@@ -3,17 +3,17 @@ import clinicVideo from "@assets/Inauguração_da_clínica_Nurali_✨_1771790
 
 export function ClinicVideo() {
   return (
-    <section className="py-24 md:py-32 bg-[#FAF8F4]">
+    <section className="py-28 md:py-36 bg-[#FAFAF8]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <FadeIn>
-          <span className="uppercase tracking-[0.2em] text-[#C6A35A] font-medium text-xs mb-4 block">
+           <span className="editorial-label mb-4 block">
             CONHEÇA NOSSO ESPAÇO
           </span>
-          <h2 className="font-display text-4xl md:text-5xl text-[#2B2B2B] mb-12">
+           <h2 className="section-title text-[#1D1D1F] mb-12">
             Inauguração Nuráli Odontologia
           </h2>
           
-          <div className="relative aspect-video max-w-5xl mx-auto rounded-[24px] overflow-hidden shadow-2xl border-8 border-white">
+           <div className="relative aspect-video max-w-5xl mx-auto rounded-[28px] overflow-hidden shadow-2xl border border-[#1D1D1F]/10 p-2 bg-white">
             <video 
               src={clinicVideo} 
               controls 

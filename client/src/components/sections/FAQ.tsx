@@ -31,17 +31,17 @@ const faqs = [
 
 export function FAQ() {
   return (
-    <section id="faq" className="py-24 md:py-32 bg-[#F2EDE4]">
+    <section id="faq" className="py-28 md:py-36 bg-[#F1EFEA]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <FadeIn>
-            <span className="uppercase tracking-[0.2em] text-[#C6A35A] font-medium text-xs mb-4 block">
+             <span className="editorial-label mb-4 block">
               PERGUNTAS FREQUENTES
             </span>
-            <h2 className="font-display text-4xl md:text-5xl text-[#2B2B2B] mb-6">
+             <h2 className="section-title text-[#1D1D1F] mb-6">
               Tire Suas Dúvidas
             </h2>
-            <p className="text-[#6F6B64] font-light">
+             <p className="text-[#706E69]">
               Estamos aqui para ajudar você a dar o primeiro passo com confiança.
             </p>
           </FadeIn>
@@ -50,11 +50,11 @@ export function FAQ() {
         <FadeIn delay={0.2}>
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border-[#CFCAC3]">
-                <AccordionTrigger className="font-serif text-lg md:text-xl text-left text-[#2B2B2B] hover:text-[#C6A35A] transition-colors py-6">
+               <AccordionItem key={index} value={`item-${index}`} className="border-[#1D1D1F]/15">
+                 <AccordionTrigger className="font-medium text-lg md:text-xl text-left text-[#1D1D1F] hover:text-[#B8753F] transition-colors py-7">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-[#6F6B64] font-sans font-light leading-relaxed pb-6 text-base">
+                 <AccordionContent className="text-[#706E69] font-sans leading-relaxed pb-7 text-base max-w-2xl">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>
