@@ -50,14 +50,15 @@ const treatments = [
 export function Treatments() {
   const stageRef = useRef<HTMLDivElement>(null);
   const viewportRef = useRef<HTMLDivElement>(null);
+  const railViewportRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const [trackDistance, setTrackDistance] = useState(0);
   const [trackOffset, setTrackOffset] = useState(0);
 
   useEffect(() => {
     const measureTrack = () => {
-      if (!viewportRef.current || !trackRef.current) return;
-      setTrackDistance(Math.max(0, trackRef.current.scrollWidth - viewportRef.current.clientWidth));
+      if (!railViewportRef.current || !trackRef.current) return;
+      setTrackDistance(Math.max(0, trackRef.current.scrollWidth - railViewportRef.current.clientWidth));
     };
 
     measureTrack();
@@ -104,17 +105,17 @@ export function Treatments() {
             </FadeIn>
           </div>
 
-          <div className="w-full overflow-hidden" aria-label="Galeria de especialidades">
+          <div ref={railViewportRef} className="mx-auto w-[calc(100vw-2rem)] max-w-3xl overflow-hidden" aria-label="Galeria de especialidades">
             <div
               ref={trackRef}
               style={{ transform: `translate3d(${trackOffset}px, 0, 0)` }}
-              className="flex w-max gap-5 pl-4 pr-10 will-change-transform sm:gap-6 sm:pl-6 lg:pl-8"
+              className="flex w-max gap-5 will-change-transform sm:gap-6"
             >
           {treatments.map((t, i) => (
             <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full shrink-0">
               <article
                 tabIndex={0}
-                className={`group relative h-full min-h-[520px] w-[78vw] max-w-[560px] overflow-hidden rounded-[30px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.015] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] sm:w-[560px] ${t.featured ? "lg:-translate-y-3" : ""}`}
+                    className={`group relative h-full min-h-[520px] w-[calc(100vw-2rem)] max-w-3xl shrink-0 overflow-hidden rounded-[30px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] ${t.featured ? "lg:-translate-y-3" : ""}`}
               >
                 <div className="relative h-[285px] overflow-hidden bg-[#F1EFEA]">
                   <img
