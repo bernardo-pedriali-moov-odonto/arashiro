@@ -28,13 +28,13 @@ export function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>
-             <span className="text-[#C8BFBC] text-[10px] font-semibold uppercase tracking-[0.24em] mb-4 block">
+             <span className="text-white/85 text-[10px] font-semibold uppercase tracking-[0.24em] mb-4 block">
               DEPOIMENTOS
             </span>
              <h2 className="section-title text-white mb-6">
               O Que Nossos Pacientes Dizem
             </h2>
-             <p className="text-white/60 text-lg">
+              <p className="text-white/85 text-lg">
                O cuidado aparece nos detalhes.
             </p>
           </FadeIn>
@@ -43,25 +43,25 @@ export function Testimonials() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {testimonials.map((item, index) => (
             <FadeIn key={item.name} delay={index * 0.2} direction="up">
-               <div className="bg-white/[0.04] border border-white/10 p-8 md:p-10 h-full flex flex-col rounded-[22px] hover:bg-white/[0.07] hover:border-[#AEA3A0]/50 transition-all duration-300">
-                 <div className="flex gap-1 mb-6 text-[#C8BFBC]">
+               <div className="bg-white/[0.12] border border-white/25 p-8 md:p-10 h-full flex flex-col rounded-[22px] hover:bg-white/[0.18] hover:border-white/45 transition-all duration-300">
+                 <div className="flex gap-1 mb-6 text-white/90">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} size={14} className="fill-current" />
                   ))}
                 </div>
-                 <span className="text-[#C8BFBC] text-[10px] uppercase tracking-[0.18em] mb-4 block">
+                  <span className="text-white/85 text-[10px] uppercase tracking-[0.18em] mb-4 block">
                   {item.tag}
                 </span>
-                 <p className="text-white/75 display-serif italic text-xl leading-relaxed mb-8 flex-grow">
+                  <p className="text-white/95 display-serif italic text-xl leading-relaxed mb-8 flex-grow">
                   "{item.text}"
                 </p>
                 <div className="flex items-center gap-4">
-                   <div className="w-12 h-12 rounded-full bg-[#AEA3A0]/25 flex items-center justify-center font-medium text-[#C8BFBC]">
+                    <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center font-medium text-white">
                     {item.name[0]}
                   </div>
                   <div>
                      <h4 className="font-medium text-lg text-white">{item.name}</h4>
-                     <p className="text-[11px] text-white/45 uppercase tracking-[0.14em]">{item.role}</p>
+                      <p className="text-[11px] text-white/75 uppercase tracking-[0.14em]">{item.role}</p>
                   </div>
                 </div>
               </div>

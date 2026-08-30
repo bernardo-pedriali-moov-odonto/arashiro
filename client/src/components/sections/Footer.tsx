@@ -20,14 +20,14 @@ export function Footer() {
                 className="h-12 w-auto object-contain"
               />
             </a>
-             <p className="text-white/55 font-sans text-sm leading-relaxed mb-8">
+             <p className="text-white/85 font-sans text-sm leading-relaxed mb-8">
                Uma experiência de bem-estar conduzida por tecnologia, precisão e atenção genuína.
             </p>
             <div className="flex gap-4">
-               <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center text-[#C8BFBC] hover:bg-[#837773] hover:text-white hover:border-[#837773] transition-all">
+                <a href="#" aria-label="Instagram" className="w-10 h-10 rounded-full border border-white/35 flex items-center justify-center text-white/90 hover:bg-white hover:text-[#837773] hover:border-white transition-all">
                 <Instagram size={18} />
               </a>
-               <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center text-[#C8BFBC] hover:bg-[#837773] hover:text-white hover:border-[#837773] transition-all">
+                <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full border border-white/35 flex items-center justify-center text-white/90 hover:bg-white hover:text-[#837773] hover:border-white transition-all">
                 <Facebook size={18} />
               </a>
             </div>
@@ -36,32 +36,32 @@ export function Footer() {
           <div>
              <h4 className="font-medium text-base mb-8 text-white">Explorar</h4>
             <ul className="space-y-4">
-               <li><a href="#hero" className="text-white/50 hover:text-[#C8BFBC] transition-colors text-sm">Início</a></li>
-               <li><a href="#treatments" className="text-white/50 hover:text-[#C8BFBC] transition-colors text-sm">Tratamentos</a></li>
-               <li><a href="#about" className="text-white/50 hover:text-[#C8BFBC] transition-colors text-sm">Sobre nós</a></li>
-               <li><a href="#testimonials" className="text-white/50 hover:text-[#C8BFBC] transition-colors text-sm">Depoimentos</a></li>
+                <li><a href="#hero" className="text-white/80 hover:text-white transition-colors text-sm">Início</a></li>
+                <li><a href="#treatments" className="text-white/80 hover:text-white transition-colors text-sm">Tratamentos</a></li>
+                <li><a href="#about" className="text-white/80 hover:text-white transition-colors text-sm">Sobre nós</a></li>
+                <li><a href="#testimonials" className="text-white/80 hover:text-white transition-colors text-sm">Depoimentos</a></li>
             </ul>
           </div>
 
           <div>
              <h4 className="font-medium text-base mb-8 text-white">Tratamentos</h4>
             <ul className="space-y-4">
-               <li className="text-white/50 text-sm">Implantes Dentários</li>
-               <li className="text-white/50 text-sm">Ortodontia Digital</li>
-               <li className="text-white/50 text-sm">Lentes de Contato</li>
-               <li className="text-white/50 text-sm">Harmonização Orofacial</li>
+                <li className="text-white/75 text-sm">Implantes Dentários</li>
+                <li className="text-white/75 text-sm">Ortodontia Digital</li>
+                <li className="text-white/75 text-sm">Lentes de Contato</li>
+                <li className="text-white/75 text-sm">Harmonização Orofacial</li>
             </ul>
           </div>
 
           <div>
              <h4 className="font-medium text-base mb-8 text-white">Studio Viana Frascino</h4>
             <ul className="space-y-6">
-               <li className="flex gap-3 text-white/50 text-sm leading-relaxed">
-                 <MapPin size={18} className="text-[#C8BFBC] shrink-0" />
+                <li className="flex gap-3 text-white/75 text-sm leading-relaxed">
+                  <MapPin size={18} className="text-white/90 shrink-0" />
                  <span>Atendimento com hora marcada<br/>Consulte nossa equipe</span>
               </li>
-               <li className="flex gap-3 text-white/50 text-sm">
-                 <Phone size={18} className="text-[#C8BFBC] shrink-0" />
+                <li className="flex gap-3 text-white/75 text-sm">
+                  <Phone size={18} className="text-white/90 shrink-0" />
                  <span>Agendamentos pelo WhatsApp</span>
               </li>
             </ul>
@@ -69,7 +69,7 @@ export function Footer() {
 
         </div>
 
-         <div className="border-t border-white/10 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-white/40 text-xs">
+          <div className="border-t border-white/30 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-white/70 text-xs">
           <p>© {new Date().getFullYear()} Studio Viana Frascino – Odontologia Digital. Todos os direitos reservados.</p>
           <p>Responsável Técnico: Dr. Nome Sobrenome - CRO/PR 00000</p>
         </div>
