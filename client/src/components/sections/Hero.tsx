@@ -6,6 +6,7 @@ export function Hero() {
   return (
     <section
       id="hero"
+      data-nav-theme="dark"
       className="sticky top-0 z-0 flex h-screen min-h-[680px] items-end overflow-hidden bg-[#1D1D1F] pt-20"
     >
       {/* Background Image with Dark Wash */}

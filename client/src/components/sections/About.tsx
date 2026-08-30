@@ -5,7 +5,7 @@ import Captura_de_Tela_2026_02_23_a_s_14_24_10 from "@assets/Captura de Tela 202
 
 export function AboutMission() {
   return (
-    <section className="relative z-10 py-20 md:py-24 frosted-glass">
+    <section data-nav-theme="light" className="relative z-10 py-20 md:py-24 frosted-glass">
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-0">
           {/* Stats */}
@@ -53,7 +53,7 @@ export function About() {
   return (
     <>
       {/* Why Choose Us */}
-       <section id="about" className="relative z-10 py-28 md:py-36 bg-[#FAFAF8]">
+       <section id="about" data-nav-theme="light" className="relative z-10 py-28 md:py-36 bg-[#FAFAF8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             <div>
@@ -107,7 +107,7 @@ export function About() {
         </div>
       </section>
       {/* Journey Section */}
-        <section className="relative z-10 py-28 md:py-36 bg-[#FAFAF8]">
+        <section data-nav-theme="light" className="relative z-10 py-28 md:py-36 bg-[#FAFAF8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             <div className="order-2 lg:order-1 relative">

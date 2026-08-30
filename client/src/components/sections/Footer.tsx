@@ -3,7 +3,7 @@ import logoWhite from "@assets/LOGO_VF_BRANCO_1788116476384.png";
 
 export function Footer() {
   return (
-    <footer className="bg-[#111112] text-white pt-24 pb-12 relative overflow-hidden">
+    <footer data-nav-theme="dark" className="bg-[#111112] text-white pt-24 pb-12 relative overflow-hidden">
       {/* Watermark Logo Background */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
          <span className="display-serif italic text-[20vw] select-none">Viana</span>

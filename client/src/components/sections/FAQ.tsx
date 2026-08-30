@@ -31,7 +31,7 @@ const faqs = [
 
 export function FAQ() {
   return (
-    <section id="faq" className="py-28 md:py-36 bg-[#F1EFEA]">
+    <section id="faq" data-nav-theme="light" className="py-28 md:py-36 bg-[#F1EFEA]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <FadeIn>

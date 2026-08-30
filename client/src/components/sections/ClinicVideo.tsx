@@ -3,7 +3,7 @@ import spaceImage from "@assets/PHOTO-2026-02-23-11-45-25_1771864497732.jpg";
 
 export function ClinicVideo() {
   return (
-    <section className="py-28 md:py-36 bg-[#FAFAF8]">
+    <section data-nav-theme="light" className="py-28 md:py-36 bg-[#FAFAF8]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <FadeIn>
            <span className="editorial-label mb-4 block">

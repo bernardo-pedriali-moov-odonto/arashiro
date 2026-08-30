@@ -43,7 +43,7 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="py-28 md:py-36 bg-[#FAFAF8] relative border-t border-[#1D1D1F]/10">
+    <section id="contact" data-nav-theme="light" className="py-28 md:py-36 bg-[#FAFAF8] relative border-t border-[#1D1D1F]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
           

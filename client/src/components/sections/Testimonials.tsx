@@ -24,7 +24,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="py-28 md:py-36 bg-[#1D1D1F]">
+    <section id="testimonials" data-nav-theme="dark" className="py-28 md:py-36 bg-[#1D1D1F]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>

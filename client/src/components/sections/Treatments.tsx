@@ -43,7 +43,7 @@ const treatments = [
 
 export function Treatments() {
   return (
-    <section id="treatments" className="py-28 md:py-36 bg-[#F1EFEA]">
+    <section id="treatments" data-nav-theme="light" className="py-28 md:py-36 bg-[#F1EFEA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>
