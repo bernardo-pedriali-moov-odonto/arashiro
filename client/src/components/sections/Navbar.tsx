@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPrimary from "@assets/LOGO_VF2_1788116476383.png";
+import logoWhite from "@assets/LOGO_VF_BRANCO_1788116476384.png";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -15,16 +15,16 @@ export function Navbar() {
 
   return (
     <nav
-      className="fixed top-0 left-0 right-0 z-50 flex justify-center border-b border-white/70 bg-white/65 px-5 py-3 shadow-[0_8px_30px_rgba(29,29,31,0.08)] backdrop-blur-2xl backdrop-saturate-150 md:px-8"
+      className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-white/[0.10] px-5 py-3 shadow-none backdrop-blur-2xl backdrop-saturate-150 md:px-8"
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
             <a href="#hero" className="flex items-center group shrink-0" aria-label="Studio Viana Frascino, início">
               <img
-                src={logoPrimary}
+                src={logoWhite}
                 alt="Studio Viana Frascino — Odontologia Digital"
-                className="h-9 w-auto object-contain drop-shadow-[0_1px_1px_rgba(29,29,31,0.18)] md:h-11"
+                className="h-9 w-auto object-contain drop-shadow-[0_1px_2px_rgba(29,29,31,0.38)] md:h-11"
               />
           </a>
 
@@ -36,7 +36,7 @@ export function Navbar() {
                   <a
                     href={link.href}
                     className={`shine-link text-[13px] font-medium transition-colors whitespace-nowrap ${
-                       "text-[#706E69] hover:text-[#1D1D1F]"
+                       "text-white/90 drop-shadow-[0_1px_2px_rgba(29,29,31,0.42)] hover:text-white"
                     }`}
                   >
                     {link.name}
@@ -58,7 +58,7 @@ export function Navbar() {
 
             {/* Mobile Menu Toggle */}
             <button
-              className="p-2 text-[#1D1D1F] transition-colors md:hidden"
+              className="p-2 text-white drop-shadow-[0_1px_2px_rgba(29,29,31,0.42)] transition-colors md:hidden"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? "Fechar menu principal" : "Abrir menu principal"}
               aria-expanded={isMobileMenuOpen}
