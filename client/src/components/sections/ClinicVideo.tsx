@@ -1,7 +1,6 @@
 import { FadeIn } from "@/components/FadeIn";
-import spaceImage from "@assets/PHOTO-2026-02-23-11-45-25_1771864497732.jpg";
-import cleanRoomImage from "@assets/Um-novo-conceito-em-consultorio-clean-Rianne-de-Sa-arquite-em_1788119860738.webp";
-import panoramicRoomImage from "@assets/dental-practices-mobile_1788120167054.webp";
+import clinicInteriorImage from "@assets/Gemini_Generated_Image_9ckjf19ckjf19ckj_1788128135274.jpeg";
+import clinicFacadeImage from "@assets/Gemini_Generated_Image_nsxvnbnsxvnbnsxv_1788128144782.jpeg";
 
 export function ClinicVideo() {
   return (
@@ -25,12 +24,12 @@ export function ClinicVideo() {
           <FadeIn direction="right" className="h-full">
             <figure className="group relative h-full min-h-[480px] overflow-hidden bg-white md:min-h-[680px]">
               <img
-                src={spaceImage}
-                alt="Recepção e ambiente do Instituto Blanche"
-                className="h-full w-full object-cover object-[center_45%] transition duration-700 ease-out group-hover:scale-[1.03]"
+                src={clinicInteriorImage}
+                alt="Consultório do Instituto Blanche"
+                className="h-full w-full object-cover object-[center_50%] transition duration-700 ease-out group-hover:scale-[1.03]"
               />
               <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#07285A]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white md:px-8 md:pb-8">
-                Recepção
+                Ambiente clínico
               </figcaption>
             </figure>
           </FadeIn>
@@ -39,24 +38,24 @@ export function ClinicVideo() {
             <FadeIn delay={0.12} direction="left">
               <figure className="group relative h-full min-h-[280px] overflow-hidden bg-white md:min-h-0">
                 <img
-                  src={cleanRoomImage}
-                  alt="Consultório claro e acolhedor"
+                  src={clinicFacadeImage}
+                  alt="Fachada do Instituto Blanche"
                   className="h-full w-full object-cover object-[center_45%] transition duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#07285A]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white">
-                  Área de espera
+                  Fachada
                 </figcaption>
               </figure>
             </FadeIn>
             <FadeIn delay={0.2} direction="left">
               <figure className="group relative h-full min-h-[280px] overflow-hidden bg-white md:min-h-0">
                 <img
-                  src={panoramicRoomImage}
-                  alt="Sala clínica com tecnologia e vista ampla"
-                  className="h-full w-full object-cover object-[center_52%] transition duration-700 ease-out group-hover:scale-[1.03]"
+                  src={clinicInteriorImage}
+                  alt="Consultório do Instituto Blanche"
+                  className="h-full w-full object-cover object-[center_50%] transition duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#07285A]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white">
-                  Sala de atendimento
+                  Consultório
                 </figcaption>
               </figure>
             </FadeIn>
