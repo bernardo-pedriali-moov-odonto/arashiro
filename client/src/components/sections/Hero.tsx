@@ -1,6 +1,6 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
-import heroBg from "@assets/dental-practices-mobile_1788120167054.webp";
+import heroBg from "@assets/clnica_portuguesa_4_1788121914851.jpg";
 
 export function Hero() {
   return (
