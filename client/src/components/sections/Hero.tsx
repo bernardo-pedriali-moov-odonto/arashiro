@@ -23,7 +23,7 @@ export function Hero() {
           <div className="max-w-4xl">
             <FadeIn delay={0.05}>
               <span className="mb-4 block text-[10px] font-semibold uppercase tracking-[0.24em] text-white/75">
-                Instituto Blanche · Desde 2011
+                Instituto Blanche · Medicina e Odontologia
               </span>
             </FadeIn>
             <FadeIn delay={0.1}>

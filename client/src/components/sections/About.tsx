@@ -40,7 +40,7 @@ export function AboutMission() {
               Um atendimento acolhedor, conduzido por tecnologia digital e por uma equipe que entende que cada pessoa merece uma jornada única.
             </p>
             <div className="grid grid-cols-2 gap-4">
-              {["Experiência desde 2011", "Tecnologia digital", "Cuidado personalizado", "Bem-estar em cada etapa"].map((item) => (
+              {["Equipe especializada", "Tecnologia digital", "Cuidado personalizado", "Bem-estar em cada etapa"].map((item) => (
                 <div key={item} className="flex items-center gap-2 text-[#07285A] font-medium text-sm">
                   <span className="text-[#F9D27A]">+</span>
                   <span>{item}</span>

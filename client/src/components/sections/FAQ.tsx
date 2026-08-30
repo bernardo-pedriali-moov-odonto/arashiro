@@ -12,7 +12,7 @@ const faqs = [
     answer: "Começamos com uma conversa cuidadosa sobre suas expectativas e necessidades. Em seguida, usamos recursos digitais para construir um diagnóstico claro e um plano personalizado.",
   },
   {
-    question: "Quais especialidades o Studio oferece?",
+    question: "Quais especialidades o Instituto Blanche oferece?",
     answer: "Atuamos em Cirurgia Estética Orofacial, cirurgias plásticas otorrinolaringológicas, Próteses Dentárias, Implantes Dentários e Odontopediatria, com planejamento integrado sempre que necessário.",
   },
   {
