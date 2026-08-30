@@ -1,30 +1,10 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPrimary from "@assets/LOGO_VF2_1788116476383.png";
 import logoWhite from "@assets/LOGO_VF_BRANCO_1788116476384.png";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isLightNav, setIsLightNav] = useState(false);
-
-  useEffect(() => {
-    const updateNavTone = () => {
-      const nav = document.querySelector("nav");
-      const pointY = (nav?.getBoundingClientRect().bottom ?? 68) + 8;
-      const elementBelowNav = document.elementFromPoint(window.innerWidth / 2, pointY);
-      const sectionBelowNav = elementBelowNav?.closest<HTMLElement>("[data-nav-theme]");
-      setIsLightNav(sectionBelowNav?.dataset.navTheme === "light");
-    };
-
-    updateNavTone();
-    window.addEventListener("scroll", updateNavTone, { passive: true });
-    window.addEventListener("resize", updateNavTone);
-    return () => {
-      window.removeEventListener("scroll", updateNavTone);
-      window.removeEventListener("resize", updateNavTone);
-    };
-  }, []);
 
   const navLinks = [
     { name: "Início", href: "#hero" },
@@ -42,9 +22,9 @@ export function Navbar() {
           {/* Logo */}
             <a href="#hero" className="flex items-center group shrink-0" aria-label="Studio Viana Frascino, início">
               <img
-                src={isLightNav ? logoPrimary : logoWhite}
+                src={logoWhite}
                 alt="Studio Viana Frascino — Odontologia Digital"
-                className={`h-9 w-auto object-contain md:h-11 ${isLightNav ? "drop-shadow-[0_1px_1px_rgba(255,255,255,0.7)]" : "drop-shadow-[0_1px_2px_rgba(29,29,31,0.38)]"}`}
+                className="h-9 w-auto object-contain drop-shadow-[0_1px_2px_rgba(29,29,31,0.38)] md:h-11"
               />
           </a>
 
@@ -55,11 +35,7 @@ export function Navbar() {
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className={`shine-link text-[13px] font-medium transition-colors whitespace-nowrap ${
-                       isLightNav
-                         ? "text-[#837773] hover:text-[#5f514d]"
-                         : "text-white/90 drop-shadow-[0_1px_2px_rgba(29,29,31,0.42)] hover:text-white"
-                    }`}
+                    className="shine-link whitespace-nowrap text-[13px] font-medium text-white/90 drop-shadow-[0_1px_2px_rgba(29,29,31,0.42)] transition-colors hover:text-white"
                   >
                     {link.name}
                   </a>
@@ -80,7 +56,7 @@ export function Navbar() {
 
             {/* Mobile Menu Toggle */}
             <button
-              className={`p-2 transition-colors md:hidden ${isLightNav ? "text-[#837773]" : "text-white drop-shadow-[0_1px_2px_rgba(29,29,31,0.42)]"}`}
+              className="p-2 text-white drop-shadow-[0_1px_2px_rgba(29,29,31,0.42)] transition-colors md:hidden"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? "Fechar menu principal" : "Abrir menu principal"}
               aria-expanded={isMobileMenuOpen}
