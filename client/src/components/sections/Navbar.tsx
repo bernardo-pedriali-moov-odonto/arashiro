@@ -20,17 +20,17 @@ export function Navbar() {
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
-            <a href="#hero" className="group flex shrink-0 items-center gap-1 md:gap-1.5" aria-label="Instituto Blanche, início">
+            <a href="#hero" className="group flex shrink-0 items-center gap-2.5 md:gap-4" aria-label="Instituto Blanche, início">
               <img
                 src={logoIcon}
                 alt=""
-                className="h-5 w-5 shrink-0 object-contain md:h-7 md:w-7"
+                className="h-14 w-14 shrink-0 object-contain md:h-20 md:w-20"
               />
               <span className="text-white">
-                <span className="block whitespace-nowrap text-[6px] font-bold leading-none tracking-[-0.025em] md:text-[9px]">
+                <span className="block whitespace-nowrap text-[17px] font-bold leading-none tracking-[-0.025em] md:text-[26px]">
                   Instituto Blanche
                 </span>
-                <span className="mt-0.5 block whitespace-nowrap text-[3px] font-normal leading-none tracking-[0.17em] text-white/90 md:text-[4px]">
+                <span className="mt-1.5 block whitespace-nowrap text-[8px] font-normal leading-none tracking-[0.17em] text-white/90 md:text-[12px]">
                   Medicina e Odontologia
                 </span>
               </span>
