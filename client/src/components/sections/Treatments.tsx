@@ -61,15 +61,19 @@ export function Treatments() {
              <p className="text-[#706E69] font-sans text-lg">
               Tecnologia e cuidado humanizado em cada procedimento.
             </p>
+             <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#837773]">
+               Deslize para explorar
+             </p>
           </FadeIn>
         </div>
 
-        <div className="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="relative -mr-4 overflow-hidden sm:-mr-6 lg:-mr-8">
+          <div className="specialty-rail flex snap-x snap-mandatory gap-5 overflow-x-auto pb-6 pr-10">
           {treatments.map((t, i) => (
-            <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full">
+            <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full shrink-0 snap-start">
               <article
                 tabIndex={0}
-                className={`group relative min-h-[430px] h-full overflow-hidden rounded-[26px] bg-[#1D1D1F] shadow-[0_8px_30px_rgba(29,29,31,0.16)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] md:hover:z-10 md:hover:scale-[1.025] md:hover:shadow-[0_22px_48px_rgba(29,29,31,0.24)] ${t.featured ? "lg:-translate-y-3" : ""}`}
+                className={`group relative h-full min-h-[540px] w-[82vw] max-w-[410px] overflow-hidden rounded-[30px] bg-[#1D1D1F] shadow-[0_8px_30px_rgba(29,29,31,0.16)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.025] hover:shadow-[0_22px_48px_rgba(29,29,31,0.24)] sm:w-[360px] lg:w-[410px] ${t.featured ? "lg:-translate-y-3" : ""}`}
               >
                 <img
                   src={t.image}
@@ -102,6 +106,8 @@ export function Treatments() {
               </article>
             </FadeIn>
           ))}
+          </div>
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-[#F1EFEA] to-transparent md:w-24" />
         </div>
 
         <FadeIn delay={0.45} direction="up">

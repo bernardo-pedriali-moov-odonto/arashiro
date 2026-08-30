@@ -137,6 +137,15 @@
     mix-blend-mode: soft-light;
   }
 
+  .specialty-rail {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .specialty-rail::-webkit-scrollbar {
+    display: none;
+  }
+
   .shine-link {
     position: relative;
   }
