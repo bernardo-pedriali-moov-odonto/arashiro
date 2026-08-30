@@ -73,35 +73,35 @@ export function Treatments() {
             <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full shrink-0 snap-start">
               <article
                 tabIndex={0}
-                className={`group relative h-full min-h-[540px] w-[82vw] max-w-[410px] overflow-hidden rounded-[30px] bg-[#1D1D1F] shadow-[0_8px_30px_rgba(29,29,31,0.16)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.025] hover:shadow-[0_22px_48px_rgba(29,29,31,0.24)] sm:w-[360px] lg:w-[410px] ${t.featured ? "lg:-translate-y-3" : ""}`}
+                className={`group relative h-full min-h-[540px] w-[82vw] max-w-[410px] overflow-hidden rounded-[30px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.025] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] sm:w-[360px] lg:w-[410px] ${t.featured ? "lg:-translate-y-3" : ""}`}
               >
-                <img
-                  src={t.image}
-                  alt={`Imagem representando ${t.title}`}
-                  loading={i === 0 ? "eager" : "lazy"}
-                  className="absolute inset-0 h-full w-full object-cover transition duration-700 ease-out md:group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#111112] via-[#111112]/45 to-[#111112]/5"></div>
-                <div className="relative z-10 flex h-full flex-col justify-end p-6 md:p-7">
-                  <div className="mb-auto flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white/70">
+                <div className="relative h-[285px] overflow-hidden bg-[#F1EFEA]">
+                  <img
+                    src={t.image}
+                    alt={`Imagem representando ${t.title}`}
+                    loading={i === 0 ? "eager" : "lazy"}
+                    className="h-full w-full object-cover transition duration-700 ease-out md:group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                  <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.35)]">
                     <span>0{i + 1}</span>
                     <span>Especialidade</span>
                   </div>
-                  <div>
-                    <h3 className="mb-3 text-2xl font-medium tracking-[-0.04em] text-white">{t.title}</h3>
-                    <p className="max-w-sm text-sm leading-relaxed text-white/75">{t.description}</p>
-                    <div className="mt-4 max-h-40 overflow-hidden transition-all duration-500 md:max-h-0 md:opacity-0 md:group-hover:max-h-40 md:group-hover:opacity-100 md:group-focus:max-h-40 md:group-focus:opacity-100">
-                      <ul className="space-y-1.5 border-t border-white/20 pt-4 text-xs leading-relaxed text-white/70">
-                        {t.items.map((item) => (
-                          <li key={item} className="flex gap-2">
-                            <span className="text-[#D7C4BE]">+</span>
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <span className="mt-5 block text-xl text-[#D7C4BE] transition-transform duration-300 md:group-hover:translate-x-1">↗</span>
+                </div>
+                <div className="flex min-h-[255px] flex-col p-6 md:p-7">
+                  <h3 className="mb-3 text-2xl font-medium tracking-[-0.04em] text-[#1D1D1F]">{t.title}</h3>
+                  <p className="max-w-sm text-sm leading-relaxed text-[#706E69]">{t.description}</p>
+                  <div className="mt-4 max-h-40 overflow-hidden transition-all duration-500 md:max-h-0 md:opacity-0 md:group-hover:max-h-40 md:group-hover:opacity-100 md:group-focus:max-h-40 md:group-focus:opacity-100">
+                    <ul className="space-y-1.5 border-t border-[#1D1D1F]/10 pt-4 text-xs leading-relaxed text-[#706E69]">
+                      {t.items.map((item) => (
+                        <li key={item} className="flex gap-2">
+                          <span className="text-[#AEA3A0]">+</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
+                  <span className="mt-auto pt-5 text-xl text-[#837773] transition-transform duration-300 md:group-hover:translate-x-1">↗</span>
                 </div>
               </article>
             </FadeIn>
