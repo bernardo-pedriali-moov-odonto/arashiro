@@ -22,7 +22,7 @@ export function ClinicVideo() {
 
         <div className="grid grid-cols-1 gap-2 md:grid-cols-[1.05fr_1fr]">
           <FadeIn direction="right" className="h-full">
-            <figure className="group relative h-full min-h-[480px] overflow-hidden bg-white md:min-h-[680px]">
+              <figure className="group relative h-[480px] overflow-hidden bg-white md:h-[680px]">
               <img
                 src={clinicInteriorImage}
                 alt="Consultório do Instituto Blanche"
@@ -34,9 +34,9 @@ export function ClinicVideo() {
             </figure>
           </FadeIn>
 
-          <div className="grid grid-rows-2 gap-2">
+          <div className="grid h-[560px] grid-rows-2 gap-2 md:h-[680px]">
             <FadeIn delay={0.12} direction="left">
-              <figure className="group relative h-full min-h-[280px] overflow-hidden bg-white md:min-h-0">
+              <figure className="group relative h-full min-h-0 overflow-hidden bg-white">
                 <img
                   src={clinicFacadeImage}
                   alt="Fachada do Instituto Blanche"
@@ -48,7 +48,7 @@ export function ClinicVideo() {
               </figure>
             </FadeIn>
             <FadeIn delay={0.2} direction="left">
-              <figure className="group relative h-full min-h-[280px] overflow-hidden bg-white md:min-h-0">
+              <figure className="group relative h-full min-h-0 overflow-hidden bg-white">
                 <img
                   src={clinicInteriorImage}
                   alt="Consultório do Instituto Blanche"
