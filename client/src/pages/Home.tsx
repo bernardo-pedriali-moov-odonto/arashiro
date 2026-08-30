@@ -1,6 +1,5 @@
 import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
-import { About, AboutMission } from "@/components/sections/About";
 import { ClinicVideo } from "@/components/sections/ClinicVideo";
 import { Treatments } from "@/components/sections/Treatments";
 import { Specialist } from "@/components/sections/Specialist";
@@ -16,12 +15,10 @@ export default function Home() {
       <Navbar />
       <div className="relative">
         <Hero />
-         <Treatments />
+        <Specialist />
+        <Treatments />
       </div>
-       <AboutMission />
-      <About />
       <ClinicVideo />
-      <Specialist />
       <Testimonials />
       <FAQ />
       <Contact />
