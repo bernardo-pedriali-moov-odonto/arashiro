@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { FadeIn } from "@/components/FadeIn";
 import dentisticaImage from "@assets/specialties/dentistica-estetica.jpg";
 import reabilitacaoImage from "@assets/specialties/reabilitacao-oral.jpg";
@@ -47,32 +48,73 @@ const treatments = [
 ];
 
 export function Treatments() {
-  return (
-    <section id="treatments" data-nav-theme="light" className="py-28 md:py-36 bg-[#F1EFEA]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <FadeIn>
-             <span className="editorial-label mb-4 block">
-              NOSSOS TRATAMENTOS
-            </span>
-             <h2 className="section-title text-[#1D1D1F] mb-6">
-               Especialidades para uma jornada completa.
-            </h2>
-             <p className="text-[#706E69] font-sans text-lg">
-              Tecnologia e cuidado humanizado em cada procedimento.
-            </p>
-             <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#837773]">
-               Role para conhecer cada especialidade
-             </p>
-          </FadeIn>
-        </div>
+  const stageRef = useRef<HTMLDivElement>(null);
+  const viewportRef = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [trackDistance, setTrackDistance] = useState(0);
+  const [trackOffset, setTrackOffset] = useState(0);
 
-        <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2 lg:gap-8">
+  useEffect(() => {
+    const measureTrack = () => {
+      if (!viewportRef.current || !trackRef.current) return;
+      setTrackDistance(Math.max(0, trackRef.current.scrollWidth - viewportRef.current.clientWidth));
+    };
+
+    measureTrack();
+    window.addEventListener("resize", measureTrack);
+    return () => window.removeEventListener("resize", measureTrack);
+  }, []);
+
+  useEffect(() => {
+    let frame = 0;
+
+    const updateTrack = () => {
+      if (!stageRef.current) return;
+      const scrollRange = Math.max(stageRef.current.offsetHeight - window.innerHeight, 1);
+      const progress = Math.min(Math.max(-stageRef.current.getBoundingClientRect().top / scrollRange, 0), 1);
+      setTrackOffset(-trackDistance * progress);
+    };
+
+    const handleScroll = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(updateTrack);
+    };
+
+    updateTrack();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("resize", handleScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", handleScroll);
+    };
+  }, [trackDistance]);
+
+  return (
+    <section id="treatments" data-nav-theme="light" className="bg-[#F1EFEA]">
+      <div ref={stageRef} style={{ height: `calc(100vh + ${trackDistance}px)` }} className="relative">
+        <div ref={viewportRef} className="sticky top-0 flex h-screen min-h-[680px] flex-col justify-center overflow-hidden bg-[#F1EFEA] py-16 md:py-20">
+          <div className="mx-auto mb-8 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-10 lg:px-8">
+            <FadeIn>
+              <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
+              <h2 className="section-title mb-5 text-[#1D1D1F]">Especialidades para uma jornada completa.</h2>
+              <p className="font-sans text-base text-[#706E69] md:text-lg">
+                Role a página para conhecer cada especialidade.
+              </p>
+            </FadeIn>
+          </div>
+
+          <div className="w-full overflow-hidden" aria-label="Galeria de especialidades">
+            <div
+              ref={trackRef}
+              style={{ transform: `translate3d(${trackOffset}px, 0, 0)` }}
+              className="flex w-max gap-5 pl-4 pr-10 will-change-transform sm:gap-6 sm:pl-6 lg:pl-8"
+            >
           {treatments.map((t, i) => (
-            <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full">
+            <FadeIn key={t.title} delay={i * 0.08} direction="up" className="h-full shrink-0">
               <article
                 tabIndex={0}
-                className={`group relative h-full min-h-[540px] w-full overflow-hidden rounded-[30px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.015] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] ${t.featured ? "lg:-translate-y-3" : ""}`}
+                className={`group relative h-full min-h-[520px] w-[78vw] max-w-[560px] overflow-hidden rounded-[30px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.015] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] sm:w-[560px] ${t.featured ? "lg:-translate-y-3" : ""}`}
               >
                 <div className="relative h-[285px] overflow-hidden bg-[#F1EFEA]">
                   <img
@@ -105,10 +147,14 @@ export function Treatments() {
               </article>
             </FadeIn>
           ))}
+          </div>
         </div>
+      </div>
+      </div>
 
-        <FadeIn delay={0.45} direction="up">
-          <div className="mt-10 flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#AEA3A0] p-8 md:flex-row md:items-center md:p-10">
+      <div className="mx-auto max-w-7xl px-4 pb-28 pt-8 sm:px-6 md:pt-10 lg:px-8">
+        <FadeIn direction="up">
+          <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#AEA3A0] p-8 md:flex-row md:items-center md:p-10">
             <div>
               <h3 className="mb-2 text-2xl font-medium text-white">Não sabe por onde começar?</h3>
               <p className="text-sm text-white/75">Agende uma avaliação e converse com nossa equipe.</p>
