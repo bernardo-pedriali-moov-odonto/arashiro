@@ -1,20 +1,10 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logoPrimary from "@assets/LOGO_VF2_1788116476383.png";
-import logoWhite from "@assets/LOGO_VF_BRANCO_1788116476384.png";
 
 export function Navbar() {
-  const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 40);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   const navLinks = [
     { name: "Início", href: "#hero" },
@@ -25,20 +15,16 @@ export function Navbar() {
 
   return (
     <nav
-      className={`fixed z-50 transition-all duration-500 ease-out ${
-        isScrolled
-          ? "top-3 left-1/2 -translate-x-1/2 rounded-full py-2.5 px-4 md:px-6 shadow-[0_12px_40px_rgba(29,29,31,0.12)] w-[calc(100%-2rem)] md:w-auto md:min-w-[700px] max-w-[920px] border border-[#1D1D1F]/10 bg-[#FAFAF8]/95 backdrop-blur-xl"
-          : "top-0 left-0 right-0 py-5 px-5 md:px-8 w-full border-b border-white/15 bg-transparent"
-      } flex justify-center`}
+      className="fixed top-0 left-0 right-0 z-50 flex justify-center border-b border-[#1D1D1F]/10 bg-white/95 px-5 py-3 shadow-[0_8px_30px_rgba(29,29,31,0.08)] backdrop-blur-xl md:px-8"
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
           {/* Logo */}
             <a href="#hero" className="flex items-center group shrink-0" aria-label="Studio Viana Frascino, início">
               <img
-                src={isScrolled ? logoPrimary : logoWhite}
+                src={logoPrimary}
                 alt="Studio Viana Frascino — Odontologia Digital"
-                className="h-8 md:h-10 w-auto object-contain transition-all duration-500"
+                className="h-9 md:h-11 w-auto object-contain"
               />
           </a>
 
@@ -50,7 +36,7 @@ export function Navbar() {
                   <a
                     href={link.href}
                     className={`shine-link text-[13px] font-medium transition-colors whitespace-nowrap ${
-                      isScrolled ? "text-[#706E69] hover:text-[#1D1D1F]" : "text-white/85 hover:text-white"
+                       "text-[#706E69] hover:text-[#1D1D1F]"
                     }`}
                   >
                     {link.name}
@@ -63,7 +49,7 @@ export function Navbar() {
           <div className="flex items-center gap-4 shrink-0">
             <Button
               asChild
-              className={`hidden md:flex bg-[#1D1D1F] hover:bg-[#837773] text-white rounded-full uppercase tracking-[0.16em] text-[10px] font-semibold transition-all ${isScrolled ? 'px-4 py-1.5 h-8' : 'px-5 py-2 h-10'}`}
+              className="hidden h-9 rounded-full bg-[#1D1D1F] px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white transition-all hover:bg-[#837773] md:flex"
             >
               <a href="https://wa.me/5545991491003?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
@@ -72,7 +58,7 @@ export function Navbar() {
 
             {/* Mobile Menu Toggle */}
             <button
-              className={`md:hidden p-2 transition-colors ${isScrolled ? "text-[#1D1D1F]" : "text-white"}`}
+              className="p-2 text-[#1D1D1F] transition-colors md:hidden"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? "Fechar menu principal" : "Abrir menu principal"}
               aria-expanded={isMobileMenuOpen}
