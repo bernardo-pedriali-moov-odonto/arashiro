@@ -1,19 +1,18 @@
 import { FadeIn } from "@/components/FadeIn";
-import { Button } from "@/components/ui/button";
-import drMohamed from "@assets/Untitled_design_(28)_1771864194480.png";
-import draHanin from "@assets/Untitled_design_(29)_1771864194478.png";
+import draSamya from "@assets/1_1788121118828.png";
+import drFernando from "@assets/2_1788121118834.png";
 
 export function Specialist() {
   const specialists = [
     {
-      name: "Dr. Mohamed Moussa",
-      role: "Implantodontista · Sócio fundador",
-      image: drMohamed
+      name: "Dra. Samya Frascino",
+      role: "Ortodontia digital · Sócia fundadora",
+      image: draSamya
     },
     {
-      name: "Dra. Hanin Omais",
-      role: "Especialista em estética",
-      image: draHanin
+      name: "Dr. Fernando Viana Frascino",
+      role: "Cirurgião-dentista",
+      image: drFernando
     }
   ];
 
