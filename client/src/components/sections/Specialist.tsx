@@ -1,5 +1,5 @@
 import { FadeIn } from "@/components/FadeIn";
-import draAna from "@assets/Gemini_Generated_Image_79y9zb79y9zb79y9_1788125243389.jpeg";
+import draAna from "@assets/Untitled_design_(3)_1788125808335.png";
 import drLuiz from "@assets/Gemini_Generated_Image_qygndrqygndrqygn_1788125210282.jpeg";
 
 export function Specialist() {
