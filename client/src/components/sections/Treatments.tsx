@@ -103,14 +103,14 @@ export function Treatments() {
   }, [trackDistance]);
 
   return (
-    <section id="treatments" data-nav-theme="light" className="relative z-10 bg-[#F1EFEA]">
+    <section id="treatments" data-nav-theme="light" className="relative z-10 bg-white">
       <div ref={stageRef} style={{ height: `calc(100vh + ${trackDistance}px)` }} className="relative">
-        <div ref={viewportRef} className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden bg-[#F1EFEA] py-8 md:py-10">
+        <div ref={viewportRef} className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden bg-white py-8 md:py-10">
           <div className="mx-auto mb-5 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-6 lg:px-8">
             <FadeIn>
               <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
-              <h2 className="section-title mb-5 text-[#6B5B55]">Especialidades para uma jornada completa.</h2>
-              <p className="font-sans text-base text-[#706E69] md:text-lg">
+              <h2 className="section-title mb-5 text-[#07285A]">Especialidades para uma jornada completa.</h2>
+              <p className="font-sans text-base text-[#07285A]/75 md:text-lg">
                 Role a página para conhecer cada especialidade.
               </p>
             </FadeIn>
@@ -129,30 +129,30 @@ export function Treatments() {
             <FadeIn key={t.title} delay={i * 0.08} direction="up" className="shrink-0">
               <article
                 tabIndex={0}
-                    className={`group relative w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] bg-white shadow-[0_8px_30px_rgba(29,29,31,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#AEA3A0] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(29,29,31,0.2)] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-2" : ""}`}
+                    className={`group relative w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] border border-[#07285A]/10 bg-white shadow-[0_8px_30px_rgba(7,40,90,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#F9D27A] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(7,40,90,0.2)] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-2" : ""}`}
               >
-                <div style={{ height: "clamp(180px, 32vh, 260px)" }} className="relative overflow-hidden bg-[#F1EFEA]">
+                <div style={{ height: "clamp(180px, 32vh, 260px)" }} className="relative overflow-hidden bg-white">
                   <img
                     src={t.image}
                     alt={`Imagem representando ${t.title}`}
                     loading={i === 0 ? "eager" : "lazy"}
                     className="h-full w-full object-cover transition duration-700 ease-out md:group-hover:scale-110"
                   />
-                  <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.35)]">
+                  <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white drop-shadow-[0_1px_2px_rgba(7,40,90,0.5)]">
                     <span>0{i + 1}</span>
                     <span>Especialidade</span>
                   </div>
                 </div>
                 <div className="grid gap-4 p-5 md:min-h-[178px] md:grid-cols-[0.9fr_1.1fr] md:gap-6 md:p-6">
                   <div>
-                    <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#6B5B55] md:text-2xl">{t.title}</h3>
-                    <p className="max-w-sm text-xs leading-relaxed text-[#706E69] md:text-sm">{t.description}</p>
+                    <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#07285A] md:text-2xl">{t.title}</h3>
+                    <p className="max-w-sm text-xs leading-relaxed text-[#07285A]/75 md:text-sm">{t.description}</p>
                   </div>
-                  <div className="border-t border-[#1D1D1F]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-                    <ul className="space-y-1 text-[11px] leading-relaxed text-[#706E69] md:text-xs">
+                  <div className="border-t border-[#07285A]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+                    <ul className="space-y-1 text-[11px] leading-relaxed text-[#07285A]/75 md:text-xs">
                       {t.items.map((item) => (
                         <li key={item} className="flex gap-2">
-                          <span className="text-[#AEA3A0]">+</span>
+                          <span className="text-[#F9D27A]">+</span>
                           <span>{item}</span>
                         </li>
                       ))}
@@ -164,14 +164,14 @@ export function Treatments() {
           ))}
               <div aria-hidden="true" style={{ width: trailingSpace }} className="shrink-0" />
           </div>
-            <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-24 bg-gradient-to-l from-[#F1EFEA] via-[#F1EFEA]/80 to-transparent md:w-40" />
+            <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-24 bg-gradient-to-l from-white via-white/80 to-transparent md:w-40" />
         </div>
       </div>
       </div>
 
       <div className="mx-auto max-w-7xl px-4 pb-28 pt-8 sm:px-6 md:pt-10 lg:px-8">
         <FadeIn direction="up">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#AEA3A0] p-8 md:flex-row md:items-center md:p-10">
+          <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#07285A] p-8 md:flex-row md:items-center md:p-10">
             <div>
               <h3 className="mb-2 text-2xl font-medium text-white">Não sabe por onde começar?</h3>
               <p className="text-sm text-white/75">Agende uma avaliação e converse com nossa equipe.</p>
@@ -180,7 +180,7 @@ export function Treatments() {
               href="https://wa.me/5541992438487?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 rounded-full bg-white px-7 py-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#1D1D1F] transition-colors hover:bg-[#1D1D1F] hover:text-white"
+              className="shrink-0 rounded-full bg-[#F9D27A] px-7 py-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#07285A] transition-colors hover:bg-white"
             >
               Falar com a equipe →
             </a>

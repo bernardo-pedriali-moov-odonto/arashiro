@@ -19,17 +19,17 @@ export function Specialist() {
   ];
 
   return (
-    <section id="specialist" data-nav-theme="light" className="relative z-10 border-y border-white/60 bg-white/75 py-28 backdrop-blur-xl md:py-36">
+    <section id="specialist" data-nav-theme="light" className="relative z-10 border-y border-[#07285A]/10 bg-white py-28 md:py-36">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>
              <span className="editorial-label mb-4 block">
               NOSSA EQUIPE
             </span>
-             <h2 className="section-title text-[#6B5B55] mb-6">
+             <h2 className="section-title text-[#07285A] mb-6">
               Especialistas Dedicados a Transformar Sorrisos
             </h2>
-             <p className="text-[#706E69] font-sans text-lg">
+             <p className="text-[#07285A]/75 font-sans text-lg">
               Experiência clínica, escuta genuína e precisão para cuidar do seu sorriso com mais tranquilidade.
             </p>
           </FadeIn>
@@ -38,7 +38,7 @@ export function Specialist() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {specialists.map((specialist, i) => (
             <FadeIn key={specialist.name} delay={i * 0.1} direction="up">
-               <div className="group bg-[#F1EFEA] rounded-[24px] overflow-hidden shadow-[0_4px_24px_rgba(29,29,31,0.07)] hover:shadow-[0_16px_40px_rgba(29,29,31,0.12)] hover:-translate-y-1 transition-all duration-500">
+               <div className="group overflow-hidden rounded-[24px] border border-[#07285A]/10 bg-white shadow-[0_4px_24px_rgba(7,40,90,0.08)] hover:shadow-[0_16px_40px_rgba(7,40,90,0.14)] hover:-translate-y-1 transition-all duration-500">
                 <div className="aspect-[3/4] overflow-hidden bg-muted">
                    <img
                     src={specialist.image}
@@ -47,11 +47,11 @@ export function Specialist() {
                   />
                 </div>
                 <div className="p-6">
-                   <h4 className="text-xl font-medium text-[#6B5B55] mb-2">{specialist.name}</h4>
-                   <div className="inline-block bg-[#FAFAF8] text-[#837773] px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.16em] font-semibold">
+                   <h4 className="text-xl font-medium text-[#07285A] mb-2">{specialist.name}</h4>
+                   <div className="inline-block bg-[#F9D27A] text-[#07285A] px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.16em] font-semibold">
                     {specialist.role}
                   </div>
-                   <p className="mt-3 text-xs leading-relaxed text-[#706E69]">{specialist.details}</p>
+                   <p className="mt-3 text-xs leading-relaxed text-[#07285A]/75">{specialist.details}</p>
                 </div>
               </div>
             </FadeIn>

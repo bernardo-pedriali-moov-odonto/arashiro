@@ -10,51 +10,51 @@
     --font-display: 'Cormorant Garamond', serif;
     --font-serif: 'Libre Baskerville', serif;
 
-    /* Studio Viana Frascino palette */
-    --background: 45 15% 97%; /* #FAFAF8 */
-    --foreground: 240 4% 12%; /* #1D1D1F */
+    /* Instituto Blanche palette */
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 215 86% 19%; /* #07285A */
     
     --card: 0 0% 100%;
-    --card-foreground: 240 4% 12%;
+    --card-foreground: 215 86% 19%;
     
-    --primary: 15 8% 65%; /* #AEA3A0 */
-    --primary-foreground: 0 0% 100%;
+    --primary: 41 89% 73%; /* #F9D27A */
+    --primary-foreground: 215 86% 19%;
     
-    --secondary: 40 18% 93%; /* #F1EFEA */
-    --secondary-foreground: 240 4% 12%;
+    --secondary: 0 0% 100%; /* #FFFFFF */
+    --secondary-foreground: 215 86% 19%;
     
-    --muted: 38 12% 86%; /* #DFDDD7 */
-    --muted-foreground: 40 5% 40%; /* #706E69 */
+    --muted: 0 0% 100%; /* #FFFFFF */
+    --muted-foreground: 215 86% 19%; /* #07285A */
     
-    --accent: 15 8% 75%; /* #C8BFBC */
-    --accent-foreground: 240 4% 12%;
+    --accent: 41 89% 73%; /* #F9D27A */
+    --accent-foreground: 215 86% 19%;
     
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 240 4% 12% / 0.12;
-    --input: 240 4% 12% / 0.18;
-    --ring: 28 48% 48%;
+    --border: 215 86% 19% / 0.15;
+    --input: 215 86% 19% / 0.22;
+    --ring: 41 89% 73%;
 
     --radius: 0.75rem;
   }
 
   .dark {
-    --background: 240 4% 12%;
-    --foreground: 45 15% 97%;
-    --card: 240 3% 16%;
-    --card-foreground: 45 15% 97%;
-    --primary: 15 8% 75%;
-    --primary-foreground: 240 4% 12%;
-    --secondary: 240 3% 20%;
-    --secondary-foreground: 45 15% 97%;
-    --muted: 240 3% 27%;
-    --muted-foreground: 38 12% 80%;
-    --accent: 15 8% 65%;
-    --accent-foreground: 45 15% 97%;
-    --border: 0 0% 100% / 0.16;
-    --input: 0 0% 100% / 0.22;
-    --ring: 15 8% 65%;
+    --background: 215 86% 19%;
+    --foreground: 0 0% 100%;
+    --card: 215 86% 19%;
+    --card-foreground: 0 0% 100%;
+    --primary: 41 89% 73%;
+    --primary-foreground: 215 86% 19%;
+    --secondary: 215 86% 19%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 215 86% 19%;
+    --muted-foreground: 0 0% 100%;
+    --accent: 41 89% 73%;
+    --accent-foreground: 215 86% 19%;
+    --border: 0 0% 100% / 0.18;
+    --input: 0 0% 100% / 0.24;
+    --ring: 41 89% 73%;
   }
 }
 
@@ -71,7 +71,7 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-sans);
-    @apply tracking-[-0.04em] text-[#1D1D1F];
+    @apply tracking-[-0.04em] text-[#07285A];
   }
 
   ::selection {
@@ -85,16 +85,16 @@
     text-wrap: balance;
   }
   .gold-gradient {
-    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+    background: linear-gradient(135deg, #F9D27A 0%, #F9D27A 100%);
   }
   .gold-text-gradient {
-    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+    background: linear-gradient(135deg, #F9D27A 0%, #F9D27A 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
   .editorial-label {
-    @apply text-[10px] font-semibold uppercase tracking-[0.24em] text-[#837773];
+    @apply text-[10px] font-semibold uppercase tracking-[0.24em] text-[#F9D27A];
   }
 
   .section-title {
@@ -102,8 +102,8 @@
   }
 
   .soft-grid {
-    background-image: linear-gradient(rgba(29, 29, 31, 0.045) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(29, 29, 31, 0.045) 1px, transparent 1px);
+    background-image: linear-gradient(rgba(7, 40, 90, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(7, 40, 90, 0.08) 1px, transparent 1px);
     background-size: 42px 42px;
   }
 
@@ -112,11 +112,11 @@
     isolation: isolate;
     overflow: hidden;
     background:
-      radial-gradient(circle at 16% 0%, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0) 36%),
-      linear-gradient(135deg, rgba(255, 255, 255, 0.76), rgba(236, 231, 229, 0.58));
+      radial-gradient(circle at 16% 0%, rgba(249, 210, 122, 0.2) 0%, rgba(249, 210, 122, 0) 36%),
+      linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.86));
     border-top: 1px solid rgba(255, 255, 255, 0.78);
     box-shadow:
-      0 -18px 50px rgba(29, 29, 31, 0.08),
+      0 -18px 50px rgba(7, 40, 90, 0.08),
       inset 0 1px 0 rgba(255, 255, 255, 0.62);
     -webkit-backdrop-filter: blur(28px) saturate(118%);
     backdrop-filter: blur(28px) saturate(118%);
@@ -130,8 +130,8 @@
     pointer-events: none;
     opacity: 0.34;
     background-image:
-      radial-gradient(rgba(255, 255, 255, 0.7) 0.7px, transparent 0.7px),
-      radial-gradient(rgba(125, 114, 110, 0.14) 0.7px, transparent 0.7px);
+      radial-gradient(rgba(249, 210, 122, 0.28) 0.7px, transparent 0.7px),
+      radial-gradient(rgba(7, 40, 90, 0.1) 0.7px, transparent 0.7px);
     background-position: 0 0, 7px 7px;
     background-size: 14px 14px;
     mix-blend-mode: soft-light;

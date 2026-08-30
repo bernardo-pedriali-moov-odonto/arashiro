@@ -15,7 +15,7 @@ export function Navbar() {
 
   return (
     <nav
-      className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-[#06285a] bg-cover bg-center px-5 py-3 shadow-[0_1px_18px_rgba(0,10,35,0.3)] md:px-8"
+      className="fixed top-0 left-0 right-0 z-50 flex justify-center bg-[#07285A] px-5 py-3 shadow-[0_1px_18px_rgba(7,40,90,0.3)] md:px-8"
     >
       <div className="w-full max-w-7xl">
         <div className="flex justify-between items-center gap-4 md:gap-8">
@@ -47,7 +47,7 @@ export function Navbar() {
           <div className="flex items-center gap-4 shrink-0">
             <Button
               asChild
-              className="hidden h-9 rounded-full bg-white/15 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white ring-1 ring-white/35 backdrop-blur-sm transition-all hover:bg-white/25 md:flex"
+              className="hidden h-9 rounded-full bg-[#F9D27A] px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#07285A] ring-1 ring-[#F9D27A] transition-all hover:bg-white md:flex"
             >
               <a href="https://wa.me/5541992438487?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                 Agendar Avaliação
@@ -71,7 +71,7 @@ export function Navbar() {
       {/* Mobile Nav Drawer */}
       <div
         id="mobile-navigation"
-          className={`md:hidden absolute top-full left-0 w-full bg-[#06285a] bg-cover bg-center border-b border-white/15 shadow-xl transition-all duration-300 origin-top ${
+          className={`md:hidden absolute top-full left-0 w-full bg-[#07285A] border-b border-[#F9D27A]/35 shadow-xl transition-all duration-300 origin-top ${
           isMobileMenuOpen ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0 pointer-events-none"
         }`}
       >

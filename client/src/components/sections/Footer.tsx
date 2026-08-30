@@ -3,7 +3,7 @@ import blancheLogo from "@assets/instituto-blanche-logo-trimmed.png";
 
 export function Footer() {
   return (
-    <footer data-nav-theme="dark" className="relative overflow-hidden bg-[#AEA3A0] pb-12 pt-24 text-white">
+    <footer data-nav-theme="dark" className="relative overflow-hidden bg-[#07285A] pb-12 pt-24 text-white">
       {/* Watermark Logo Background */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
          <span className="display-serif italic text-[20vw] select-none">Blanche</span>
@@ -24,10 +24,10 @@ export function Footer() {
                Uma experiência de bem-estar conduzida por tecnologia, precisão e atenção genuína.
             </p>
             <div className="flex gap-4">
-                <a href="https://instagram.com/institutoblanche" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Instituto Blanche" className="w-10 h-10 rounded-full border border-white/35 flex items-center justify-center text-white/90 hover:bg-white hover:text-[#837773] hover:border-white transition-all">
+                <a href="https://instagram.com/institutoblanche" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Instituto Blanche" className="w-10 h-10 rounded-full border border-[#F9D27A]/60 flex items-center justify-center text-[#F9D27A] hover:bg-[#F9D27A] hover:text-[#07285A] hover:border-[#F9D27A] transition-all">
                 <Instagram size={18} />
               </a>
-                <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full border border-white/35 flex items-center justify-center text-white/90 hover:bg-white hover:text-[#837773] hover:border-white transition-all">
+                <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full border border-[#F9D27A]/60 flex items-center justify-center text-[#F9D27A] hover:bg-[#F9D27A] hover:text-[#07285A] hover:border-[#F9D27A] transition-all">
                 <Facebook size={18} />
               </a>
             </div>
@@ -57,11 +57,11 @@ export function Footer() {
              <h4 className="font-medium text-base mb-8 text-white">Instituto Blanche</h4>
             <ul className="space-y-6">
                 <li className="flex gap-3 text-white/75 text-sm leading-relaxed">
-                  <MapPin size={18} className="text-white/90 shrink-0" />
+                  <MapPin size={18} className="text-[#F9D27A] shrink-0" />
                  <span>Atendimento com hora marcada<br/>Consulte nossa equipe</span>
               </li>
                 <li className="flex gap-3 text-white/75 text-sm">
-                  <Phone size={18} className="text-white/90 shrink-0" />
+                  <Phone size={18} className="text-[#F9D27A] shrink-0" />
                  <span>Agendamentos pelo WhatsApp</span>
               </li>
             </ul>
