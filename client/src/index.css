@@ -107,6 +107,36 @@
     background-size: 42px 42px;
   }
 
+  .frosted-glass {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 16% 0%, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0) 36%),
+      linear-gradient(135deg, rgba(255, 255, 255, 0.76), rgba(236, 231, 229, 0.58));
+    border-top: 1px solid rgba(255, 255, 255, 0.78);
+    box-shadow:
+      0 -18px 50px rgba(29, 29, 31, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.62);
+    -webkit-backdrop-filter: blur(28px) saturate(118%);
+    backdrop-filter: blur(28px) saturate(118%);
+  }
+
+  .frosted-glass::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.34;
+    background-image:
+      radial-gradient(rgba(255, 255, 255, 0.7) 0.7px, transparent 0.7px),
+      radial-gradient(rgba(125, 114, 110, 0.14) 0.7px, transparent 0.7px);
+    background-position: 0 0, 7px 7px;
+    background-size: 14px 14px;
+    mix-blend-mode: soft-light;
+  }
+
   .shine-link {
     position: relative;
   }
