@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     question: "Quais especialidades o Studio oferece?",
-    answer: "Atuamos em Dentística Estética, Reabilitação Oral, Implantodontia, Endodontia, Periodontia e Ortodontia, com planejamento integrado sempre que necessário.",
+    answer: "Atuamos em Cirurgia Estética Orofacial, cirurgias plásticas otorrinolaringológicas, Próteses Dentárias, Implantes Dentários e Odontopediatria, com planejamento integrado sempre que necessário.",
   },
   {
     question: "O atendimento é personalizado?",

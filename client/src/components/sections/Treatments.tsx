@@ -3,46 +3,36 @@ import { FadeIn } from "@/components/FadeIn";
 import dentisticaImage from "@assets/specialties/dentistica-estetica.jpg";
 import reabilitacaoImage from "@assets/specialties/reabilitacao-oral.jpg";
 import implantodontiaImage from "@assets/specialties/implantodontia.jpg";
-import endodontiaImage from "@assets/specialties/endodontia.jpg";
-import periodontiaImage from "@assets/specialties/periodontia.jpg";
 import ortodontiaImage from "@assets/specialties/ortodontia.jpg";
 
 const treatments = [
   {
-    title: "Dentística Estética",
-    description: "Planejamos estética e função para um sorriso natural, saudável e alinhado à sua identidade.",
-    items: ["Clareamento dental", "Restaurações estéticas", "Facetas diretas e indiretas", "Lentes de contato dental", "Reconstruções minimamente invasivas"],
+    title: "Cirurgia Estética Orofacial",
+    professional: "Dra. Ana Paula Chornobay Pereira",
+    description: "Cirurgias e procedimentos para harmonizar função, proporção e bem-estar com planejamento individualizado.",
+    items: ["Cirurgia estética orofacial", "Cirurgias plásticas otorrinolaringológicas", "Cirurgia facial", "Medicina estética", "Avaliação interdisciplinar"],
     image: dentisticaImage,
   },
   {
-    title: "Reabilitação Oral",
-    description: "Recupere conforto, segurança e qualidade de vida com um planejamento completo.",
-    items: ["Coroas unitárias", "Próteses sobre implantes", "Próteses fixas e removíveis", "Reabilitações parciais e totais", "Planejamento funcional e estético"],
+    title: "Próteses Dentárias",
+    professional: "Prof. Dr. Luiz Felipe Pereira",
+    description: "Recupere conforto, segurança e qualidade de vida com reabilitações funcionais e estéticas.",
+    items: ["Coroas unitárias", "Próteses fixas e removíveis", "Próteses sobre implantes", "Reabilitações parciais e totais", "Planejamento funcional e estético"],
     image: reabilitacaoImage,
   },
   {
-    title: "Implantodontia",
+    title: "Implantes Dentários",
+    professional: "Prof. Dr. Luiz Felipe Pereira",
     description: "Precisão digital e técnica para devolver estabilidade e naturalidade ao sorriso.",
     items: ["Implantes dentários", "Cirurgia guiada", "Enxertos ósseos e gengivais", "Reabilitação sobre implantes", "Planejamento digital do caso"],
     image: implantodontiaImage,
     featured: true,
   },
   {
-    title: "Endodontia",
-    description: "Cuidado preciso para preservar a saúde e a estrutura dos seus dentes.",
-    items: ["Tratamento de canal", "Retratamento endodôntico"],
-    image: endodontiaImage,
-  },
-  {
-    title: "Periodontia",
-    description: "Prevenção e tratamento para manter gengivas saudáveis e um sorriso duradouro.",
-    items: ["Gengivite e periodontite", "Cirurgias periodontais", "Enxertos gengivais", "Aumento de coroa clínica", "Manutenção periodontal"],
-    image: periodontiaImage,
-  },
-  {
-    title: "Ortodontia",
-    description: "Movimente seu sorriso com discrição, planejamento e acompanhamento próximo.",
-    items: ["Alinhadores invisíveis (Invisalign)", "Ortodontia para crianças, adolescentes e adultos"],
+    title: "Odontopediatria",
+    professional: "Dra. Giovanna Rodacki",
+    description: "Um cuidado próximo e acolhedor para acompanhar a saúde bucal desde os primeiros anos.",
+    items: ["Atendimento infantil", "Prevenção e acompanhamento", "Educação em saúde bucal", "Adaptação ao consultório", "Cuidado humanizado"],
     image: ortodontiaImage,
   },
 ];
@@ -145,7 +135,8 @@ export function Treatments() {
                 </div>
                 <div className="grid gap-4 p-5 md:min-h-[178px] md:grid-cols-[0.9fr_1.1fr] md:gap-6 md:p-6">
                   <div>
-                    <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#07285A] md:text-2xl">{t.title}</h3>
+                     <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#07285A] md:text-2xl">{t.title}</h3>
+                     <span className="mb-3 block text-[9px] font-semibold uppercase tracking-[0.13em] text-[#07285A]/55">{t.professional}</span>
                     <p className="max-w-sm text-xs leading-relaxed text-[#07285A]/75 md:text-sm">{t.description}</p>
                   </div>
                   <div className="border-t border-[#07285A]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">

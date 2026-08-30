@@ -7,19 +7,19 @@ export function Specialist() {
   const specialists = [
     {
       name: "Dra. Ana Paula Chornobay Pereira",
-      role: "Otorrino · Cirurgia Facial · Medicina Estética",
+      role: "Otorrino · Cirurgia Estética Orofacial · Medicina Estética",
       details: "Sócia fundadora · CRM-PR 35514 | RQE 29975",
       image: draAna
     },
     {
       name: "Prof. Dr. Luiz Felipe Pereira",
-      role: "Especialista, Mestre e Doutor",
+      role: "Próteses · Implantes",
       details: "Professor de Prótese Dentária · PUCPR",
       image: drLuiz
     },
     {
       name: "Dra. Giovanna Rodacki",
-      role: "Cirurgiã-Dentista",
+      role: "Cirurgiã-Dentista · Odontopediatria",
       details: "CROPR 40929 · Formada com honras pela UFPR · Atendimento a pacientes especiais",
       image: draGiovanna
     }

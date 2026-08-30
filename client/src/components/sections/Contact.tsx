@@ -147,9 +147,10 @@ export function Contact() {
                               </SelectTrigger>
                             </FormControl>
                             <SelectContent>
-                           <SelectItem value="dentistica">Dentística Estética</SelectItem>
-                           <SelectItem value="reabilitacao">Reabilitação Oral</SelectItem>
-                           <SelectItem value="implantodontia">Implantodontia</SelectItem>
+                           <SelectItem value="cirurgia-orofacial">Cirurgia Estética Orofacial</SelectItem>
+                           <SelectItem value="proteses">Próteses Dentárias</SelectItem>
+                           <SelectItem value="implantes">Implantes Dentários</SelectItem>
+                           <SelectItem value="odontopediatria">Odontopediatria</SelectItem>
                            <SelectItem value="endodontia">Endodontia</SelectItem>
                            <SelectItem value="periodontia">Periodontia</SelectItem>
                            <SelectItem value="ortodontia">Ortodontia</SelectItem>
