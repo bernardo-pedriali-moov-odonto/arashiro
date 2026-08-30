@@ -31,11 +31,6 @@ export function Hero() {
                 Cuidar do seu sorriso pode ser uma experiência de <span className="display-serif italic font-light text-[#D7C4BE]">bem-estar.</span>
               </h1>
             </FadeIn>
-            <FadeIn delay={0.15}>
-              <p className="max-w-2xl font-sans text-sm leading-relaxed text-white/78 md:text-base">
-                Odontologia digital, precisão e atenção genuína para uma jornada mais leve, personalizada e humana.
-              </p>
-            </FadeIn>
           </div>
 
           <FadeIn delay={0.2} className="shrink-0">
