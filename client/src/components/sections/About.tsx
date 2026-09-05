@@ -11,38 +11,38 @@ export function AboutMission() {
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-0">
           {/* Stats */}
           <div className="w-full lg:w-[40%] flex justify-center gap-3 md:gap-5">
-            <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#07285A] flex flex-col items-center justify-center text-center shadow-xl">
-              <span className="text-4xl md:text-5xl font-medium tracking-[-0.06em] text-[#F9D27A]">2011</span>
+            <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#3f3730] flex flex-col items-center justify-center text-center shadow-xl">
+              <span className="text-4xl md:text-5xl font-medium tracking-[-0.06em] text-[#EFDCB5]">2011</span>
               <span className="text-[10px] uppercase tracking-[0.18em] text-white/75 mt-2">Desde<br/>o início</span>
             </div>
-            <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#F9D27A] flex flex-col items-center justify-center text-center shadow-xl">
+            <div className="w-36 h-36 md:w-40 md:h-40 rounded-[28px] bg-[#EFDCB5] flex flex-col items-center justify-center text-center shadow-xl">
               <img
                 src={brandMark}
                 alt="Marca Hadiant Clinic"
                 className="h-16 w-16 object-contain md:h-20 md:w-20"
               />
-              <span className="text-[10px] uppercase tracking-[0.18em] text-[#07285A]/75 mt-2">Cuidado<br/>personalizado</span>
+              <span className="text-[10px] uppercase tracking-[0.18em] text-[#3f3730]/75 mt-2">Cuidado<br/>personalizado</span>
             </div>
           </div>
 
           {/* Divider */}
-          <div className="hidden lg:block w-px h-24 bg-[#07285A]/15 mx-12"></div>
+          <div className="hidden lg:block w-px h-24 bg-[#3f3730]/15 mx-12"></div>
 
           {/* Mission */}
           <div className="w-full lg:w-[60%] text-center lg:text-left">
             <span className="editorial-label mb-4 block">
               NOSSA MISSÃO
             </span>
-            <h2 className="text-3xl md:text-4xl font-medium text-[#07285A] mb-6 tracking-[-0.05em]">
+            <h2 className="text-3xl md:text-4xl font-medium text-[#3f3730] mb-6 tracking-[-0.05em]">
               Unimos bem-estar e precisão:
             </h2>
-            <p className="text-[#07285A]/75 text-base md:text-lg leading-relaxed mb-8 max-w-2xl">
+            <p className="text-[#3f3730]/75 text-base md:text-lg leading-relaxed mb-8 max-w-2xl">
               Um atendimento acolhedor, conduzido por tecnologia digital e por uma equipe que entende que cada pessoa merece uma jornada única.
             </p>
             <div className="grid grid-cols-2 gap-4">
               {["Equipe especializada", "Tecnologia digital", "Cuidado personalizado", "Bem-estar em cada etapa"].map((item) => (
-                <div key={item} className="flex items-center gap-2 text-[#07285A] font-medium text-sm">
-                  <span className="text-[#F9D27A]">+</span>
+                <div key={item} className="flex items-center gap-2 text-[#3f3730] font-medium text-sm">
+                  <span className="text-[#EFDCB5]">+</span>
                   <span>{item}</span>
                 </div>
               ))}
@@ -66,7 +66,7 @@ export function About() {
                 <span className="editorial-label mb-4 block">
                   POR QUE NOS ESCOLHER
                 </span>
-                <h2 className="section-title text-[#07285A] mb-12 max-w-xl">
+                <h2 className="section-title text-[#3f3730] mb-12 max-w-xl">
                   Uma nova forma de viver a odontologia.
                 </h2>
                 
@@ -77,12 +77,12 @@ export function About() {
                      { title: "Precisão em cada detalhe", desc: "Planejamento cuidadoso para resultados naturais e previsíveis." },
                      { title: "Bem-estar como prioridade", desc: "Um ambiente tranquilo para tornar o cuidado mais leve." }
                   ].map((item, i) => (
-                    <div key={i} className="py-6 border-t border-[#07285A]/15 first:border-t-0">
+                    <div key={i} className="py-6 border-t border-[#3f3730]/15 first:border-t-0">
                       <div className="flex items-start gap-4">
-                        <span className="text-[#F9D27A] mt-1">+</span>
+                        <span className="text-[#EFDCB5] mt-1">+</span>
                         <div>
-                          <h4 className="font-medium text-[#07285A] text-base mb-1">{item.title}</h4>
-                          <p className="text-[#07285A]/75 text-sm leading-relaxed">{item.desc}</p>
+                          <h4 className="font-medium text-[#3f3730] text-base mb-1">{item.title}</h4>
+                          <p className="text-[#3f3730]/75 text-sm leading-relaxed">{item.desc}</p>
                         </div>
                       </div>
                     </div>
@@ -101,7 +101,7 @@ export function About() {
                   />
                 </div>
                 {/* Floating Quote Card */}
-                <div className="absolute -bottom-10 -left-10 bg-[#07285A] border-l-[3px] border-[#F9D27A] p-8 shadow-xl max-w-xs hidden md:block">
+                <div className="absolute -bottom-10 -left-10 bg-[#3f3730] border-l-[3px] border-[#EFDCB5] p-8 shadow-xl max-w-xs hidden md:block">
                   <p className="display-serif italic text-2xl text-white">
                     "Transforme sua autoestima. Seu novo sorriso começa hoje."
                   </p>
@@ -131,10 +131,10 @@ export function About() {
                  <span className="editorial-label mb-4 block">
                   SUA JORNADA
                 </span>
-                 <h2 className="section-title text-[#07285A] mb-8 max-w-xl">
+                 <h2 className="section-title text-[#3f3730] mb-8 max-w-xl">
                   Sua Jornada para um Sorriso Saudável
                 </h2>
-                 <p className="text-[#07285A]/75 text-lg leading-relaxed mb-10">
+                 <p className="text-[#3f3730]/75 text-lg leading-relaxed mb-10">
                    Na Hadiant, acreditamos que cuidar do sorriso pode ser uma experiência de bem-estar. Nosso compromisso é acompanhar você com tecnologia, precisão e atenção genuína.
                 </p>
                 <div className="flex flex-wrap gap-3 mb-12">
@@ -145,14 +145,14 @@ export function About() {
                      "Atendimento personalizado",
                      "Jornada humanizada"
                   ].map((tag) => (
-                     <span key={tag} className="border border-[#07285A]/20 text-[#07285A]/75 rounded-full px-4 py-2 text-xs font-medium">
+                     <span key={tag} className="border border-[#3f3730]/20 text-[#3f3730]/75 rounded-full px-4 py-2 text-xs font-medium">
                        {tag.replace(/^[^ ]+ /, "")}
                     </span>
                   ))}
                 </div>
                 <Button
                   asChild
-                   className="bg-[#F9D27A] hover:bg-[#07285A] text-[#07285A] hover:text-white rounded-full px-8 py-6 uppercase tracking-[0.16em] text-[11px] font-semibold transition-all duration-300 shadow-lg"
+                    className="bg-[#EFDCB5] hover:bg-[#3f3730] text-[#3f3730] hover:text-white rounded-full px-8 py-6 uppercase tracking-[0.16em] text-[11px] font-semibold transition-all duration-300 shadow-lg"
                 >
                     <a href="https://wa.me/5585999378716?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Hadiant%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
                     Solicitar uma Avaliação →

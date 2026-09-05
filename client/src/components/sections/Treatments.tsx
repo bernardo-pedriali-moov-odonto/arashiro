@@ -100,7 +100,7 @@ export function Treatments() {
             <FadeIn>
               <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
                <h2 className="section-title mb-5 text-[#3f3730]">Um cuidado inteiro, pensado para você.</h2>
-              <p className="font-sans text-base text-[#07285A]/75 md:text-lg">
+              <p className="font-sans text-base text-[#3f3730]/75 md:text-lg">
                 Role a página para conhecer cada especialidade.
               </p>
             </FadeIn>
@@ -128,22 +128,22 @@ export function Treatments() {
                     loading={i === 0 ? "eager" : "lazy"}
                     className="h-full w-full object-cover transition duration-700 ease-out md:group-hover:scale-110"
                   />
-                  <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white drop-shadow-[0_1px_2px_rgba(7,40,90,0.5)]">
+                  <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white drop-shadow-[0_1px_2px_rgba(63,55,48,0.5)]">
                     <span>0{i + 1}</span>
                     <span>Especialidade</span>
                   </div>
                 </div>
                 <div className="grid gap-4 p-5 md:min-h-[178px] md:grid-cols-[0.9fr_1.1fr] md:gap-6 md:p-6">
                   <div>
-                     <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#07285A] md:text-2xl">{t.title}</h3>
-                     <span className="mb-3 block text-[9px] font-semibold uppercase tracking-[0.13em] text-[#07285A]/55">{t.professional}</span>
-                    <p className="max-w-sm text-xs leading-relaxed text-[#07285A]/75 md:text-sm">{t.description}</p>
+                     <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#3f3730] md:text-2xl">{t.title}</h3>
+                     <span className="mb-3 block text-[9px] font-semibold uppercase tracking-[0.13em] text-[#3f3730]/55">{t.professional}</span>
+                     <p className="max-w-sm text-xs leading-relaxed text-[#3f3730]/75 md:text-sm">{t.description}</p>
                   </div>
-                  <div className="border-t border-[#07285A]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-                    <ul className="space-y-1 text-[11px] leading-relaxed text-[#07285A]/75 md:text-xs">
+                  <div className="border-t border-[#3f3730]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+                    <ul className="space-y-1 text-[11px] leading-relaxed text-[#3f3730]/75 md:text-xs">
                       {t.items.map((item) => (
                         <li key={item} className="flex gap-2">
-                          <span className="text-[#F9D27A]">+</span>
+                          <span className="text-[#EFDCB5]">+</span>
                           <span>{item}</span>
                         </li>
                       ))}
@@ -171,7 +171,7 @@ export function Treatments() {
               href="https://wa.me/5585999378716?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Hadiant%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 rounded-full bg-[#F9D27A] px-7 py-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#07285A] transition-colors hover:bg-white"
+              className="shrink-0 rounded-full bg-[#EFDCB5] px-7 py-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#3f3730] transition-colors hover:bg-white"
             >
               Falar com a equipe →
             </a>

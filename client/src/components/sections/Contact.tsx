@@ -43,7 +43,7 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" data-nav-theme="light" className="py-28 md:py-36 bg-white relative border-t border-[#07285A]/10">
+    <section id="contact" data-nav-theme="light" className="py-28 md:py-36 bg-white relative border-t border-[#3f3730]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
           
@@ -53,16 +53,16 @@ export function Contact() {
                <span className="editorial-label mb-4 block">
                 CONTATO
               </span>
-               <h2 className="section-title text-[#07285A] mb-8">
-                 Reserve seu <span className="display-serif italic text-[#F9D27A]">horário.</span>
+               <h2 className="section-title text-[#3f3730] mb-8">
+                 Reserve seu <span className="display-serif italic text-[#EFDCB5]">horário.</span>
               </h2>
-               <p className="text-[#07285A]/75 mb-12 text-lg leading-relaxed max-w-lg">
+               <p className="text-[#3f3730]/75 mb-12 text-lg leading-relaxed max-w-lg">
                  Fale com nossa equipe pelo WhatsApp ou envie seus dados. Vamos entender o que você procura e indicar o próximo passo com calma.
               </p>
 
               <div className="space-y-10">
                 <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#F9D27A] flex items-center justify-center text-[#07285A] shrink-0">
+                   <div className="w-12 h-12 rounded-full bg-[#EFDCB5] flex items-center justify-center text-[#3f3730] shrink-0">
                     <MapPin size={24} />
                   </div>
                   <div>
@@ -72,22 +72,22 @@ export function Contact() {
                 </div>
 
                 <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#F9D27A] flex items-center justify-center text-[#07285A] shrink-0">
+                   <div className="w-12 h-12 rounded-full bg-[#EFDCB5] flex items-center justify-center text-[#3f3730] shrink-0">
                     <Phone size={24} />
                   </div>
                   <div>
-                   <h4 className="font-semibold text-[#07285A] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
+                    <h4 className="font-semibold text-[#3f3730] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
                      <p className="text-[#3f3730]/75">(85) 99937-8716</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#F9D27A] flex items-center justify-center text-[#07285A] shrink-0">
+                   <div className="w-12 h-12 rounded-full bg-[#EFDCB5] flex items-center justify-center text-[#3f3730] shrink-0">
                     <Clock size={24} />
                   </div>
                   <div>
-                   <h4 className="font-semibold text-[#07285A] uppercase tracking-[0.16em] text-[10px] mb-2">Atendimento</h4>
-                   <p className="text-[#07285A]/75">Segunda a sexta: 08:00 às 19:00<br/>Sábado: 08:00 às 13:00</p>
+                    <h4 className="font-semibold text-[#3f3730] uppercase tracking-[0.16em] text-[10px] mb-2">Atendimento</h4>
+                    <p className="text-[#3f3730]/75">Segunda a sexta: 08:00 às 19:00<br/>Sábado: 08:00 às 13:00</p>
                   </div>
                 </div>
               </div>
@@ -95,11 +95,11 @@ export function Contact() {
           </div>
 
           {/* Contact Card */}
-           <div className="bg-white p-8 md:p-12 shadow-[0_20px_60px_rgba(7,40,90,0.1)] border border-[#07285A]/10 rounded-[28px]">
+           <div className="bg-white p-8 md:p-12 shadow-[0_20px_60px_rgba(63,55,48,0.1)] border border-[#3f3730]/10 rounded-[28px]">
             <FadeIn delay={0.2}>
               <div className="mb-10 text-center">
-                 <h3 className="text-3xl font-medium text-[#07285A] mb-2">Agendar avaliação</h3>
-                 <p className="text-[#07285A]/75 text-sm">Pronto para dar o primeiro passo?</p>
+                  <h3 className="text-3xl font-medium text-[#3f3730] mb-2">Agendar avaliação</h3>
+                  <p className="text-[#3f3730]/75 text-sm">Pronto para dar o primeiro passo?</p>
               </div>
               
               <Form {...form}>
@@ -110,9 +110,9 @@ export function Contact() {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#07285A]">Nome completo</FormLabel>
+                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#3f3730]">Nome completo</FormLabel>
                         <FormControl>
-                           <Input placeholder="Seu nome" {...field} className="bg-transparent border-b border-[#07285A]/20 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#F9D27A] focus-visible:ring-0 transition-colors" />
+                           <Input placeholder="Seu nome" {...field} className="bg-transparent border-b border-[#3f3730]/20 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#EFDCB5] focus-visible:ring-0 transition-colors" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -125,9 +125,9 @@ export function Contact() {
                       name="phone"
                       render={({ field }) => (
                         <FormItem>
-                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#07285A]">WhatsApp</FormLabel>
+                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#3f3730]">WhatsApp</FormLabel>
                           <FormControl>
-                            <Input placeholder="(00) 00000-0000" {...field} className="bg-transparent border-b border-[#07285A]/20 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#F9D27A] focus-visible:ring-0 transition-colors" />
+                            <Input placeholder="(00) 00000-0000" {...field} className="bg-transparent border-b border-[#3f3730]/20 border-t-0 border-x-0 rounded-none px-0 focus-visible:border-[#EFDCB5] focus-visible:ring-0 transition-colors" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -139,10 +139,10 @@ export function Contact() {
                       name="service"
                       render={({ field }) => (
                         <FormItem>
-                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#07285A]">Interesse</FormLabel>
+                           <FormLabel className="text-[10px] uppercase tracking-[0.16em] text-[#3f3730]">Interesse</FormLabel>
                           <Select onValueChange={field.onChange} defaultValue={field.value || ""}>
                             <FormControl>
-                             <SelectTrigger className="bg-transparent border-b border-[#07285A]/20 border-t-0 border-x-0 rounded-none px-0 focus:ring-0 focus:border-[#F9D27A] transition-colors">
+                             <SelectTrigger className="bg-transparent border-b border-[#3f3730]/20 border-t-0 border-x-0 rounded-none px-0 focus:ring-0 focus:border-[#EFDCB5] transition-colors">
                                 <SelectValue placeholder="Selecione..." />
                               </SelectTrigger>
                             </FormControl>
@@ -164,7 +164,7 @@ export function Contact() {
 
                    <Button
                      type="submit"
-                     className="w-full bg-[#F9D27A] hover:bg-[#07285A] text-[#07285A] hover:text-white rounded-full py-7 uppercase tracking-[0.16em] text-[10px] font-semibold shadow-lg transition-all"
+                     className="w-full bg-[#EFDCB5] hover:bg-[#3f3730] text-[#3f3730] hover:text-white rounded-full py-7 uppercase tracking-[0.16em] text-[10px] font-semibold shadow-lg transition-all"
                     disabled={mutation.isPending}
                   >
                      {mutation.isPending ? "Enviando..." : "Enviar solicitação →"}

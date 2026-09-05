@@ -10,7 +10,7 @@ export function FloatingWhatsApp() {
       aria-label="Contato via WhatsApp"
     >
       <MessageCircle className="w-6 h-6" />
-      <span className="absolute right-full mr-4 top-1/2 -translate-y-1/2 bg-white text-[#07285A] text-xs font-medium px-3 py-2 rounded-full opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-md">
+      <span className="absolute right-full mr-4 top-1/2 -translate-y-1/2 bg-white text-[#3f3730] text-xs font-medium px-3 py-2 rounded-full opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-md">
         Fale conosco
       </span>
     </a>
