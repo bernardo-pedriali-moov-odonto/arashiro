@@ -21,7 +21,6 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { useCreateInquiry } from "@/hooks/use-inquiries";
-import { MapPin, Phone, Clock } from "lucide-react";
 
 export function Contact() {
   const mutation = useCreateInquiry();
@@ -56,41 +55,9 @@ export function Contact() {
                <h2 className="section-title text-[#3f3730] mb-8">
                  Reserve seu <span className="display-serif italic text-[#EFDCB5]">horário.</span>
               </h2>
-               <p className="text-[#3f3730]/75 mb-12 text-lg leading-relaxed max-w-lg">
+               <p className="text-[#3f3730]/75 text-lg leading-relaxed max-w-lg">
                  Fale com nossa equipe pelo WhatsApp ou envie seus dados. Vamos entender o que você procura e indicar o próximo passo com calma.
               </p>
-
-              <div className="space-y-10">
-                <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#EFDCB5] flex items-center justify-center text-[#3f3730] shrink-0">
-                    <MapPin size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-[#3f3730] uppercase tracking-[0.16em] text-[10px] mb-2">Hadiant Clinic</h4>
-                    <p className="text-[#3f3730]/75">R. Blumenau, 360 - Shopping Tirol<br/>Eusébio, Ceará · 61760-320</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#EFDCB5] flex items-center justify-center text-[#3f3730] shrink-0">
-                    <Phone size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-[#3f3730] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
-                     <p className="text-[#3f3730]/75">(85) 99937-8716</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-5">
-                   <div className="w-12 h-12 rounded-full bg-[#EFDCB5] flex items-center justify-center text-[#3f3730] shrink-0">
-                    <Clock size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-[#3f3730] uppercase tracking-[0.16em] text-[10px] mb-2">Atendimento</h4>
-                    <p className="text-[#3f3730]/75">Segunda a sexta: 08:00 às 19:00<br/>Sábado: 08:00 às 13:00</p>
-                  </div>
-                </div>
-              </div>
             </FadeIn>
           </div>
 
