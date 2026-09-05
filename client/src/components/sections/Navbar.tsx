@@ -1,12 +1,25 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import brandAsset from "@assets/729648989_17979701607046022_4830402795257935377_n_1788612182720.jpg";
 
 const whatsapp = "https://wa.me/5585999378716?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Hadiant%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.";
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const links = [["A clínica", "#about"], ["Tratamentos", "#treatments"], ["Equipe", "#specialist"], ["Contato", "#contact"]];
-  return <nav className="fixed left-0 right-0 top-0 z-50 border-b border-[#3f3730]/10 bg-[#EFEEEB]/90 px-5 py-4 backdrop-blur-md md:px-10">
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 8);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  return <nav className={`sticky left-0 right-0 top-0 z-50 px-5 py-4 transition-[background-color,box-shadow,border-color] duration-500 ease-out md:px-10 ${
+    scrolled
+      ? "border-b border-[#3f3730]/10 bg-[#EFEEEB]/90 shadow-[0_8px_30px_rgba(63,55,48,0.08)] backdrop-blur-md"
+      : "border-b border-transparent bg-[#EFEEEB]"
+  }`}>
     <div className="mx-auto flex max-w-7xl items-center justify-between">
       <a href="#hero" className="flex items-center gap-3" aria-label="Hadiant Clinic, início">
         <img src={brandAsset} alt="Hadiant Clinic" className="h-10 w-10 rounded-full object-cover ring-1 ring-[#B8874A]/50" />
