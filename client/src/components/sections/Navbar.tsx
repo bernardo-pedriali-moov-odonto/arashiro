@@ -22,7 +22,7 @@ export function Navbar() {
   }`}>
     <div className="mx-auto flex max-w-7xl items-center justify-between">
       <a href="#hero" aria-label="Hadiant Clinic, início">
-        <img src={brandLogo} alt="Hadiant Clinic" className="h-16 w-auto object-contain md:h-[4.5rem]" />
+        <img src={brandLogo} alt="Hadiant Clinic" className="h-14 w-auto object-contain md:h-16" />
       </a>
       <div className="hidden items-center gap-8 md:flex">{links.map(([name, href]) => <a key={name} href={href} className="shine-link text-xs uppercase tracking-[0.13em] text-[#3f3730]/75 hover:text-[#9a6e3e]">{name}</a>)}</div>
       <a href={whatsapp} target="_blank" rel="noreferrer" className="hidden rounded-full bg-[#3f3730] px-5 py-3 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#EFDCB5] transition hover:bg-[#9a6e3e] md:block">Agendar avaliação</a>
