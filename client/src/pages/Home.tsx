@@ -18,11 +18,13 @@ export default function Home() {
       <Navbar />
       <div className="relative">
         <Hero />
-        <Experience />
         <Specialist />
-        <Treatments />
       </div>
       <BeforeAfter />
+      <div className="relative">
+        <Experience />
+        <Treatments />
+      </div>
       <ClinicVideo />
       <Testimonials />
       <FAQ />
