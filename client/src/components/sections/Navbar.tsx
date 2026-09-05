@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import brandAsset from "@assets/729648989_17979701607046022_4830402795257935377_n_1788612182720.jpg";
+import brandLogo from "@assets/729648989_17979701607046022_4830402795257935377_n-removebg-pre_1788613930557.png";
 
 const whatsapp = "https://wa.me/5585999378716?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Hadiant%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.";
 export function Navbar() {
@@ -21,9 +21,8 @@ export function Navbar() {
       : "border-b border-transparent bg-[#EFEEEB]"
   }`}>
     <div className="mx-auto flex max-w-7xl items-center justify-between">
-      <a href="#hero" className="flex items-center gap-3" aria-label="Hadiant Clinic, início">
-        <img src={brandAsset} alt="Hadiant Clinic" className="h-10 w-10 rounded-full object-cover ring-1 ring-[#B8874A]/50" />
-        <span className="font-display text-xl tracking-[0.08em] text-[#3f3730]">HADIANT <small className="block font-sans text-[7px] tracking-[0.3em] text-[#9a6e3e]">CLINIC</small></span>
+      <a href="#hero" aria-label="Hadiant Clinic, início">
+        <img src={brandLogo} alt="Hadiant Clinic" className="h-12 w-auto object-contain md:h-14" />
       </a>
       <div className="hidden items-center gap-8 md:flex">{links.map(([name, href]) => <a key={name} href={href} className="shine-link text-xs uppercase tracking-[0.13em] text-[#3f3730]/75 hover:text-[#9a6e3e]">{name}</a>)}</div>
       <a href={whatsapp} target="_blank" rel="noreferrer" className="hidden rounded-full bg-[#3f3730] px-5 py-3 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#EFDCB5] transition hover:bg-[#9a6e3e] md:block">Agendar avaliação</a>
