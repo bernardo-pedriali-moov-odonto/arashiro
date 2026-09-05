@@ -161,6 +161,26 @@
     font-family: var(--font-display);
   }
 
+  @keyframes clinic-gallery-marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .clinic-gallery-marquee {
+    animation: clinic-gallery-marquee 42s linear infinite;
+    will-change: transform;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .clinic-gallery-marquee {
+      animation: none;
+    }
+  }
+
   @keyframes border-spin {
     from {
       transform: rotate(0deg);
