@@ -86,14 +86,14 @@ function VerticalComparison({ before, after, label }: ComparisonProps) {
         onPointerUp={handlePointerEnd}
         onPointerCancel={handlePointerEnd}
         onKeyDown={handleKeyDown}
-        className={`relative aspect-[16/10] touch-none select-none overflow-hidden rounded-[22px] border border-[#EFDCB5]/20 bg-[#211d19] outline-none ring-offset-4 ring-offset-[#211d19] transition focus-visible:ring-2 focus-visible:ring-[#EFDCB5] ${
+        className={`relative aspect-[2/1] touch-none select-none overflow-hidden rounded-[22px] border border-[#EFDCB5]/20 bg-[#171411] outline-none ring-offset-4 ring-offset-[#211d19] transition focus-visible:ring-2 focus-visible:ring-[#EFDCB5] ${
           dragging ? "cursor-grabbing" : "cursor-row-resize"
         }`}
       >
         <img
           src={after}
           alt={`${label}, resultado depois do tratamento`}
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-contain"
           draggable={false}
         />
 
@@ -105,7 +105,7 @@ function VerticalComparison({ before, after, label }: ComparisonProps) {
           <img
             src={before}
             alt=""
-            className="absolute inset-x-0 top-0 h-[calc(10000%/var(--comparison-position))] min-h-full w-full object-cover"
+            className="absolute inset-x-0 top-0 h-[calc(10000%/var(--comparison-position))] min-h-full w-full object-contain"
             style={
               {
                 "--comparison-position": position,
