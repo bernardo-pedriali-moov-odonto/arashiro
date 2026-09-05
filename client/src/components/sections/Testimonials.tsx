@@ -17,7 +17,7 @@ const testimonials = [
   {
     name: "Carolina Mendes",
     role: "Paciente de Harmonização",
-    text: "O Instituto Blanche entende que o tratamento é também uma experiência. O cuidado e a atenção aos detalhes aparecem em tudo.",
+    text: "A Hadiant entende que o tratamento é também uma experiência. O cuidado e a atenção aos detalhes aparecem em tudo.",
     tag: "Cuidado genuíno"
   },
 ];

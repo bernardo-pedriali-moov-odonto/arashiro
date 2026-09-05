@@ -66,8 +66,8 @@ export function Contact() {
                     <MapPin size={24} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-[#07285A] uppercase tracking-[0.16em] text-[10px] mb-2">Instituto Blanche</h4>
-                    <p className="text-[#07285A]/75">Rua Padre Anchieta, 771 – Curitiba – PR<br/>Agende seu horário pelo WhatsApp</p>
+                    <h4 className="font-semibold text-[#3f3730] uppercase tracking-[0.16em] text-[10px] mb-2">Hadiant Clinic</h4>
+                    <p className="text-[#3f3730]/75">R. Blumenau, 360 - Shopping Tirol<br/>Eusébio, Ceará · 61760-320</p>
                   </div>
                 </div>
 
@@ -77,7 +77,7 @@ export function Contact() {
                   </div>
                   <div>
                    <h4 className="font-semibold text-[#07285A] uppercase tracking-[0.16em] text-[10px] mb-2">WhatsApp</h4>
-                    <p className="text-[#07285A]/75">(41) 99243-8487</p>
+                     <p className="text-[#3f3730]/75">(85) 99937-8716</p>
                   </div>
                 </div>
 

@@ -7,32 +7,32 @@ import ortodontiaImage from "@assets/specialties/ortodontia.jpg";
 
 const treatments = [
   {
-    title: "Cirurgia Estética Orofacial",
-    professional: "Dra. Ana Paula Chornobay Pereira",
-    description: "Cirurgias e procedimentos para harmonizar função, proporção e bem-estar com planejamento individualizado.",
-    items: ["Cirurgia estética orofacial", "Cirurgias plásticas otorrinolaringológicas", "Cirurgia facial", "Medicina estética", "Avaliação interdisciplinar"],
+    title: "Estética natural",
+    professional: "Planejamento individualizado",
+    description: "Detalhes que respeitam sua identidade e a harmonia do seu rosto.",
+    items: ["Resinas e lentes de contato", "Clareamento", "Restaurações", "Harmonização orofacial", "Manutenção preventiva"],
     image: dentisticaImage,
   },
   {
-    title: "Próteses Dentárias",
-    professional: "Prof. Dr. Luiz Felipe Pereira",
-    description: "Recupere conforto, segurança e qualidade de vida com reabilitações funcionais e estéticas.",
-    items: ["Coroas unitárias", "Próteses fixas e removíveis", "Próteses sobre implantes", "Reabilitações parciais e totais", "Planejamento funcional e estético"],
+    title: "Reabilitação complexa",
+    professional: "Função, conforto e longevidade",
+    description: "Reconstrução cuidadosa para devolver segurança ao sorrir, falar e mastigar.",
+    items: ["Coroas", "Próteses", "Implantes", "Reabilitações parciais e totais", "Planejamento integrado"],
     image: reabilitacaoImage,
   },
   {
-    title: "Implantes Dentários",
-    professional: "Prof. Dr. Luiz Felipe Pereira",
-    description: "Precisão digital e técnica para devolver estabilidade e naturalidade ao sorriso.",
-    items: ["Implantes dentários", "Cirurgia guiada", "Enxertos ósseos e gengivais", "Reabilitação sobre implantes", "Planejamento digital do caso"],
+    title: "Tecnologia e precisão",
+    professional: "Diagnóstico que orienta escolhas",
+    description: "Recursos digitais para enxergar melhor o caso e conversar com clareza sobre possibilidades.",
+    items: ["Avaliação odontológica", "Implantes", "Endodontia", "Cirurgia oral", "Periodontia"],
     image: implantodontiaImage,
     featured: true,
   },
   {
-    title: "Odontopediatria",
-    professional: "Dra. Giovanna Rodacki",
-    description: "Um cuidado próximo e acolhedor para acompanhar a saúde bucal desde os primeiros anos.",
-    items: ["Atendimento infantil", "Prevenção e acompanhamento", "Educação em saúde bucal", "Adaptação ao consultório", "Cuidado humanizado"],
+    title: "Cuidado em todas as fases",
+    professional: "Uma jornada acompanhada de perto",
+    description: "Da prevenção ao tratamento, um olhar atento para cada momento da vida.",
+    items: ["Ortodontia e alinhadores", "Odontopediatria", "Placas para bruxismo", "Extrações", "Profilaxia"],
     image: ortodontiaImage,
   },
 ];
@@ -93,13 +93,13 @@ export function Treatments() {
   }, [trackDistance]);
 
   return (
-    <section id="treatments" data-nav-theme="light" className="relative z-10 bg-white">
+    <section id="treatments" data-nav-theme="light" className="relative z-10 bg-[#EFEEEB]">
       <div ref={stageRef} style={{ height: `calc(100vh + ${trackDistance}px)` }} className="relative">
-        <div ref={viewportRef} className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden bg-white py-8 md:py-10">
+          <div ref={viewportRef} className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden bg-[#EFEEEB] py-8 md:py-10">
           <div className="mx-auto mb-5 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-6 lg:px-8">
             <FadeIn>
               <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
-              <h2 className="section-title mb-5 text-[#07285A]">Especialidades para uma jornada completa.</h2>
+               <h2 className="section-title mb-5 text-[#3f3730]">Um cuidado inteiro, pensado para você.</h2>
               <p className="font-sans text-base text-[#07285A]/75 md:text-lg">
                 Role a página para conhecer cada especialidade.
               </p>
@@ -119,7 +119,7 @@ export function Treatments() {
             <FadeIn key={t.title} delay={i * 0.08} direction="up" className="shrink-0">
               <article
                 tabIndex={0}
-                    className={`group relative w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] border border-[#07285A]/10 bg-white shadow-[0_8px_30px_rgba(7,40,90,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#F9D27A] hover:z-10 hover:scale-[1.01] hover:shadow-[0_22px_48px_rgba(7,40,90,0.2)] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-2" : ""}`}
+                    className={`group relative w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] border border-[#3f3730]/10 bg-[#EFDCB5] shadow-[0_8px_30px_rgba(63,55,48,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#B8874A] hover:z-10 hover:scale-[1.01] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-2" : ""}`}
               >
                 <div style={{ height: "clamp(180px, 32vh, 260px)" }} className="relative overflow-hidden bg-white">
                   <img
@@ -160,15 +160,15 @@ export function Treatments() {
       </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 pb-28 pt-8 sm:px-6 md:pt-10 lg:px-8">
+       <div className="mx-auto max-w-7xl px-4 pb-28 pt-8 sm:px-6 md:pt-10 lg:px-8">
         <FadeIn direction="up">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#07285A] p-8 md:flex-row md:items-center md:p-10">
+           <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#3f3730] p-8 md:flex-row md:items-center md:p-10">
             <div>
               <h3 className="mb-2 text-2xl font-medium text-white">Não sabe por onde começar?</h3>
               <p className="text-sm text-white/75">Agende uma avaliação e converse com nossa equipe.</p>
             </div>
             <a
-              href="https://wa.me/5541992438487?text=Ol%C3%A1%2C%20vim%20pelo%20o%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+              href="https://wa.me/5585999378716?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Hadiant%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
               target="_blank"
               rel="noopener noreferrer"
               className="shrink-0 rounded-full bg-[#F9D27A] px-7 py-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#07285A] transition-colors hover:bg-white"

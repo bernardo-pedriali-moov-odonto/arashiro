@@ -25,7 +25,7 @@ export function ClinicVideo() {
               <figure className="group relative h-[480px] overflow-hidden bg-white md:h-[680px]">
               <img
                 src={clinicInteriorImage}
-                alt="Consultório do Instituto Blanche"
+                alt="Consultório Hadiant Clinic"
                 className="h-full w-full object-cover object-[center_50%] transition duration-700 ease-out group-hover:scale-[1.03]"
               />
               <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#07285A]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white md:px-8 md:pb-8">
@@ -39,7 +39,7 @@ export function ClinicVideo() {
               <figure className="group relative h-full min-h-0 overflow-hidden bg-white">
                 <img
                   src={clinicFacadeImage}
-                  alt="Fachada do Instituto Blanche"
+                  alt="Fachada da Hadiant Clinic"
                   className="h-full w-full object-cover object-[center_45%] transition duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#07285A]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white">
@@ -51,7 +51,7 @@ export function ClinicVideo() {
               <figure className="group relative h-full min-h-0 overflow-hidden bg-white">
                 <img
                   src={clinicInteriorImage}
-                  alt="Consultório do Instituto Blanche"
+                  alt="Consultório Hadiant Clinic"
                   className="h-full w-full object-cover object-[center_50%] transition duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#07285A]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white">
