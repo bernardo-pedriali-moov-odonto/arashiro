@@ -7,6 +7,7 @@ import { BeforeAfter } from "@/components/sections/BeforeAfter";
 import { Specialist } from "@/components/sections/Specialist";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
+import { Location } from "@/components/sections/Location";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
@@ -25,6 +26,7 @@ export default function Home() {
       <ClinicVideo />
       <Testimonials />
       <FAQ />
+      <Location />
       <Contact />
       <Footer />
       <FloatingWhatsApp />
