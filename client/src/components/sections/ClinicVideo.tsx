@@ -122,7 +122,7 @@ export function ClinicVideo() {
             {[...gallery, ...gallery].map((image, index) => (
               <figure
                 key={`${image.src}-${index}`}
-                className="group relative h-56 w-40 shrink-0 overflow-hidden bg-[#EFEEEB] md:h-72 md:w-52"
+                className="group relative h-64 w-44 shrink-0 overflow-hidden bg-[#EFEEEB] md:h-80 md:w-60"
               >
                 <img
                   src={image.src}
