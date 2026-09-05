@@ -21,11 +21,11 @@ export default function Home() {
         <Specialist />
       </div>
       <BeforeAfter />
+      <ClinicVideo />
       <div className="relative">
         <Experience />
         <Treatments />
       </div>
-      <ClinicVideo />
       <Testimonials />
       <FAQ />
       <Location />
