@@ -1,12 +1,10 @@
 ---
-name: Trilho de tratamentos
-description: Decisão visual confirmada para a apresentação das especialidades.
+name: Apresentação dos tratamentos
+description: Preferência atual para exibir os procedimentos odontológicos.
 ---
 
-O trilho de tratamentos deve ser horizontal e atravessar a largura completa da tela, mas seu movimento é controlado exclusivamente pelo scroll vertical. O card atual sai pela esquerda enquanto o próximo entra pela direita, com uma prévia suavizada por degradê.
+Apresentar os procedimentos em uma grade de cards com ícones, sem imagens. Incluir a lista completa dos procedimentos da clínica, com textos sempre visíveis e responsividade para celular e desktop.
 
-Os textos ficam fora das imagens. Título, descrição e procedimentos devem permanecer visíveis em todos os dispositivos, sem depender de hover.
+**Why:** O usuário pediu que os tratamentos fossem apresentados como cards de procedimentos com ícones, sem imagens, para deixar a oferta da clínica clara.
 
-**Why:** O usuário confirmou que essa combinação de movimento e composição corresponde à experiência desejada; versões com rolagem lateral manual, grid vertical ou cards totalmente isolados não atendem.
-
-**How to apply:** Ao alterar essa seção, preserve o palco fixo durante a sequência, o deslocamento card a card, a prévia do próximo item e a adaptação da altura para não cortar os detalhes.
+**How to apply:** Ao atualizar a seção de tratamentos, preserve a grade de cards iconográficos e mantenha os nomes dos serviços apresentados pela clínica.

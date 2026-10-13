@@ -1,171 +1,152 @@
-import { useEffect, useRef, useState } from "react";
+import {
+  Activity,
+  Baby,
+  CircleDot,
+  ClipboardCheck,
+  HeartPulse,
+  Layers,
+  ScanFace,
+  ShieldCheck,
+  Sparkles,
+  Stethoscope,
+  Sun,
+  WandSparkles,
+  Waves,
+  Smile,
+  Syringe,
+  Scan,
+} from "lucide-react";
 import { FadeIn } from "@/components/FadeIn";
-import dentisticaImage from "@assets/specialties/dentistica-estetica.jpg";
-import reabilitacaoImage from "@assets/specialties/reabilitacao-oral.jpg";
-import implantodontiaImage from "@assets/specialties/implantodontia.jpg";
-import ortodontiaImage from "@assets/specialties/ortodontia.jpg";
 
 const treatments = [
   {
-    title: "Estética natural",
-    professional: "Planejamento individualizado",
-    description: "Detalhes que respeitam sua identidade e a harmonia do seu rosto.",
-    items: ["Resinas e lentes de contato", "Clareamento", "Restaurações", "Harmonização orofacial", "Manutenção preventiva"],
-    image: dentisticaImage,
+    title: "Avaliação odontológica",
+    description: "Diagnóstico cuidadoso e plano de tratamento individualizado.",
+    icon: ClipboardCheck,
   },
   {
-    title: "Reabilitação complexa",
-    professional: "Função, conforto e longevidade",
-    description: "Reconstrução cuidadosa para devolver segurança ao sorrir, falar e mastigar.",
-    items: ["Coroas", "Próteses", "Implantes", "Reabilitações parciais e totais", "Planejamento integrado"],
-    image: reabilitacaoImage,
+    title: "Prevenção e profilaxia",
+    description: "Limpeza profissional e cuidado contínuo com a saúde bucal.",
+    icon: ShieldCheck,
   },
   {
-    title: "Tecnologia e precisão",
-    professional: "Diagnóstico que orienta escolhas",
-    description: "Recursos digitais para enxergar melhor o caso e conversar com clareza sobre possibilidades.",
-    items: ["Avaliação odontológica", "Implantes", "Endodontia", "Cirurgia oral", "Periodontia"],
-    image: implantodontiaImage,
-    featured: true,
+    title: "Clareamento dental",
+    description: "Opções para iluminar o sorriso com segurança e naturalidade.",
+    icon: Sun,
   },
   {
-    title: "Cuidado em todas as fases",
-    professional: "Uma jornada acompanhada de perto",
-    description: "Da prevenção ao tratamento, um olhar atento para cada momento da vida.",
-    items: ["Ortodontia e alinhadores", "Odontopediatria", "Placas para bruxismo", "Extrações", "Profilaxia"],
-    image: ortodontiaImage,
+    title: "Resinas e lentes de contato",
+    description: "Soluções estéticas planejadas para valorizar seu sorriso.",
+    icon: Sparkles,
+  },
+  {
+    title: "Restaurações",
+    description: "Recuperação da forma e da função dos dentes.",
+    icon: CircleDot,
+  },
+  {
+    title: "Harmonização orofacial",
+    description: "Procedimentos personalizados para equilíbrio e harmonia facial.",
+    icon: ScanFace,
+  },
+  {
+    title: "Reabilitação oral",
+    description: "Cuidado integrado para recuperar conforto, função e confiança.",
+    icon: Activity,
+  },
+  {
+    title: "Coroas e próteses",
+    description: "Alternativas planejadas para restaurar dentes e sorrisos.",
+    icon: Layers,
+  },
+  {
+    title: "Implantes dentários",
+    description: "Reposição dentária com planejamento individualizado.",
+    icon: Syringe,
+  },
+  {
+    title: "Endodontia",
+    description: "Tratamento dos canais e cuidado para preservar os dentes.",
+    icon: Stethoscope,
+  },
+  {
+    title: "Periodontia",
+    description: "Prevenção e tratamento dos tecidos de suporte dos dentes.",
+    icon: HeartPulse,
+  },
+  {
+    title: "Ortodontia",
+    description: "Correção do posicionamento dos dentes e da mordida.",
+    icon: Scan,
+  },
+  {
+    title: "Alinhadores transparentes",
+    description: "Alternativa discreta para alinhar o sorriso com planejamento.",
+    icon: Waves,
+  },
+  {
+    title: "Odontopediatria",
+    description: "Atenção odontológica acolhedora para crianças.",
+    icon: Baby,
+  },
+  {
+    title: "Cirurgia oral e extrações",
+    description: "Procedimentos cirúrgicos indicados após avaliação clínica.",
+    icon: Smile,
+  },
+  {
+    title: "Placas para bruxismo",
+    description: "Dispositivos personalizados para proteção dos dentes.",
+    icon: WandSparkles,
   },
 ];
 
 export function Treatments() {
-  const stageRef = useRef<HTMLDivElement>(null);
-  const viewportRef = useRef<HTMLDivElement>(null);
-  const railViewportRef = useRef<HTMLDivElement>(null);
-  const trackRef = useRef<HTMLDivElement>(null);
-  const [trackDistance, setTrackDistance] = useState(0);
-  const [trackOffset, setTrackOffset] = useState(0);
-  const [trailingSpace, setTrailingSpace] = useState(0);
-
-  useEffect(() => {
-    const measureTrack = () => {
-      if (!railViewportRef.current || !trackRef.current) return;
-      const firstCard = trackRef.current.firstElementChild as HTMLElement | null;
-      if (!firstCard) return;
-
-      const trackStyles = window.getComputedStyle(trackRef.current);
-      const gap = parseFloat(trackStyles.columnGap || trackStyles.gap) || 0;
-      const leftPadding = parseFloat(trackStyles.paddingLeft) || 0;
-      const cardWidth = firstCard.getBoundingClientRect().width;
-      const viewportWidth = railViewportRef.current.clientWidth;
-
-      setTrailingSpace(Math.max(0, viewportWidth - leftPadding - cardWidth));
-      setTrackDistance(Math.max(0, (treatments.length - 1) * (cardWidth + gap)));
-    };
-
-    measureTrack();
-    window.addEventListener("resize", measureTrack);
-    return () => window.removeEventListener("resize", measureTrack);
-  }, []);
-
-  useEffect(() => {
-    let frame = 0;
-
-    const updateTrack = () => {
-      if (!stageRef.current) return;
-      const scrollRange = Math.max(stageRef.current.offsetHeight - window.innerHeight, 1);
-      const progress = Math.min(Math.max(-stageRef.current.getBoundingClientRect().top / scrollRange, 0), 1);
-      setTrackOffset(-trackDistance * progress);
-    };
-
-    const handleScroll = () => {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(updateTrack);
-    };
-
-    updateTrack();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    window.addEventListener("resize", handleScroll);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", handleScroll);
-    };
-  }, [trackDistance]);
-
   return (
-    <section id="treatments" data-nav-theme="light" className="relative z-10 bg-[#EFEEEB]">
-      <div ref={stageRef} style={{ height: `calc(100vh + ${trackDistance}px)` }} className="relative">
-          <div ref={viewportRef} className="sticky top-0 flex h-[100svh] flex-col justify-center overflow-hidden bg-[#EFEEEB] py-8 md:py-10">
-          <div className="mx-auto mb-5 w-full max-w-3xl px-4 text-center sm:px-6 md:mb-6 lg:px-8">
-            <FadeIn>
-              <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
-               <h2 className="section-title mb-5 text-[#3f3730]">Um cuidado inteiro, pensado para você.</h2>
-              <p className="font-sans text-base text-[#3f3730]/75 md:text-lg">
-                Role a página para conhecer cada especialidade.
-              </p>
-            </FadeIn>
-          </div>
+    <section
+      id="treatments"
+      data-nav-theme="light"
+      className="relative z-10 bg-[#EFEEEB] py-24 md:py-32"
+    >
+      <div className="mx-auto max-w-7xl px-5 md:px-10">
+        <FadeIn className="mx-auto mb-12 max-w-3xl text-center md:mb-16">
+          <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
+          <h2 className="section-title mb-5 text-[#3f3730]">
+            Um cuidado inteiro, pensado para você.
+          </h2>
+          <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#3f3730]/75 md:text-lg">
+            Diferentes procedimentos e especialidades trabalhando juntos para
+            acompanhar seu tratamento em um só lugar.
+          </p>
+        </FadeIn>
 
-          <div ref={railViewportRef} className="relative left-1/2 w-screen -translate-x-1/2 overflow-hidden" aria-label="Galeria de especialidades">
-            <div
-              ref={trackRef}
-              style={{
-                transform: `translate3d(${trackOffset}px, 0, 0)`,
-                paddingLeft: "max(1rem, calc((100vw - 1180px) / 2 + 1rem))",
-              }}
-              className="flex w-max gap-5 will-change-transform sm:gap-6"
-            >
-          {treatments.map((t, i) => (
-            <FadeIn key={t.title} delay={i * 0.08} direction="up" className="shrink-0">
-              <article
-                tabIndex={0}
-                    className={`group relative w-[84vw] max-w-none shrink-0 overflow-hidden rounded-[24px] border border-[#3f3730]/10 bg-[#EFDCB5] shadow-[0_8px_30px_rgba(63,55,48,0.12)] outline-none transition duration-500 focus-visible:ring-2 focus-visible:ring-[#B8874A] hover:z-10 hover:scale-[1.01] sm:w-[68vw] lg:w-[760px] ${t.featured ? "lg:-translate-y-2" : ""}`}
-              >
-                <div style={{ height: "clamp(180px, 32vh, 260px)" }} className="relative overflow-hidden bg-white">
-                  <img
-                    src={t.image}
-                    alt={`Imagem representando ${t.title}`}
-                    loading={i === 0 ? "eager" : "lazy"}
-                    className="h-full w-full object-cover transition duration-700 ease-out md:group-hover:scale-110"
-                  />
-                  <div className="absolute left-6 right-6 top-6 flex items-center justify-between text-[9px] uppercase tracking-[0.22em] text-white drop-shadow-[0_1px_2px_rgba(63,55,48,0.5)]">
-                    <span>0{i + 1}</span>
-                    <span>Especialidade</span>
-                  </div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {treatments.map(({ title, description, icon: Icon }, index) => (
+            <FadeIn key={title} delay={(index % 4) * 0.06} direction="up">
+              <article className="group h-full min-h-[190px] border border-[#3f3730]/10 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#B8874A]/50 hover:shadow-[0_16px_36px_rgba(63,55,48,0.08)] md:p-7">
+                <div className="mb-6 flex h-11 w-11 items-center justify-center border border-[#B8874A]/30 bg-[#EFDCB5]/35 text-[#9a6e3e] transition-colors group-hover:bg-[#EFDCB5]">
+                  <Icon size={20} strokeWidth={1.5} aria-hidden="true" />
                 </div>
-                <div className="grid gap-4 p-5 md:min-h-[178px] md:grid-cols-[0.9fr_1.1fr] md:gap-6 md:p-6">
-                  <div>
-                     <h3 className="mb-2 text-xl font-medium tracking-[-0.04em] text-[#3f3730] md:text-2xl">{t.title}</h3>
-                     <span className="mb-3 block text-[9px] font-semibold uppercase tracking-[0.13em] text-[#3f3730]/55">{t.professional}</span>
-                     <p className="max-w-sm text-xs leading-relaxed text-[#3f3730]/75 md:text-sm">{t.description}</p>
-                  </div>
-                  <div className="border-t border-[#3f3730]/10 pt-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-                    <ul className="space-y-1 text-[11px] leading-relaxed text-[#3f3730]/75 md:text-xs">
-                      {t.items.map((item) => (
-                        <li key={item} className="flex gap-2">
-                          <span className="text-[#EFDCB5]">+</span>
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
+                <h3 className="mb-2 text-base font-medium text-[#3f3730]">
+                  {title}
+                </h3>
+                <p className="text-xs leading-relaxed text-[#3f3730]/70 md:text-sm">
+                  {description}
+                </p>
               </article>
             </FadeIn>
           ))}
-              <div aria-hidden="true" style={{ width: trailingSpace }} className="shrink-0" />
-          </div>
-            <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-24 bg-gradient-to-l from-white via-white/80 to-transparent md:w-40" />
         </div>
-      </div>
-      </div>
 
-       <div className="mx-auto max-w-7xl px-4 pb-28 pt-8 sm:px-6 md:pt-10 lg:px-8">
-        <FadeIn direction="up">
-           <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#3f3730] p-8 md:flex-row md:items-center md:p-10">
+        <FadeIn direction="up" className="mt-12">
+          <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#3f3730] p-8 md:flex-row md:items-center md:p-10">
             <div>
-              <h3 className="mb-2 text-2xl font-medium text-white">Não sabe por onde começar?</h3>
-              <p className="text-sm text-white/75">Agende uma avaliação e converse com nossa equipe.</p>
+              <h3 className="mb-2 text-2xl font-medium text-white">
+                Não sabe por onde começar?
+              </h3>
+              <p className="text-sm text-white/75">
+                Agende uma avaliação e converse com nossa equipe.
+              </p>
             </div>
             <a
               href="https://wa.me/5585999378716?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Hadiant%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
