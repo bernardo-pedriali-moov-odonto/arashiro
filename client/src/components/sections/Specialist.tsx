@@ -9,7 +9,7 @@ export function Specialist() {
       credential: "Cirurgião-dentista · CRO 4735",
       photo: helanoPhoto,
       position: "object-center",
-      description: "Especialista em lentes de contato dental e Invisalign Doctor, une planejamento estético e tecnologia para criar sorrisos naturais e personalizados.",
+      description: "Com 20 anos de profissão, é especialista em Ortodontia e Estética Avançada e possui pós-graduação em Harvard. Como Invisalign Doctor, combina lentes de contato dental, tecnologia e planejamento cuidadoso para criar sorrisos naturais e personalizados.",
     },
     {
       name: "Dra. Helloyse Lira",
