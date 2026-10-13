@@ -1,7 +1,7 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 const faqs = [
-  ["Como funciona a avaliação?", "Começamos por uma conversa sobre você, suas expectativas e sua saúde bucal. A partir daí, avaliamos possibilidades e construímos um plano claro, no seu tempo."],
+  ["Como funciona a avaliação?", "Desde a sua chegada, pensamos na experiência: você pode aproveitar um café ou cappuccino e escolher sua música preferida. Durante a avaliação, usamos uma câmera intraoral para que você acompanhe as imagens e veja de perto o que estamos avaliando. Também utilizamos um programa de simulação para visualizar como seu sorriso poderá ficar ao final do tratamento. Essa simulação é uma referência para o planejamento; as possibilidades são conversadas com você e dependem das características de cada caso."],
   ["A Hadiant atende quais tratamentos?", "Oferecemos avaliação, prevenção, estética, reabilitação, implantes, próteses, endodontia, periodontia, ortodontia, alinhadores transparentes, odontopediatria, cirurgia oral, placas para bruxismo e harmonização orofacial."],
   ["Como vocês trabalham com naturalidade?", "Naturalidade é um critério desde o planejamento: respeitamos proporções, função, individualidade e o que faz sentido para o seu sorriso — sem promessas prontas."],
   ["Como funciona o investimento e o pagamento?", "Depois da avaliação, apresentamos as possibilidades com transparência. As condições de pagamento são conversadas individualmente com a equipe, sem publicar valores que não considerem a complexidade de cada caso."],
