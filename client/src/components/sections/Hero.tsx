@@ -7,7 +7,7 @@ export function Hero() {
     <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-10">
       <FadeIn><p className="mb-5 text-[10px] uppercase tracking-[0.3em] text-[#EFDCB5]">Odontologia de precisão · Eusébio, Ceará</p></FadeIn>
       <FadeIn delay={.1}><h1 className="max-w-4xl text-[clamp(3.2rem,8vw,7.6rem)] font-light leading-[.88] tracking-[-.07em] text-[#EFEEEB]">Seu sorriso,<br /><span className="display-serif italic text-[#EFDCB5]">com verdade.</span></h1></FadeIn>
-      <FadeIn delay={.2} className="mt-8 flex flex-col items-start gap-6 sm:flex-row sm:items-center"><p className="max-w-sm text-sm leading-relaxed text-[#EFEEEB]/75">Uma clínica contemporânea para quem busca estética natural, planejamento integrado e cuidado genuíno em cada etapa.</p><a href={whatsapp} target="_blank" rel="noreferrer" className="rounded-full bg-[#EFDCB5] px-7 py-4 text-[10px] font-semibold uppercase tracking-[.16em] text-[#3f3730] transition hover:bg-[#EFEEEB]">Conversar com a Hadiant</a></FadeIn>
+      <FadeIn delay={.2} className="mt-8 flex flex-col items-start gap-6 sm:flex-row sm:items-center"><p className="max-w-sm text-sm leading-relaxed text-[#EFEEEB]/75">Uma ampla variedade de procedimentos odontológicos, com uma equipe integrada para acompanhar todas as etapas do seu tratamento na Hadiant — sem precisar procurar outras clínicas.</p><a href={whatsapp} target="_blank" rel="noreferrer" className="rounded-full bg-[#EFDCB5] px-7 py-4 text-[10px] font-semibold uppercase tracking-[.16em] text-[#3f3730] transition hover:bg-[#EFEEEB]">Conversar com a Hadiant</a></FadeIn>
     </div>
   </section>;
 }
