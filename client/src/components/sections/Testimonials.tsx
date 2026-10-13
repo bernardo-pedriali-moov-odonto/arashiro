@@ -1,10 +1,15 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Star } from "lucide-react";
+import jessicaPhoto from "@assets/unnamed_(3)_1791896185535.png";
+import emillyPhoto from "@assets/unnamed_(2)_1791896185534.png";
+import ednaraPhoto from "@assets/unnamed_(1)_1791896185532.png";
+import cristianePhoto from "@assets/unnamed_(4)_1791896185535.png";
 
 const testimonials = [
   {
     name: "Jéssica Talita Monteiro",
     text: "Ótimo atendimento pelos profissionais desde a recepção a sala do consultório, um serviço oferecido de qualidade e um ambiente acolhedor.",
+    photo: jessicaPhoto,
   },
   {
     name: "Ivonne Vergara",
@@ -13,10 +18,12 @@ const testimonials = [
   {
     name: "Emilly Cindy",
     text: "Ótimo atendimento, a clínica é linda, com excelentes profissionais que mudaram meu sorriso, estou muito satisfeita ❤️",
+    photo: emillyPhoto,
   },
   {
     name: "Ednara Moura Moura",
     text: "Ambiente aconchegante, atendimento maravilhoso da recepcionista aos Dr. Super indico e não abro mais mãos. Amo ❤️😍 Muito satisfeita com o resultado de todo o meu tratamento!",
+    photo: ednaraPhoto,
   },
   {
     name: "Julia Gomes",
@@ -25,6 +32,7 @@ const testimonials = [
   {
     name: "Cristiane Mamede",
     text: "Clínica maravilhosa, ambiente agradável e a recepcionista Wanessa super atenciosa. Eu e meu filho fomos atendidos pela Dra. Larissa que além de ser uma profissional incrível, é super delicada, paciente e possui um trabalho impecável.",
+    photo: cristianePhoto,
   },
 ];
 
@@ -64,9 +72,22 @@ export function Testimonials() {
                   "{item.text}"
                 </p>
                 <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 rounded-full bg-[#EFDCB5] flex items-center justify-center font-medium text-[#3f3730]">
-                    {item.name[0]}
-                  </div>
+                    {item.photo ? (
+                      <img
+                        src={item.photo}
+                        alt=""
+                        aria-hidden="true"
+                        loading="lazy"
+                        className="h-12 w-12 shrink-0 rounded-full object-cover"
+                      />
+                    ) : (
+                      <div
+                        aria-hidden="true"
+                        className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#EFDCB5] font-medium text-[#3f3730]"
+                      >
+                        {item.name[0]}
+                      </div>
+                    )}
                   <div>
                      <h4 className="font-medium text-lg text-white">{item.name}</h4>
                        <p className="text-[11px] text-white/75 uppercase tracking-[0.14em]">Paciente Hadiant</p>
