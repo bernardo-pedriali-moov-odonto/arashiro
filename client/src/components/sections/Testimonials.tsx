@@ -3,22 +3,28 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Amanda Silveira",
-    role: "Paciente de Lentes de Contato",
-    text: "Desde a primeira conversa, me senti acolhida. Tudo foi explicado com calma e o resultado ficou natural, exatamente como eu imaginava.",
-    tag: "Uma experiência leve"
+    name: "Jéssica Talita Monteiro",
+    text: "Ótimo atendimento pelos profissionais desde a recepção a sala do consultório, um serviço oferecido de qualidade e um ambiente acolhedor.",
   },
   {
-    name: "Roberto Campos",
-    role: "Paciente de Implantes",
-    text: "A tecnologia fez toda a diferença no meu planejamento. Tive segurança para decidir e acompanhamento próximo em cada etapa.",
-    tag: "Precisão e confiança"
+    name: "Ivonne Vergara",
+    text: "Atendimento impecável, de cara a recepcionista Wanessa é extremamente atenciosa, logo em seguida o atendimento do Dr. Helano e Dra. Helloyse são incríveis, são de uma delicadeza com o paciente, uma preocupação que haja conforto...",
   },
   {
-    name: "Carolina Mendes",
-    role: "Paciente de Harmonização",
-    text: "A Hadiant entende que o tratamento é também uma experiência. O cuidado e a atenção aos detalhes aparecem em tudo.",
-    tag: "Cuidado genuíno"
+    name: "Emilly Cindy",
+    text: "Ótimo atendimento, a clínica é linda, com excelentes profissionais que mudaram meu sorriso, estou muito satisfeita ❤️",
+  },
+  {
+    name: "Ednara Moura Moura",
+    text: "Ambiente aconchegante, atendimento maravilhoso da recepcionista aos Dr. Super indico e não abro mais mãos. Amo ❤️😍 Muito satisfeita com o resultado de todo o meu tratamento!",
+  },
+  {
+    name: "Julia Gomes",
+    text: "Umas das melhores clínicas odontológicas que eu ja conheci, fácil de encontrar, profissionais muito bons, ambiente maravilhoso e preço acessível!",
+  },
+  {
+    name: "Cristiane Mamede",
+    text: "Clínica maravilhosa, ambiente agradável e a recepcionista Wanessa super atenciosa. Eu e meu filho fomos atendidos pela Dra. Larissa que além de ser uma profissional incrível, é super delicada, paciente e possui um trabalho impecável.",
   },
 ];
 
@@ -34,24 +40,26 @@ export function Testimonials() {
              <h2 className="section-title text-white mb-6">
               O Que Nossos Pacientes Dizem
             </h2>
-              <p className="text-white/85 text-lg">
-               O cuidado aparece nos detalhes.
+             <p className="text-white/85 text-lg">
+                Avaliações reais compartilhadas por nossos pacientes no Google.
             </p>
           </FadeIn>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
           {testimonials.map((item, index) => (
             <FadeIn key={item.name} delay={index * 0.2} direction="up">
                <div className="bg-white/[0.12] border border-white/25 p-8 md:p-10 h-full flex flex-col rounded-[22px] hover:bg-white/[0.18] hover:border-white/45 transition-all duration-300">
-                 <div className="flex gap-1 mb-6 text-[#EFDCB5]">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={14} className="fill-current" />
-                  ))}
+                 <div className="mb-6 flex items-center justify-between">
+                   <div className="flex gap-1 text-[#EFDCB5]" aria-label="5 de 5 estrelas">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} size={14} className="fill-current" />
+                    ))}
+                   </div>
+                   <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-white/70">
+                     Google
+                   </span>
                 </div>
-                  <span className="text-[#EFDCB5] text-[10px] uppercase tracking-[0.18em] mb-4 block">
-                  {item.tag}
-                </span>
                   <p className="text-white/95 display-serif italic text-xl leading-relaxed mb-8 flex-grow">
                   "{item.text}"
                 </p>
@@ -61,7 +69,7 @@ export function Testimonials() {
                   </div>
                   <div>
                      <h4 className="font-medium text-lg text-white">{item.name}</h4>
-                      <p className="text-[11px] text-white/75 uppercase tracking-[0.14em]">{item.role}</p>
+                       <p className="text-[11px] text-white/75 uppercase tracking-[0.14em]">Paciente Hadiant</p>
                   </div>
                 </div>
               </div>
