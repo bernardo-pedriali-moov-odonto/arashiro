@@ -10,9 +10,9 @@ import beforeThree from "@assets/Captura_de_Tela_2026-09-05_às_10.21.45_178861
 import afterThree from "@assets/Captura_de_Tela_2026-09-05_às_10.29.59_1788615004152.png";
 
 const cases = [
-  { before: beforeOne, after: afterOne, label: "Transformação 01" },
-  { before: beforeTwo, after: afterTwo, label: "Transformação 02" },
-  { before: beforeThree, after: afterThree, label: "Transformação 03" },
+  { before: beforeOne, after: afterOne, label: "Clareamento" },
+  { before: beforeTwo, after: afterTwo, label: "Lentes em resina" },
+  { before: beforeThree, after: afterThree, label: "Protocolo" },
 ];
 
 interface ComparisonProps {
@@ -118,6 +118,9 @@ function VerticalComparison({ before, after, label }: ComparisonProps) {
 
         <span className="absolute left-4 top-4 rounded-full bg-[#211d19]/75 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#EFEEEB] backdrop-blur-sm">
           Antes
+        </span>
+        <span className="absolute right-4 top-4 rounded-full border border-[#EFDCB5]/70 bg-[#211d19]/80 px-3 py-1.5 text-[8px] font-semibold uppercase tracking-[0.16em] text-[#EFDCB5] backdrop-blur-sm">
+          {label}
         </span>
         <span className="absolute bottom-4 right-4 rounded-full bg-[#EFDCB5] px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#3f3730]">
           Depois
