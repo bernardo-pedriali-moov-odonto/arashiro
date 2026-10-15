@@ -6,8 +6,8 @@ import beforeOne from "@assets/Captura_de_Tela_2026-09-05_às_10.26.20_17886147
 import afterOne from "@assets/Captura_de_Tela_2026-09-05_às_10.29.23_1788614976380.png";
 import beforeTwo from "@assets/Captura_de_Tela_2026-09-05_às_10.27.24_1788614868555.png";
 import afterTwo from "@assets/Captura_de_Tela_2026-09-05_às_10.27.25_1788614983019.png";
-import beforeThree from "@assets/Captura_de_Tela_2026-09-05_às_10.21.45_1788614896893.png";
-import afterThree from "@assets/Captura_de_Tela_2026-09-05_às_10.29.59_1788615004152.png";
+import beforeThree from "@assets/Design_sem_nome_(7)_1792069313137.jpg";
+import afterThree from "@assets/Design_sem_nome_(8)_1792069365334.jpg";
 
 const cases = [
   { before: beforeOne, after: afterOne, label: "Clareamento" },
