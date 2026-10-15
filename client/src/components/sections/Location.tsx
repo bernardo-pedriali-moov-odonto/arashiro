@@ -27,9 +27,9 @@ const details = [
     title: "Horário",
     content: (
       <>
-        Seg–Sex: 08h às 19h
+        Seg–Sex: 08h às 18h
         <br />
-        Sábado: 08h às 13h
+        Sábado: 08h às 12h
       </>
     ),
   },
