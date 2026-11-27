@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Eye } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { FadeIn } from "@/components/FadeIn";
 import { whatsappUrl } from "@/config/siteConfig";
 
@@ -19,13 +19,8 @@ export function Hero() {
       </div>
       <FadeIn delay={.13} direction="left">
         <div className="relative mx-auto w-full max-w-[660px] lg:ml-auto">
-          <div className="relative aspect-[.93] overflow-hidden rounded-t-[48%] rounded-b-[4px] bg-[#E6DED2] md:aspect-[.97]">
-            <img src="/images/consultorio-monitor.jpg" alt="Consultório da Arashiro com monitor para acompanhar a avaliação" loading="eager" className="h-full w-full object-cover object-[50%_28%]" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#142738]/35 via-transparent to-transparent" />
-          </div>
-          <div className="absolute -bottom-5 left-3 flex max-w-[330px] gap-4 border-t-2 border-[#BFA06A] bg-[#FAF8F5]/95 p-5 shadow-[0_18px_45px_rgba(20,39,56,.13)] backdrop-blur md:-left-10 md:bottom-10 md:p-6">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F1ECE4] text-[#1F3A52]"><Eye size={19} strokeWidth={1.4} /></span>
-            <div><p className="font-display text-xl font-semibold text-[#142738]">Avaliação Transparente</p><p className="mt-1 text-xs leading-relaxed text-[#6B655E]">Você acompanha as imagens ampliadas na tela junto com o dentista.</p></div>
+          <div className="bg-[#E6DED2]">
+            <img src="/images/consultorio-monitor.jpg" alt="Consultório da Arashiro com monitor para acompanhar a avaliação" loading="eager" width={768} height={1024} className="block h-auto w-full object-contain" />
           </div>
           <div className="absolute right-0 top-8 hidden -rotate-3 border border-white/50 bg-[#1F3A52] px-4 py-3 text-[9px] uppercase tracking-[.18em] text-[#FAF8F5] shadow-lg sm:block">Olhar de perto. Decidir com clareza.</div>
         </div>
