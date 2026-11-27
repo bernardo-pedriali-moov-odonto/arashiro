@@ -6,7 +6,7 @@ Public Brazilian Portuguese dental-clinic landing page. Preserve the existing se
 ## Frontend
 React + TypeScript, Vite, Tailwind, Framer Motion, Lucide, Wouter. Main page: `client/src/pages/Home.tsx`. Theme: `client/src/index.css`. Clinic contacts, hours, gallery captions, and WhatsApp messages: `client/src/config/siteConfig.ts`.
 
-The page includes camera steps (desktop tabs/mobile accordion), category-filtered icon treatment cards, gallery with keyboard-navigable lightbox, and a lead form. Full street/neighborhood and technical director/CRO still need clinic confirmation; do not invent them. Supplied contact hours are initial briefing values.
+The page includes camera steps (desktop tabs/mobile accordion), category-filtered icon treatment cards, gallery with keyboard-navigable lightbox, and direct WhatsApp scheduling. The user requested replacing the registration form with WhatsApp-only contact; do not restore the form without a new request. Preserve the floating button's navy/champagne colors and use the WhatsApp brand icon. Full street/neighborhood and technical director/CRO still need clinic confirmation; do not invent them. Supplied contact hours are initial briefing values.
 
 ## Server and persistence
 Express + PostgreSQL with Drizzle. Preserve the existing database and inquiry records.
