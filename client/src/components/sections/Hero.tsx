@@ -4,7 +4,7 @@ import { whatsappUrl } from "@/config/siteConfig";
 
 export function Hero() {
   return (
-    <section id="hero" className="relative isolate flex min-h-[calc(100svh-94px)] items-center overflow-hidden bg-[#142738] py-16 md:py-20">
+    <section id="hero" className="relative isolate flex min-h-svh items-center overflow-hidden bg-[#142738] pb-16 pt-36 md:pb-20 md:pt-40">
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <img
           src="/images/consultorio-monitor.jpg"
