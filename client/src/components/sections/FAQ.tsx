@@ -1,10 +1,14 @@
 import { FadeIn } from "@/components/FadeIn";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+
 const faqs = [
-  ["Como funciona a avaliação?", "Desde a sua chegada, pensamos na experiência: você pode aproveitar um café ou cappuccino e escolher sua música preferida. Durante a avaliação, usamos uma câmera intraoral para que você acompanhe as imagens e veja de perto o que estamos avaliando. Também utilizamos um programa de simulação para visualizar como seu sorriso poderá ficar ao final do tratamento. Essa simulação é uma referência para o planejamento; as possibilidades são conversadas com você e dependem das características de cada caso."],
-  ["A Hadiant atende quais tratamentos?", "Oferecemos avaliação, prevenção, estética, reabilitação, implantes, próteses, endodontia, periodontia, ortodontia, alinhadores transparentes, odontopediatria, cirurgia oral, placas para bruxismo e harmonização orofacial."],
-  ["Como vocês trabalham com naturalidade?", "Naturalidade é um critério desde o planejamento: respeitamos proporções, função, individualidade e o que faz sentido para o seu sorriso — sem promessas prontas."],
-  ["Como funciona o investimento e o pagamento?", "Depois da avaliação, apresentamos as possibilidades com transparência. As condições de pagamento são conversadas individualmente com a equipe, sem publicar valores que não considerem a complexidade de cada caso."],
-  ["A tecnologia substitui o cuidado humano?", "Não. Ela ajuda a visualizar, planejar e comunicar melhor. As decisões continuam sendo construídas com escuta, responsabilidade e acompanhamento próximo."],
+  ["Como funciona a avaliação com câmera?", "A câmera intra-oral captura imagens ampliadas dos dentes e da gengiva e as projeta no monitor. O dentista explica o que está observando, conversa sobre prioridades e responde às suas dúvidas."],
+  ["Preciso decidir o tratamento na primeira consulta?", "Não. A avaliação serve para entender sua saúde bucal e apresentar possibilidades. Você conversa com a equipe e decide no seu tempo."],
+  ["Como são apresentados os custos?", "Após a avaliação, apresentamos um orçamento organizado por etapas, com transparência sobre o planejamento financeiro."],
+  ["Quais tratamentos posso encontrar na Arashiro?", "A clínica reúne avaliação com câmera intra-oral, prevenção e limpeza, restaurações, implantes, próteses, ortodontia, tratamento de canal e cirurgias simples e de siso."],
+  ["A clínica tem estacionamento?", "Sim. Há estacionamento próprio frontal para pacientes."],
 ];
-export function FAQ() { return <section id="faq" className="bg-[#EFEEEB] py-24 md:py-32"><div className="mx-auto max-w-4xl px-5 md:px-10"><FadeIn><span className="editorial-label">PARA COMEÇAR COM CLAREZA</span><h2 className="section-title mt-5 mb-12">Perguntas honestas, respostas cuidadosas.</h2><Accordion type="single" collapsible>{faqs.map(([q, a], i) => <AccordionItem key={q} value={`faq-${i}`} className="border-[#3f3730]/15"><AccordionTrigger className="text-left text-lg text-[#3f3730] hover:text-[#9a6e3e]">{q}</AccordionTrigger><AccordionContent className="max-w-2xl text-base leading-relaxed text-[#3f3730]/70">{a}</AccordionContent></AccordionItem>)}</Accordion></FadeIn></div></section>; }
+
+export function FAQ() {
+  return <section id="faq" className="bg-[#F1ECE4] py-24 md:py-32"><div className="mx-auto max-w-4xl px-5 md:px-10"><FadeIn><span className="editorial-label">PERGUNTAS FREQUENTES</span><h2 className="section-title mt-5 mb-10 text-[#142738]">Comece com <span className="display-serif italic text-[#A68650]">todas as respostas.</span></h2><Accordion type="single" collapsible>{faqs.map(([q,a],i)=><AccordionItem key={q} value={`faq-${i}`} className="border-[#1F3A52]/15"><AccordionTrigger className="text-left text-base text-[#1F3A52] hover:text-[#A68650] md:text-lg">{q}</AccordionTrigger><AccordionContent className="max-w-2xl text-sm leading-7 text-[#6B655E]">{a}</AccordionContent></AccordionItem>)}</Accordion></FadeIn></div></section>;
+}

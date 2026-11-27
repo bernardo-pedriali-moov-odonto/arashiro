@@ -1,144 +1,30 @@
-import { useEffect, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { useState } from "react";
+import { ArrowUpRight, Camera, ListChecks } from "lucide-react";
 import { FadeIn } from "@/components/FadeIn";
+import { whatsappUrl } from "@/config/siteConfig";
 
-import facadeOne from "@assets/unnamed_(1)_1788615525263.webp";
-import receptionWide from "@assets/unnamed_(2)_1788615525269.webp";
-import operatoryMirror from "@assets/unnamed_(3)_1788615525269.webp";
-import operatory from "@assets/unnamed_(4)_1788615525269.webp";
-import consultationRoom from "@assets/unnamed_(5)_1788615525270.webp";
-import lounge from "@assets/unnamed_(6)_1788615525270.webp";
-import reception from "@assets/unnamed_(7)_1788615525270.webp";
-import receptionDetail from "@assets/unnamed_(8)_1788615525270.webp";
-import facadeTwo from "@assets/unnamed_1788615525270.webp";
-
-const gallery = [
-  { src: receptionWide, alt: "Recepção da Hadiant Clinic", label: "Recepção" },
-  { src: operatoryMirror, alt: "Consultório odontológico da Hadiant Clinic", label: "Consultório" },
-  { src: facadeOne, alt: "Fachada da Hadiant Clinic", label: "Fachada" },
-  { src: consultationRoom, alt: "Sala de atendimento da Hadiant Clinic", label: "Atendimento" },
-  { src: lounge, alt: "Espaço de espera da Hadiant Clinic", label: "Acolhimento" },
-  { src: operatory, alt: "Estrutura do consultório da Hadiant Clinic", label: "Tecnologia" },
-  { src: reception, alt: "Balcão de recepção da Hadiant Clinic", label: "Recepção" },
-  { src: receptionDetail, alt: "Detalhes do ambiente da Hadiant Clinic", label: "Conforto" },
-  { src: facadeTwo, alt: "Entrada da Hadiant Clinic", label: "Hadiant Clinic" },
-];
-
-function RotatingImage({
-  index,
-  priority = false,
-  className = "",
-}: {
-  index: number;
-  priority?: boolean;
-  className?: string;
-}) {
-  const image = gallery[index];
-
-  return (
-    <AnimatePresence mode="sync">
-      <motion.img
-        key={image.src}
-        src={image.src}
-        alt={image.alt}
-        loading={priority ? "eager" : "lazy"}
-        initial={{ opacity: 0, scale: 1.025 }}
-        animate={{ opacity: 1, scale: 1 }}
-        exit={{ opacity: 0 }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
-        className={`absolute inset-0 h-full w-full object-cover ${className}`}
-      />
-    </AnimatePresence>
-  );
-}
+const steps = [
+  ["01", "Visão Ampliada em Tempo Real", "A câmera intra-oral captura imagens nítidas de cada dente e gengiva e projeta direto no monitor à sua frente, revelando detalhes invisíveis a olho nu."],
+  ["02", "Explicação Clara, Sem Pressa", "O dentista mostra exatamente o que está acontecendo, explica as prioridades reais e alinha expectativas de forma honesta e compreensível."],
+  ["03", "Decisão Segura no Seu Ritmo", "Com o diagnóstico visual em mãos, montamos um plano personalizado — respeitando seu tempo disponível e o seu orçamento."],
+] as const;
 
 export function ClinicVideo() {
-  const reduceMotion = useReducedMotion();
-  const [cycle, setCycle] = useState(0);
-
-  useEffect(() => {
-    if (reduceMotion) return;
-    const timer = window.setInterval(() => {
-      setCycle((current) => (current + 1) % gallery.length);
-    }, 4500);
-    return () => window.clearInterval(timer);
-  }, [reduceMotion]);
-
-  const featured = [cycle, (cycle + 3) % gallery.length, (cycle + 6) % gallery.length];
-
-  return (
-    <section data-nav-theme="light" className="overflow-hidden bg-white py-28 md:py-36">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-14 grid grid-cols-1 items-end gap-8 lg:mb-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
-          <FadeIn>
-            <span className="editorial-label mb-4 block">ESTRUTURA</span>
-            <h2 className="section-title max-w-2xl text-[#3f3730]">
-              Um ambiente pensado <span className="display-serif font-light italic">para você.</span>
-            </h2>
-          </FadeIn>
-          <FadeIn delay={0.1}>
-            <p className="max-w-sm pb-1 text-base leading-relaxed text-[#3f3730]/75 lg:justify-self-end">
-              Conforto e sofisticação em cada detalhe — da recepção ao consultório.
-            </p>
-          </FadeIn>
-        </div>
-
-        <div className="grid grid-cols-1 gap-2 md:grid-cols-[1.05fr_1fr]">
-          <FadeIn direction="right" className="h-full">
-            <figure className="group relative h-[480px] overflow-hidden bg-[#EFEEEB] md:h-[680px]">
-              <RotatingImage index={featured[0]} priority className="object-center transition-transform duration-700 group-hover:scale-[1.03]" />
-              <figcaption className="absolute bottom-0 left-0 right-0 z-10 bg-gradient-to-t from-[#3f3730]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white md:px-8 md:pb-8">
-                {gallery[featured[0]].label}
-              </figcaption>
-            </figure>
-          </FadeIn>
-
-          <div className="grid h-[560px] grid-rows-2 gap-2 md:h-[680px]">
-            <FadeIn delay={0.12} direction="left">
-              <figure className="group relative h-full min-h-0 overflow-hidden bg-[#EFEEEB]">
-                <RotatingImage index={featured[1]} className="object-center transition-transform duration-700 group-hover:scale-[1.03]" />
-                <figcaption className="absolute bottom-0 left-0 right-0 z-10 bg-gradient-to-t from-[#3f3730]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white">
-                  {gallery[featured[1]].label}
-                </figcaption>
-              </figure>
-            </FadeIn>
-            <FadeIn delay={0.2} direction="left">
-              <figure className="group relative h-full min-h-0 overflow-hidden bg-[#EFEEEB]">
-                <RotatingImage index={featured[2]} className="object-center transition-transform duration-700 group-hover:scale-[1.03]" />
-                <figcaption className="absolute bottom-0 left-0 right-0 z-10 bg-gradient-to-t from-[#3f3730]/75 to-transparent px-6 pb-6 pt-16 text-[9px] font-semibold uppercase tracking-[0.22em] text-white">
-                  {gallery[featured[2]].label}
-                </figcaption>
-              </figure>
-            </FadeIn>
-          </div>
-        </div>
+  const [active, setActive] = useState(0);
+  return <section id="camera" className="relative overflow-hidden bg-[#142738] py-24 text-[#FAF8F5] md:py-32">
+    <div className="absolute -right-32 top-[-16rem] h-[38rem] w-[38rem] rounded-full border border-[#BFA06A]/15" /><div className="absolute -right-20 top-[-13rem] h-[32rem] w-[32rem] rounded-full border border-[#BFA06A]/10" />
+    <div className="relative mx-auto max-w-7xl px-5 md:px-10">
+      <div className="grid items-end gap-12 lg:grid-cols-[.9fr_1.1fr] lg:gap-20">
+        <FadeIn><p className="mb-5 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.24em] text-[#D9C493]"><span className="h-px w-9 bg-[#BFA06A]"/>A DIFERENÇA QUE VOCÊ VÊ</p><h2 className="max-w-xl font-display text-5xl font-medium leading-[.95] tracking-[-.035em] text-[#FAF8F5] md:text-7xl">O fim do “dentista no escuro”.</h2><p className="mt-6 max-w-lg text-sm leading-7 text-white/70 md:text-base">Durante a avaliação, você vê o próprio dente ampliado no monitor. O diagnóstico fica claro, compartilhado — e as decisões são construídas com você.</p>
+          <div className="mt-10 hidden space-y-2 md:block" role="tablist" aria-label="Etapas da avaliação com câmera">{steps.map(([n,title],i)=><button key={n} role="tab" aria-selected={active===i} onClick={()=>setActive(i)} className={`flex w-full items-center gap-5 border-b border-white/15 py-5 text-left transition ${active===i?"text-[#D9C493]":"text-white/55 hover:text-white"}`}><span className="font-display text-2xl italic">{n}</span><span className="flex-1 text-sm font-medium">{title}</span><span className={`h-1.5 w-1.5 rounded-full ${active===i?"bg-[#D9C493]":"bg-transparent"}`}/></button>)}</div>
+        </FadeIn>
+        <FadeIn delay={.1} direction="left"><div className="relative overflow-hidden border border-white/10 bg-white/[.04] p-6 md:p-10">
+          <div className="relative aspect-[1.1] overflow-hidden bg-[#1F3A52] md:aspect-[1.3]"><img src="/images/consultorio-monitor.jpg" alt="Monitor ao lado da cadeira odontológica para mostrar as imagens da câmera" loading="lazy" className="h-full w-full object-cover object-[50%_28%] opacity-80"/><div className="absolute inset-0 bg-gradient-to-t from-[#142738]/80 via-transparent to-transparent"/><div className="absolute left-5 top-5 flex items-center gap-2 bg-[#142738]/80 px-3 py-2 text-[9px] uppercase tracking-[.18em] text-[#D9C493]"><span className="h-1.5 w-1.5 rounded-full bg-[#D9C493]"/>Imagem ampliada</div><div className="absolute bottom-5 left-5 right-5 flex items-end justify-between"><div><p className="text-[9px] uppercase tracking-[.2em] text-white/65">Avaliação visual</p><p className="mt-1 font-display text-2xl italic text-white md:text-3xl">Você acompanha tudo.</p></div><Camera size={24} className="text-[#D9C493]" strokeWidth={1.4}/></div></div>
+          <div className="mt-6 md:hidden">{steps.map(([n,title,text],i)=><div key={n} className="border-b border-white/15 last:border-0"><button onClick={()=>setActive(active===i?-1:i)} aria-expanded={active===i} className="flex w-full items-center gap-4 py-4 text-left"><span className="font-display text-xl italic text-[#D9C493]">{n}</span><span className="flex-1 text-sm font-medium">{title}</span><span>{active===i?"−":"+"}</span></button>{active===i&&<p className="pb-5 pl-10 text-xs leading-6 text-white/65">{text}</p>}</div>)}</div>
+          <div className="mt-7 hidden min-h-[118px] md:block" role="tabpanel" aria-live="polite"><p className="flex items-center gap-2 text-[9px] uppercase tracking-[.22em] text-[#D9C493]"><ListChecks size={15}/>{steps[active]?.[0]} / 03 · ETAPA</p><h3 className="mt-3 font-display text-2xl text-white">{steps[active]?.[1]}</h3><p className="mt-2 max-w-xl text-sm leading-6 text-white/65">{steps[active]?.[2]}</p></div>
+        </div></FadeIn>
       </div>
-
-      <FadeIn className="mt-10 md:mt-14">
-        <div className="relative">
-          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-white to-transparent md:w-28" />
-          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-white to-transparent md:w-28" />
-          <div className="clinic-gallery-marquee flex w-max gap-3 px-3 hover:[animation-play-state:paused] focus-within:[animation-play-state:paused]">
-            {[...gallery, ...gallery].map((image, index) => (
-              <figure
-                key={`${image.src}-${index}`}
-                className="group relative h-64 w-44 shrink-0 overflow-hidden bg-[#EFEEEB] md:h-80 md:w-60"
-              >
-                <img
-                  src={image.src}
-                  alt={index < gallery.length ? image.alt : ""}
-                  aria-hidden={index >= gallery.length}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.04]"
-                />
-                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#3f3730]/70 to-transparent px-4 pb-4 pt-12 text-[8px] font-semibold uppercase tracking-[0.18em] text-white">
-                  {image.label}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </FadeIn>
-    </section>
-  );
+      <FadeIn className="mt-10"><a href={whatsappUrl()} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 border-b border-[#BFA06A] pb-2 text-[10px] font-semibold uppercase tracking-[.16em] text-[#D9C493] hover:text-white">Quero fazer minha avaliação com câmera intra-oral <ArrowUpRight size={15}/></a></FadeIn>
+    </div>
+  </section>;
 }

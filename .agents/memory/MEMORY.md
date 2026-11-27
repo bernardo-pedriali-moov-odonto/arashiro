@@ -1,1 +1,1 @@
-- [Trilho de tratamentos](treatment-scroll-rail.md) — preservar o trilho em tela cheia controlado pelo scroll vertical, com prévia à direita e textos sempre visíveis.
+- [Apresentação dos tratamentos](treatment-scroll-rail.md) — preservar os cards de procedimentos com ícones, sem imagens, e textos sempre visíveis.

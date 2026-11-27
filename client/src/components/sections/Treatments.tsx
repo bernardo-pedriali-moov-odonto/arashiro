@@ -1,164 +1,28 @@
-import {
-  Activity,
-  Baby,
-  CircleDot,
-  ClipboardCheck,
-  HeartPulse,
-  Layers,
-  ScanFace,
-  ShieldCheck,
-  Sparkles,
-  Stethoscope,
-  Sun,
-  WandSparkles,
-  Waves,
-  Smile,
-  Syringe,
-  Scan,
-} from "lucide-react";
+import { useState } from "react";
+import { Activity, ArrowUpRight, Camera, CircleDot, Layers, Scan, ShieldCheck, Stethoscope, Syringe } from "lucide-react";
 import { FadeIn } from "@/components/FadeIn";
+import { whatsappUrl } from "@/config/siteConfig";
 
-const treatments = [
-  {
-    title: "Avaliação odontológica",
-    description: "Diagnóstico cuidadoso e plano de tratamento individualizado.",
-    icon: ClipboardCheck,
-  },
-  {
-    title: "Prevenção e profilaxia",
-    description: "Limpeza profissional e cuidado contínuo com a saúde bucal.",
-    icon: ShieldCheck,
-  },
-  {
-    title: "Clareamento dental",
-    description: "Opções para iluminar o sorriso com segurança e naturalidade.",
-    icon: Sun,
-  },
-  {
-    title: "Resinas e lentes de contato",
-    description: "Soluções estéticas planejadas para valorizar seu sorriso.",
-    icon: Sparkles,
-  },
-  {
-    title: "Restaurações",
-    description: "Recuperação da forma e da função dos dentes.",
-    icon: CircleDot,
-  },
-  {
-    title: "Harmonização orofacial",
-    description: "Procedimentos personalizados para equilíbrio e harmonia facial.",
-    icon: ScanFace,
-  },
-  {
-    title: "Reabilitação oral",
-    description: "Cuidado integrado para recuperar conforto, função e confiança.",
-    icon: Activity,
-  },
-  {
-    title: "Coroas e próteses",
-    description: "Alternativas planejadas para restaurar dentes e sorrisos.",
-    icon: Layers,
-  },
-  {
-    title: "Implantes dentários",
-    description: "Reposição dentária com planejamento individualizado.",
-    icon: Syringe,
-  },
-  {
-    title: "Endodontia",
-    description: "Tratamento dos canais e cuidado para preservar os dentes.",
-    icon: Stethoscope,
-  },
-  {
-    title: "Periodontia",
-    description: "Prevenção e tratamento dos tecidos de suporte dos dentes.",
-    icon: HeartPulse,
-  },
-  {
-    title: "Ortodontia",
-    description: "Correção do posicionamento dos dentes e da mordida.",
-    icon: Scan,
-  },
-  {
-    title: "Alinhadores transparentes",
-    description: "Alternativa discreta para alinhar o sorriso com planejamento.",
-    icon: Waves,
-  },
-  {
-    title: "Odontopediatria",
-    description: "Atenção odontológica acolhedora para crianças.",
-    icon: Baby,
-  },
-  {
-    title: "Cirurgia oral e extrações",
-    description: "Procedimentos cirúrgicos indicados após avaliação clínica.",
-    icon: Smile,
-  },
-  {
-    title: "Placas para bruxismo",
-    description: "Dispositivos personalizados para proteção dos dentes.",
-    icon: WandSparkles,
-  },
+const filters = ["Todos", "Prevenção & Clínica Geral", "Reabilitação & Implantes", "Cirurgia & Canal", "Ortodontia"];
+const services = [
+  { name:"Avaliação com Câmera Intra-oral", desc:"Diagnóstico visual completo e plano integrado", group:1, icon:Camera },
+  { name:"Limpeza e Prevenção", desc:"Profilaxia, remoção de tártaro e manutenção da saúde bucal", group:1, icon:ShieldCheck },
+  { name:"Restaurações em Geral", desc:"Recuperação funcional e estética com naturalidade", group:1, icon:CircleDot },
+  { name:"Implantes Dentários", desc:"Reabilitação fixa segura para voltar a sorrir e mastigar com firmeza", group:2, icon:Syringe },
+  { name:"Próteses em Geral", desc:"Soluções sob medida para conforto, encaixe e estética", group:2, icon:Layers },
+  { name:"Aparelho Ortodôntico", desc:"Alinhamento dentário e correção da mordida com acompanhamento especializado", group:4, icon:Scan },
+  { name:"Tratamento de Canal (Endodontia)", desc:"Tecnologia e precisão para aliviar a dor e preservar o dente natural", group:3, icon:Stethoscope },
+  { name:"Cirurgias Simples e de Siso", desc:"Procedimentos seguros, planejados e com pós-operatório acompanhado de perto", group:3, icon:Activity },
 ];
 
 export function Treatments() {
-  return (
-    <section
-      id="treatments"
-      data-nav-theme="light"
-      className="relative z-10 bg-[#EFEEEB] py-24 md:py-32"
-    >
-      <div className="mx-auto max-w-7xl px-5 md:px-10">
-        <FadeIn className="mx-auto mb-12 max-w-3xl text-center md:mb-16">
-          <span className="editorial-label mb-4 block">NOSSOS TRATAMENTOS</span>
-          <h2 className="section-title mb-5 text-[#3f3730]">
-            Um cuidado inteiro, pensado para você.
-          </h2>
-          <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#3f3730]/75 md:text-lg">
-            Diferentes procedimentos e especialidades trabalhando juntos para
-            acompanhar seu tratamento em um só lugar.
-          </p>
-        </FadeIn>
-
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {treatments.map(({ title, description, icon: Icon }, index) => (
-            <FadeIn key={title} delay={(index % 4) * 0.06} direction="up">
-              <article className="group h-full min-h-[190px] border border-[#3f3730]/10 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#B8874A]/50 hover:shadow-[0_16px_36px_rgba(63,55,48,0.08)] md:p-7">
-                <div className="mb-6 flex h-11 w-11 items-center justify-center border border-[#B8874A]/30 bg-[#EFDCB5]/35 text-[#9a6e3e] transition-colors group-hover:bg-[#EFDCB5]">
-                  <Icon size={20} strokeWidth={1.5} aria-hidden="true" />
-                </div>
-                <h3 className="mb-2 text-base font-medium text-[#3f3730]">
-                  {title}
-                </h3>
-                <p className="text-xs leading-relaxed text-[#3f3730]/70 md:text-sm">
-                  {description}
-                </p>
-              </article>
-            </FadeIn>
-          ))}
-        </div>
-
-        <FadeIn direction="up" className="mt-12">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-[26px] bg-[#3f3730] p-8 md:flex-row md:items-center md:p-10">
-            <div>
-              <h3 className="mb-2 text-2xl font-medium text-white">
-                Não sabe por onde começar?
-              </h3>
-              <p className="text-sm text-white/75">
-                Agende uma avaliação e converse com nossa equipe.
-              </p>
-            </div>
-            <a
-              href="https://wa.me/5585999378716?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Hadiant%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="shrink-0 rounded-full bg-[#EFDCB5] px-7 py-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#3f3730] transition-colors hover:bg-white"
-            >
-              Falar com a equipe →
-            </a>
-          </div>
-        </FadeIn>
-      </div>
-    </section>
-  );
+  const [filter,setFilter]=useState(0);
+  const visible=filter===0?services:services.filter(s=>s.group===filter);
+  return <section id="treatments" className="bg-[#FAF8F5] py-24 md:py-32">
+    <div className="mx-auto max-w-7xl px-5 md:px-10">
+      <FadeIn className="mb-10 max-w-3xl"><span className="editorial-label">ESPECIALIDADES</span><h2 className="section-title mt-5 text-[#142738]">Um lugar só. <span className="display-serif italic text-[#A68650]">Muitas formas de cuidar.</span></h2><p className="mt-5 max-w-2xl text-sm leading-7 text-[#6B655E]">Da prevenção à reabilitação, cada cuidado é conduzido por um especialista dedicado e conectado ao seu plano.</p></FadeIn>
+      <div className="mb-8 flex gap-2 overflow-x-auto pb-3" role="tablist" aria-label="Filtrar especialidades">{filters.map((label,i)=><button key={label} role="tab" aria-selected={filter===i} onClick={()=>setFilter(i)} className={`shrink-0 rounded-full border px-4 py-2.5 text-[9px] font-semibold uppercase tracking-[.1em] transition ${filter===i?"border-[#1F3A52] bg-[#1F3A52] text-white":"border-[#E3DDD3] text-[#6B655E] hover:border-[#BFA06A] hover:text-[#1F3A52]"}`}>{label}</button>)}</div>
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">{visible.map((item,i)=>{const Icon=item.icon;return <FadeIn key={item.name} delay={i*.045}><article className="group relative flex h-full min-h-[255px] flex-col border border-[#E3DDD3] bg-[#FAF8F5] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#BFA06A] hover:bg-white hover:shadow-[0_18px_35px_rgba(20,39,56,.07)] before:absolute before:left-0 before:top-0 before:h-[2px] before:w-0 before:bg-[#BFA06A] before:transition-all hover:before:w-full"><Icon className="text-[#1F3A52]" size={24} strokeWidth={1.35}/><h3 className="mt-7 font-display text-[23px] font-semibold leading-tight text-[#142738]">{item.name}</h3><p className="mt-3 flex-1 text-xs leading-6 text-[#6B655E]">{item.desc}</p><a href={whatsappUrl(`Olá! Vim pelo site da Arashiro Odontologia Integrada e gostaria de saber mais sobre ${item.name} e agendar uma avaliação.`)} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[.12em] text-[#1F3A52]">Tirar dúvidas no WhatsApp <ArrowUpRight size={13} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"/></a></article></FadeIn>})}</div>
+    </div>
+  </section>;
 }

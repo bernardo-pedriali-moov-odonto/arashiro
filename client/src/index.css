@@ -8,53 +8,53 @@
   :root {
     --font-sans: 'DM Sans', sans-serif;
     --font-display: 'Cormorant Garamond', serif;
-    --font-serif: 'Libre Baskerville', serif;
+    --font-serif: 'Cormorant Garamond', serif;
 
-    /* Hadiant palette — shell, sand, champagne */
-    --background: 42 28% 96%; /* #EFEEEB */
-    --foreground: 29 25% 22%;
+    /* Arashiro — linen, architectural taupe, deep petroleum and champagne */
+    --background: 36 33% 97%;
+    --foreground: 210 19% 14%;
     
-    --card: 39 42% 91%;
-    --card-foreground: 29 25% 22%;
+    --card: 36 28% 93%;
+    --card-foreground: 210 19% 14%;
     
-    --primary: 39 65% 82%; /* #EFDCB5 */
-    --primary-foreground: 29 25% 22%;
+    --primary: 207 44% 22%;
+    --primary-foreground: 36 33% 97%;
     
-    --secondary: 34 24% 87%;
-    --secondary-foreground: 29 25% 22%;
+    --secondary: 36 27% 92%;
+    --secondary-foreground: 210 19% 14%;
     
-    --muted: 42 20% 92%;
-    --muted-foreground: 29 12% 43%;
+    --muted: 36 20% 91%;
+    --muted-foreground: 30 7% 40%;
     
-    --accent: 37 53% 58%;
-    --accent-foreground: 29 25% 22%;
+    --accent: 40 39% 59%;
+    --accent-foreground: 210 19% 14%;
     
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 29 25% 22% / 0.15;
-    --input: 29 25% 22% / 0.22;
-    --ring: 37 53% 58%;
+    --border: 35 18% 85%;
+    --input: 35 18% 85%;
+    --ring: 40 39% 59%;
 
     --radius: 0.75rem;
   }
 
   .dark {
-    --background: 29 25% 22%;
-    --foreground: 42 28% 96%;
-    --card: 29 20% 26%;
-    --card-foreground: 42 28% 96%;
-    --primary: 39 65% 82%;
-    --primary-foreground: 29 25% 22%;
-    --secondary: 29 20% 28%;
-    --secondary-foreground: 42 28% 96%;
-    --muted: 29 18% 30%;
-    --muted-foreground: 39 25% 78%;
-    --accent: 37 53% 58%;
-    --accent-foreground: 29 25% 22%;
-    --border: 42 28% 96% / 0.18;
-    --input: 42 28% 96% / 0.24;
-    --ring: 39 65% 82%;
+    --background: 207 33% 14%;
+    --foreground: 36 33% 97%;
+    --card: 207 28% 18%;
+    --card-foreground: 36 33% 97%;
+    --primary: 40 39% 59%;
+    --primary-foreground: 207 33% 14%;
+    --secondary: 207 24% 21%;
+    --secondary-foreground: 36 33% 97%;
+    --muted: 207 20% 24%;
+    --muted-foreground: 36 18% 76%;
+    --accent: 40 39% 59%;
+    --accent-foreground: 207 33% 14%;
+    --border: 36 33% 97% / 0.18;
+    --input: 36 33% 97% / 0.24;
+    --ring: 40 39% 59%;
   }
 }
 
@@ -71,7 +71,7 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-sans);
-    @apply tracking-[-0.04em] text-[#3f3730];
+    @apply tracking-[-0.04em] text-[#1E242B];
   }
 
   ::selection {
@@ -85,16 +85,16 @@
     text-wrap: balance;
   }
   .gold-gradient {
-    background: linear-gradient(135deg, #EFDCB5 0%, #B8874A 100%);
+    background: linear-gradient(135deg, #D9C493 0%, #BFA06A 100%);
   }
   .gold-text-gradient {
-    background: linear-gradient(135deg, #B8874A 0%, #EFDCB5 100%);
+    background: linear-gradient(135deg, #A68650 0%, #D9C493 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
   .editorial-label {
-    @apply text-[10px] font-semibold uppercase tracking-[0.24em] text-[#9a6e3e];
+    @apply text-[10px] font-semibold uppercase tracking-[0.24em] text-[#8A7046];
   }
 
   .section-title {
@@ -102,8 +102,8 @@
   }
 
   .soft-grid {
-    background-image: linear-gradient(rgba(63, 55, 48, 0.08) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(63, 55, 48, 0.08) 1px, transparent 1px);
+    background-image: linear-gradient(rgba(31, 58, 82, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(31, 58, 82, 0.08) 1px, transparent 1px);
     background-size: 42px 42px;
   }
 
@@ -158,6 +158,9 @@
   }
 
   .display-serif {
+    font-family: var(--font-display);
+  }
+  .font-display {
     font-family: var(--font-display);
   }
 
