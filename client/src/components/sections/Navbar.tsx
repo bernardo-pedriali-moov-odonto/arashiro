@@ -3,6 +3,7 @@ import { Menu, MessageCircle, X } from "lucide-react";
 import { siteConfig, whatsappUrl } from "@/config/siteConfig";
 
 const links = [
+  ["Equipe", "#specialist"],
   ["Câmera Intra-oral", "#camera"],
   ["Especialidades", "#treatments"],
   ["A Clínica", "#about"],

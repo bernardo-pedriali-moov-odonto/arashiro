@@ -20,7 +20,7 @@ export function FAQ() {
           <div className="grid gap-4 md:grid-cols-2">
             {faqs.map(([question, answer], i) => (
               <article key={question} className={`border border-[#E3DDD3] border-t-2 border-t-[#BFA06A] bg-[#FAF8F5] p-6 md:p-8 ${i === faqs.length - 1 ? "md:col-span-2" : ""}`}>
-                <h3 className="text-base font-medium leading-relaxed text-[#1F3A52] md:text-lg">{question}</h3>
+                <h3 className="font-display text-xl font-semibold leading-snug text-[#1F3A52] md:text-2xl">{question}</h3>
                 <p className="mt-4 text-sm leading-7 text-[#6B655E]">{answer}</p>
               </article>
             ))}

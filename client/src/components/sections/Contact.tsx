@@ -36,7 +36,7 @@ export function Contact() {
               className="mt-8 flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-[#1F3A52] px-6 py-4 text-center text-[10px] font-semibold uppercase tracking-[.14em] text-white transition hover:bg-[#142738]"
             >
               <SiWhatsapp size={19} className="shrink-0" aria-hidden="true" />
-              Agendar pelo WhatsApp
+              Agendar Avaliação
               <ArrowUpRight size={15} className="shrink-0" aria-hidden="true" />
             </a>
             <p className="mt-4 text-center text-xs text-[#6B655E]">{siteConfig.whatsappDisplay}</p>
